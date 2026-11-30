@@ -19,6 +19,25 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-11-30-recuperacao",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-11-30",
+      "titulo": "Radar Fiscal Estadual — recuperação manual 30/11/2026",
+      "resumo": "Dois atos materiais de PE publicados em 20/11, antes da janela principal, recuperados por ausência no acervo: Decreto 61.738/2026 (Coopera) e 61.734/2026 (recálculo PERC).",
+      "conteudo": "Decreto PE 61.738/2026: altera Anexo 44 do RICMS/PE, classificação objetiva de um estandarte para EFD sem declaração de operações tributáveis em período com movimentação e três estandartes por descumprimento das regras de escrituração de benefícios/incentivos. Redação original Decreto 59.570/2025 previa um estandarte para inscrição inapta ou devedor contumaz. Oncoexo ALTO; LE Logística MÉDIO condicionado à inscrição Cacepe e cronograma Coopera. Decreto PE 61.734/2026: regulamenta restituição de ofício e recálculo de débitos PERC regularizados de 02/09 a 28/10/2026, ciência via DTe, prazo de 30 dias úteis nas hipóteses do art. 3º §1º, recálculo de parcelas e procedimentos de compensação/E112. Ambas MÉDIO condicionado a adesão elegível. Med Fest depende de confirmação. PB: Decreto 49.170/2026, DOE 28/11, regulamenta isenções IPVA para elétricos, transporte via aplicativo e passageiros complementares, sem extensão automática à frota convencional de carga; Portaria 250 trata de IA interna, 251 de bebidas. UFR de R$74,61 a partir de 01/12 já cadastrada. Janela 25–30/11 parcial: DOE PB 403, CONFAZ timeout, portal NF-e limite de redirecionamento, diários CE/BA/PA/PE e DOU não integralmente verificados. Fontes oficiais dos atos materiais: https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61738_2026.htm e https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61734_2026.htm.",
+      "origem": "Recuperação manual do agendamento",
+      "completude": "Cobertura parcial; atos materiais validados",
+      "observacoes": "Relatório de monitoramento; consultar a legislação vigente na fonte oficial. Atos PE anteriores à janela principal, recuperados sem duplicação.",
+      "uf": [
+        "PE"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-11-27-recuperacao-25-27",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-11-27",

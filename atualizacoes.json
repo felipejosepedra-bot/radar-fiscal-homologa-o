@@ -1,6 +1,85 @@
 {
   "atualizacoes": [
     {
+      "id": "pe-decreto-61738-2026-coopera-efd",
+      "titulo": "PE: EFD sem movimento indevido e escrituração irregular de incentivos afetam classificação Coopera",
+      "resumo": "Decreto 61.738/2026 altera os arts. 6º e 7º do Anexo 44 do RICMS/PE: EFD sem declaração de operações tributáveis em período com movimentação passa a implicar um estandarte; descumprimento das regras de escrituração de benefícios e incentivos implica três.",
+      "publicacao": "2026-11-20",
+      "vigencia": "2026-11-20",
+      "uf": [
+        "PE"
+      ],
+      "tema": [
+        "ICMS",
+        "EFD ICMS/IPI",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Decreto estadual",
+      "norma": "Decreto PE 61.738/2026",
+      "antes": "Na redação original do Decreto 59.570/2025, art. 6º, a classificação objetiva de um estandarte abrangia inscrição inapta ou devedor contumaz.",
+      "depois": "Inclui EFD sem declaração de operações/prestações tributáveis em período com movimentação; determina três estandartes por descumprimento de escrituração de benefícios e incentivos; ajusta remissão do art. 7º.",
+      "providencias": "Conciliar NF-e, CT-e e EFD (blocos C, D e E conforme operação), conferir registros de benefícios, situação cadastral e classificação no Coopera para estabelecimentos inscritos e abrangidos pelo cronograma.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PE — Decreto 61.738/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61738_2026.htm"
+        },
+        {
+          "titulo": "SEFAZ-PE — Decreto 59.570/2025",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2025/Dec59570_2025.htm"
+        }
+      ],
+      "observacoes": "Ato anterior à janela principal, recuperado em 30/11/2026 por ausência de registro no acervo. Oncoexo ALTO: revisar escrituração dos estabelecimentos pernambucanos. LE Logística MÉDIO, condicionado à inscrição no Cacepe e ao cronograma do programa, sem presumir filial. Med Fest depende de confirmação da operação/estabelecimento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pe-decreto-61734-2026-perc-recalculo",
+      "titulo": "PE regulamenta restituição e recálculo de débitos regularizados no PERC 2026",
+      "resumo": "Decreto 61.734/2026 regulamenta a restituição de ofício de valores pagos a maior após recálculo dos créditos regularizados entre 02/09 e 28/10/2026; disciplina parcelamentos e compensações.",
+      "publicacao": "2026-11-20",
+      "vigencia": "2026-11-20",
+      "uf": [
+        "PE"
+      ],
+      "tema": [
+        "ICMS",
+        "Regularização fiscal",
+        "EFD ICMS/IPI"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Decreto estadual",
+      "norma": "Decreto PE 61.734/2026",
+      "antes": "LC 577/2026, art. 5º, determinou recálculo; o decreto disciplina a operacionalização.",
+      "depois": "Restituição de ofício com ciência no DTe; em hipóteses do art. 3º § 1º, prazo de 30 dias úteis da ciência para instruir processo na ARE Virtual. Parcelas recalculadas; compensação com saldo credor conforme art. 4º, inclusive E112 quando aplicável.",
+      "providencias": "Verificar se houve adesão elegível, consultar DTe e conciliar saldo parcelado; observar prazo e procedimentos de restituição/compensação e escrituração.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PE — Decreto 61.734/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61734_2026.htm"
+        }
+      ],
+      "observacoes": "Ato anterior à janela principal, recuperado em 30/11/2026. Relevância MÉDIO para ambas as empresas, condicionada a adesão no período legal; ALTO se houver ciência com prazo próximo. Aplicabilidade à Med Fest depende de confirmação da operação/estabelecimento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "pb-lei-14748-2026-icms-monofasico-combustiveis",
       "titulo": "PB prevê incorporação de regras nacionais do ICMS monofásico de combustíveis sem ato estadual específico",
       "resumo": "Art. 6º da Lei 14.748/2026 determina que produtos e alíquotas específicas da LC 192/2022 sejam definidos por convênio CONFAZ, independentemente de ato estadual de implementação.",
