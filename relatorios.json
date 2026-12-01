@@ -19,6 +19,25 @@
   },
   "relatorios": [
     {
+      "id": "relatorio-fiscal-farmaceutico-2026-12-01",
+      "radar": "Relatório Fiscal Farmacêutico",
+      "data": "2026-12-01",
+      "titulo": "Relatório Fiscal Farmacêutico — 01/12/2026",
+      "resumo": "O Portal Nacional da NFS-e atualizou em produção restrita a Calculadora de Tributos, incluindo nova tabela cIndOp e parâmetros de CBS. A Anvisa aprovou os registros do Moduclick (semaglutida) e do Conlira (liraglutida). Não houve nova alteração material de CFOP, Ajuste SINIEF, ICMS-ST, NF-e ou CT-e.",
+      "conteudo": "# Relatório Fiscal Farmacêutico — 01/12/2026\n\nPeríodo efetivamente novo: após o radar de 27/11 até 01/12/2026, 08h. Assuntos anteriores sem desenvolvimento material não foram repetidos.\n\n## 1. CFOP e Ajustes SINIEF\nNão foi identificada nova alteração material de CFOP, CEST ou Ajuste SINIEF no período.\n\n## 2. Reforma Tributária — Calculadora de Tributos da NFS-e\nSituação: orientação/implantação técnica em ambiente de produção restrita; não é nova lei nem início de obrigação em produção.\n\nBase técnica: atualização oficial do Portal Nacional da NFS-e de 27/11/2026. Base normativa relacionada: LC nº 214/2025 e regulamentação vigente de IBS/CBS. Disponibilização: 27/11/2026, em produção restrita. A tabela cIndOp informa vigência técnica desde 01/11/2026.\n\nO que mudou: nova versão da Calculadora de Tributos com tabela cIndOp AnexoVII-IndOp_IBSCBS_v1.03.00 e antecipação, no ambiente restrito, da alíquota da CBS prevista para 01/01/2027. O comunicado de 25/11 também registra o campo verCalcIBSCBS, novas validações de endereço, reorganização da DPS e campo vAjusteBCIBSCBSComExt para comércio exterior.\n\nImpacto:\n- Oncoexo — MÉDIO, condicionado à emissão/recepção de NFS-e: revisar integrações de serviços, endereço/local de incidência, versão da calculadora e tratamento dos XMLs/DPS. Não alterar NF-e de mercadorias por causa desta atualização.\n- LE Logística — MÉDIO, condicionado à emissão de NFS-e por serviços não documentados por CT-e: testar no CNPJ próprio; a mudança não altera CT-e, MDF-e ou ICMS do transporte.\n- Med Fest: aplicabilidade à Med Fest depende de confirmação da operação/estabelecimento.\n\nProvidência: homologar a versão em ambiente restrito, validar cIndOp e valores calculados e impedir promoção automática para produção antes da publicação do cronograma correspondente.\n\nFonte oficial: https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes\n\n## 3. Medicamentos — Moduclick e Conlira\nSituação: normas publicadas de registro sanitário; não são regras tributárias.\n\nBases legais: Resoluções-RE Anvisa nº 4.705/2026 e nº 4.712/2026, divulgadas em 30/11/2026, vigentes desde a publicação, conforme atos de deferimento da Anvisa.\n\nO que mudou: aprovação do Moduclick (semaglutida), primeira semaglutida sintética aprovada para perda e controle de peso, também indicada para diabetes tipo 2 e esteato-hepatite, nas concentrações de 1,34 mg/mL, 2,27 mg/mL e 3,2 mg/mL; e aprovação do Conlira (liraglutida) para diabetes tipo 2.\n\nImpacto:\n- Oncoexo — MÉDIO: possível inclusão futura de portfólio; o registro não autoriza cadastro fiscal/comercial automático nem define preço CMED ou tributação.\n- LE Logística — BAIXO, elevando-se a MÉDIO se houver contratação para armazenagem/transporte: validar temperatura, rastreabilidade e especificações do detentor.\n- Med Fest: aplicabilidade à Med Fest depende de confirmação da operação/estabelecimento.\n\nProvidência: antes de comprar ou cadastrar, confirmar número de registro, apresentações, bula, detentor, condições de armazenamento, publicação de preço CMED e enquadramento NCM/CEST/ICMS-ST por UF. Não transferir automaticamente benefício de IBS/CBS de outros medicamentos.\n\nFonte oficial: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1\n\n## 4. Cadeia de distribuição e logística fiscal\nNão foi identificada nova mudança material de alíquota, ICMS-ST, MVA/PMC, NF-e ou CT-e no período. A atualização da NFS-e é de homologação e não modifica os documentos fiscais em produção.\n\n## Acompanhamento sem força normativa\nEm 30/11, o Ministério da Fazenda reiterou que prepara programa de conformidade para erros de boa-fé e que atos complementares seriam publicados posteriormente. Até o corte, é anúncio, não dispensa legal nem prorrogação. Fonte: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1",
+      "origem": "Execução do agendamento",
+      "completude": "Relatório completo recuperado",
+      "observacoes": "Relatório original de monitoramento; consultar a legislação vigente na fonte oficial.",
+      "uf": [
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-11-30-recuperacao",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-11-30",

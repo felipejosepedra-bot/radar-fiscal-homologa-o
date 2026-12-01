@@ -1,6 +1,84 @@
 {
   "atualizacoes": [
     {
+      "id": "2026-nfse-calculadora-tributos-2026-11-27",
+      "titulo": "NFS-e atualiza Calculadora de Tributos no ambiente de produção restrita",
+      "resumo": "O Portal Nacional da NFS-e disponibilizou nova versão da Calculadora de Tributos com tabela cIndOp v1.03.00 e parâmetros antecipados da CBS para testes.",
+      "publicacao": "2026-11-27",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "IBS",
+        "CBS",
+        "Obrigações acessórias",
+        "Homologação"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Orientação técnica — produção restrita",
+      "norma": "Atualização técnica do Portal Nacional da NFS-e de 27/11/2026; LC nº 214/2025",
+      "antes": "O ambiente restrito utilizava versão anterior da tabela cIndOp e da Calculadora de Tributos.",
+      "depois": "O ambiente passa a disponibilizar cIndOp AnexoVII-IndOp_IBSCBS_v1.03.00 e parâmetros da CBS para testes, além das alterações técnicas comunicadas em 25/11.",
+      "providencias": "Testar por CNPJ emissor/recebedor de NFS-e, validar endereço, cIndOp, versão da calculadora e valores; não aplicar a mudança a NF-e, CT-e ou produção sem cronograma.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional da NFS-e — atualizações e implantações",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes"
+        }
+      ],
+      "observacoes": "Mudança em produção restrita, sem efeitos fiscais próprios e sem início de obrigação em produção. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "2026-anvisa-re4705-re4712-moduclick-conlira",
+      "titulo": "Anvisa aprova Moduclick e Conlira",
+      "resumo": "As RE Anvisa 4.705 e 4.712/2026 deferiram registros de medicamentos à base de semaglutida e liraglutida, conforme divulgação oficial.",
+      "publicacao": "2026-11-30",
+      "vigencia": "2026-11-30",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Registro sanitário",
+        "GLP-1"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Norma publicada — registro sanitário",
+      "norma": "Resoluções-RE Anvisa nº 4.705/2026 e nº 4.712/2026",
+      "antes": "Moduclick e Conlira ainda não possuíam os registros sanitários divulgados no Brasil.",
+      "depois": "Moduclick foi aprovado para as indicações e concentrações divulgadas; Conlira foi aprovado para diabetes tipo 2.",
+      "providencias": "Antes de cadastrar ou comprar, validar registro, apresentação, detentor, bula, conservação, preço CMED e NCM/CEST/ICMS-ST por UF. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — primeira semaglutida sintética e registro de liraglutida",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1"
+        }
+      ],
+      "observacoes": "Registro sanitário não cria automaticamente preço CMED, benefício de IBS/CBS ou alteração de ICMS-ST. LE Logística somente se contratada para armazenagem/transporte.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "pe-decreto-61738-2026-coopera-efd",
       "titulo": "PE: EFD sem movimento indevido e escrituração irregular de incentivos afetam classificação Coopera",
       "resumo": "Decreto 61.738/2026 altera os arts. 6º e 7º do Anexo 44 do RICMS/PE: EFD sem declaração de operações tributáveis em período com movimentação passa a implicar um estandarte; descumprimento das regras de escrituração de benefícios e incentivos implica três.",
