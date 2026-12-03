@@ -1,6 +1,617 @@
 {
   "atualizacoes": [
     {
+      "id": "nt-calendario-devolucao",
+      "titulo": "Devolução: referência no cabeçalho ou por item",
+      "resumo": "Alternativas de referência no cabeçalho (uma única chave) ou por item, não simultaneamente; nItem opcional.",
+      "publicacao": "2026-10-30",
+      "vigencia": "2026-11-16",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2025.002 v1.53",
+      "antes": "Referência exclusivamente por item prevista na versão anterior.",
+      "depois": "Alternativas de referência no cabeçalho (uma única chave) ou por item, não simultaneamente; nItem opcional.",
+      "providencias": "Testar devolução de uma e de várias notas, XML e rejeições VC02-14/B25-40.",
+      "fontes": [
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "BAIXO",
+        "Med Fest": "MUITO ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-danfe",
+      "titulo": "Novo leiaute DANFE da Reforma Tributária",
+      "resumo": "Novo leiaute representa os tributos da RTC.",
+      "publicacao": "2026-10-01",
+      "vigencia": "2026-12-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2026.010 v1.00",
+      "antes": "Modelo anterior de impressão.",
+      "depois": "Novo leiaute representa os tributos da RTC.",
+      "providencias": "Validar impressão e PDF do DANFE com a versão do emissor, inclusive múltiplos itens.",
+      "fontes": [
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "MÉDIO",
+        "Med Fest": "MUITO ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-exclusivos",
+      "titulo": "Emissão por contribuinte exclusivo de IBS/CBS não contribuinte de ICMS",
+      "resumo": "Obrigatoriedade nas operações abrangidas de fornecimento, movimentação e devolução.",
+      "publicacao": "2026-07-30",
+      "vigencia": "2026-12-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º §4º; NT 2026.007",
+      "antes": "Documentação anterior voltada aos contribuintes do ICMS.",
+      "depois": "Obrigatoriedade nas operações abrangidas de fornecimento, movimentação e devolução.",
+      "providencias": "Testar importação de XML de parceiros sem IE e validações cadastrais.",
+      "fontes": [
+        {
+          "titulo": "Cronograma oficial RFB/CGIBS",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-valor-liquido-nfe",
+      "titulo": "Campos de valor líquido de produto ou serviço",
+      "resumo": "Produção em 14/12, ressalvados prazos específicos. Campos vUnComLiq, vProdLiq, vProdLiqTot.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2026.008 v1.02; Ato Técnico Conjunto 13/2026",
+      "antes": "Implantação prevista para 16/11.",
+      "depois": "Produção em 14/12, ressalvados prazos específicos. Campos vUnComLiq, vProdLiq, vProdLiqTot.",
+      "providencias": "Conferir pacote do ERP, schema e cálculo com descontos, quantidades fracionárias e arredondamento.",
+      "fontes": [
+        {
+          "titulo": "Ato Técnico Conjunto 13/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+        },
+        {
+          "titulo": "Aviso oficial de implantação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
+        },
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "MÉDIO",
+        "Med Fest": "MUITO ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-vinculo-pagamento",
+      "titulo": "Vinculação da nota à transação financeira",
+      "resumo": "Produção dos recursos de vínculo e evento 110300 em 14/12, ressalvados prazos específicos.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2026.006 v1.02; Ato Técnico Conjunto 13/2026",
+      "antes": "Implantação prevista para 16/11.",
+      "depois": "Produção dos recursos de vínculo e evento 110300 em 14/12, ressalvados prazos específicos.",
+      "providencias": "Alinhar fiscal, financeiro e TI; testar a vinculação. Não confundir com início obrigatório do split payment.",
+      "fontes": [
+        {
+          "titulo": "Ato Técnico Conjunto 13/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+        },
+        {
+          "titulo": "Aviso oficial de implantação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
+        },
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "MÉDIO",
+        "Med Fest": "MUITO ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-valor-liquido-cte",
+      "titulo": "Valor líquido no CT-e e CT-e OS",
+      "resumo": "Produção em 14/12, salvo regras com datas específicas.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CT-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT CT-e 2026.004 v1.02; Ato Técnico Conjunto 13/2026",
+      "antes": "Implantação prevista para 16/11.",
+      "depois": "Produção em 14/12, salvo regras com datas específicas.",
+      "providencias": "Conferir schema, composição do valor do frete, contingência e integração com emissor.",
+      "fontes": [
+        {
+          "titulo": "Ato Técnico Conjunto 13/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+        },
+        {
+          "titulo": "Aviso oficial de implantação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg%3D"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MUITO ALTO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-simples-nfe",
+      "titulo": "Adequações técnicas do Simples Nacional na NF-e/NFC-e",
+      "resumo": "Novos campos/regras em produção em 14/12, salvo prazos específicos.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT NF-e 2026.005 v1.01; Ato Técnico Conjunto 13/2026",
+      "antes": "Implantação prevista para 16/11.",
+      "depois": "Novos campos/regras em produção em 14/12, salvo prazos específicos.",
+      "providencias": "Testar importação de XML dos fornecedores e verificar regras de regime tributário.",
+      "fontes": [
+        {
+          "titulo": "Ato Técnico Conjunto 13/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+        },
+        {
+          "titulo": "Aviso oficial de implantação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-simples-cte",
+      "titulo": "Adequações técnicas do Simples Nacional no CT-e",
+      "resumo": "Schema e regras em produção em 14/12, salvo prazos específicos.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CT-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT CT-e 2026.005 v1.01; Ato Técnico Conjunto 13/2026",
+      "antes": "Schema previsto para 16/11.",
+      "depois": "Schema e regras em produção em 14/12, salvo prazos específicos.",
+      "providencias": "Validar leitura de CT-e de transportadores optantes e integração fiscal.",
+      "fontes": [
+        {
+          "titulo": "Ato Técnico Conjunto 13/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+        },
+        {
+          "titulo": "Aviso oficial de implantação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-referencias-nfe",
+      "titulo": "Novas validações de referências e CFOP",
+      "resumo": "Produção em 14/12, incluindo regras de referência a NFC-e, CF-e e DANFE Simplificado Tipo 2.",
+      "publicacao": "2026-10-01",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2026.002 v1.11, RV I08-180, BA02-35, VC02-40",
+      "antes": "Produção prevista para 05/10.",
+      "depois": "Produção em 14/12, incluindo regras de referência a NFC-e, CF-e e DANFE Simplificado Tipo 2.",
+      "providencias": "Testar devoluções e referências a outros modelos; conferir exceções da regra.",
+      "fontes": [
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-nfse-janeiro",
+      "titulo": "Novas hipóteses de obrigatoriedade de NFS-e",
+      "resumo": "Escalonamento de bens imateriais, serviços específicos, locações e condomínios.",
+      "publicacao": "2026-11-13",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "Ato Conjunto RFB/CGIBS 7/2026, alterando o 4/2026",
+      "antes": "Parte das hipóteses prevista para 01/12/2026.",
+      "depois": "Escalonamento de bens imateriais, serviços específicos, locações e condomínios.",
+      "providencias": "Mapear contratos e recebimento de NFS-e; avaliar enquadramento de cada serviço.",
+      "fontes": [
+        {
+          "titulo": "Cronograma oficial RFB/CGIBS",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-nfse-marco",
+      "titulo": "Etapa de março para serviços específicos e demais hipóteses do Simples",
+      "resumo": "Novas hipóteses de NFS-e e demais documentos do Simples previstas no ato.",
+      "publicacao": "2026-11-13",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "Ato Conjunto RFB/CGIBS 7/2026",
+      "antes": "Cronograma anterior alterado.",
+      "depois": "Novas hipóteses de NFS-e e demais documentos do Simples previstas no ato.",
+      "providencias": "Validar fornecedores e contratos enquadrados; distinguir as hipóteses legais.",
+      "fontes": [
+        {
+          "titulo": "Cronograma oficial RFB/CGIBS",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "nt-calendario-sincrona",
+      "titulo": "Fim da autorização assíncrona",
+      "resumo": "Fim programado da autorização assíncrona; homologação até 01/02/2027.",
+      "publicacao": "2026-10-27",
+      "vigencia": "2027-04-05",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Cronograma técnico",
+      "norma": "NT 2023.002 v1.02",
+      "antes": "Autorização assíncrona disponível em cenários abrangidos.",
+      "depois": "Fim programado da autorização assíncrona; homologação até 01/02/2027.",
+      "providencias": "Validar integração do emissor e tratamento de retorno síncrono.",
+      "fontes": [
+        {
+          "titulo": "MOC NF-e — histórico de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "Portal oficial do DF-e",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        }
+      ],
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "radares": [
+        "Notas Técnicas e Calendário"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO",
+        "Med Fest": "ALTO"
+      }
+    },
+    {
+      "id": "2026-12-02-ibs-cbs-base-icms-27-ufs",
+      "titulo": "IBS e CBS na base do ICMS em 2027 — levantamento das 27 UFs",
+      "resumo": "AL, DF, ES, MG, PE, PR, RS e SP têm manifestações favoráveis. SC indica tendência com ressalva. Em BA e PI há simulações didáticas. Consulte a tabela completa por UF nas fontes.",
+      "publicacao": "2026-12-02",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "AC",
+        "AL",
+        "AP",
+        "AM",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MT",
+        "MS",
+        "MG",
+        "PA",
+        "PB",
+        "PR",
+        "PE",
+        "PI",
+        "RJ",
+        "RN",
+        "RS",
+        "RO",
+        "RR",
+        "SC",
+        "SP",
+        "SE",
+        "TO"
+      ],
+      "tema": [
+        "ICMS",
+        "IBS",
+        "CBS",
+        "Base de cálculo"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Levantamento nacional por UF",
+      "norma": "LC 87/1996, art. 13, e LC 214/2025, arts. 12 e 348. Atos estaduais discriminados no levantamento.",
+      "antes": "As orientações sobre o ano-teste de 2026 afastam o destaque meramente informativo nas hipóteses documentadas.",
+      "depois": "Os fiscos favoráveis consideram o IBS e a CBS efetivamente exigíveis no valor da operação. Observar o alcance de cada ato. No RS há orientação expressa para importação.",
+      "providencias": "Conferir as regras por estabelecimento e operação. Homologar NF-e e CT-e. Avaliar separadamente ST, DIFAL, reduções e benefícios.",
+      "fontes": [
+        {
+          "titulo": "Levantamento completo — 27 UFs, documentos e exemplos",
+          "url": "https://github.com/felipejosepedra-bot/radar-fiscal/blob/main/relatorios/2026-12-02-ibs-cbs-base-icms.md"
+        },
+        {
+          "titulo": "SEFAZ/PE — RC DLO 10/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Resolu%C3%A7%C3%B5es%20de%20Consulta/2026/RC010_2026.pdf#page=2"
+        },
+        {
+          "titulo": "SEFA/PR — regime normal e cálculo por dentro",
+          "url": "https://atendimento.fazenda.pr.gov.br/sacsefa/portal/assuntosReferente/56"
+        },
+        {
+          "titulo": "ALESC — resposta da Fazenda catarinense",
+          "url": "https://portalelegis.alesc.sc.gov.br/documentos/4jbbg/download"
+        }
+      ],
+      "observacoes": "Data de publicação do levantamento. A lista de UFs representa cobertura da pesquisa. A ausência de ato localizado não autoriza exclusão.",
+      "radares": [
+        "Fiscal Estadual",
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "2026-nfse-calculadora-tributos-2026-11-27",
       "titulo": "NFS-e atualiza Calculadora de Tributos no ambiente de produção restrita",
       "resumo": "O Portal Nacional da NFS-e disponibilizou nova versão da Calculadora de Tributos com tabela cIndOp v1.03.00 e parâmetros antecipados da CBS para testes.",
