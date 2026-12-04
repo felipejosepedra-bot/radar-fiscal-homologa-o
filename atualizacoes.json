@@ -1,6 +1,47 @@
 {
   "atualizacoes": [
     {
+      "id": "pb-decreto-49214-2026-icms-cultural-saldo",
+      "titulo": "PB altera aproveitamento do crédito outorgado de ICMS do incentivo cultural",
+      "resumo": "Decreto 49.214/2026, publicado em 02/12, permite manter excedente de crédito outorgado de aportes culturais para compensação em períodos posteriores, observadas as condições e a vigência do programa.",
+      "publicacao": "2026-12-02",
+      "vigencia": "2026-12-02",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "EFD ICMS/IPI"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Decreto estadual",
+      "norma": "Decreto PB 49.214/2026; Decreto 43.711/2023, arts. 12 e 13",
+      "antes": "Art. 12 vinculava o abatimento ao ICMS do exercício vigente. O aproveitamento integral em um estabelecimento paraibano já era previsto desde o Decreto 47.616/2025.",
+      "depois": "Crédito correspondente ao aporte efetivo; excedente sobre ICMS normal do período mantido em conta corrente para utilização posterior, inclusive em exercício seguinte, dentro da vigência do programa, sem atualização, restituição em dinheiro ou transferência a terceiros. Escrituração e controles dependem de portaria da SEFAZ.",
+      "providencias": "Conferir habilitação como incentivadora, aportes elegíveis, ICMS normal devido, prazo de vigência do programa e futura portaria antes de compensar saldo. Não aplicar automaticamente a ICMS-ST ou DIFAL.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto 49.214/2026",
+          "url": "https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18210-decreto-no-49-214-de-30-de-novembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto 43.711/2023",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/344-icms-2023/13484-decreto-n-43-711-de-22-de-maio-de-2023"
+        }
+      ],
+      "observacoes": "Oncoexo e LE Logística: MÉDIO, oportunidade condicionada à habilitação e ICMS normal devido na Paraíba; nenhuma participação confirmada. A redação consolidada anterior indica vigência do programa até 31/12/2026; confirmar eventual prorrogação antes de projetar compensação em 2027. Med Fest depende de confirmação da operação/estabelecimento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "nt-calendario-devolucao",
       "titulo": "Devolução: referência no cabeçalho ou por item",
       "resumo": "Alternativas de referência no cabeçalho (uma única chave) ou por item, não simultaneamente; nItem opcional.",

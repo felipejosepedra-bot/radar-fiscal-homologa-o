@@ -19,6 +19,26 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-03-complemento",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-03",
+      "titulo": "Radar Fiscal Estadual — complemento manual 03/12/2026",
+      "resumo": "Validado Decreto PB 49.214/2026 sobre crédito outorgado cultural. Confirmado Ato Técnico Conjunto 13/2026, cujas NTs e cronograma de 14/12 já constam na central.",
+      "conteudo": "PB: Decreto 49.214/2026 (DOE e vigência 02/12) altera arts. 12 e 13 do Decreto 43.711/2023. Excedente de crédito outorgado por aporte cultural sobre ICMS normal devido pode ser levado a períodos seguintes, inclusive exercícios seguintes dentro da vigência do programa. Sem atualização, restituição em espécie ou transferência a terceiros. Vedado fracionamento entre estabelecimentos, regra já existente. Escrituração e conta corrente dependem de portaria SEFAZ. Oncoexo e LE Logística MÉDIO, condicionado à habilitação e ICMS normal na PB; Med Fest depende de confirmação. Vigência anterior do programa até 31/12/2026; verificar prorrogação. Fonte: https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18210-decreto-no-49-214-de-30-de-novembro-de-2026. Nacional: Ato Técnico Conjunto 13/2026 publicado em 02/12, aprova NTs NF-e 2026.005 v1.01, 2026.006 v1.02, 2026.008 v1.02; CT-e 2026.004 v1.02 e 2026.005 v1.01; produção em 14/12 salvo datas específicas. Oncoexo e LE Logística ALTO para adequação técnica; cronograma e versões já registrados, sem duplicação. Fonte: https://www.cgibs.gov.br/atos-tecnicos-conjuntos. Complemento pontual, não encerra lacunas de cobertura dos cinco estados.",
+      "origem": "Complemento manual do agendamento",
+      "completude": "Cobertura parcial; ato material validado",
+      "observacoes": "Consultar legislação vigente e regras específicas nas fontes oficiais. Não é varredura integral.",
+      "uf": [
+        "PB",
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "relatorio-fiscal-farmaceutico-2026-12-01",
       "radar": "Relatório Fiscal Farmacêutico",
       "data": "2026-12-01",
