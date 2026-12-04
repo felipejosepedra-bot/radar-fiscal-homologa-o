@@ -1,6 +1,134 @@
 {
   "atualizacoes": [
     {
+      "id": "2026-dec13194-cgibs23-regulamentos",
+      "titulo": "Decreto 13.194 e Resolução CGIBS 23 alteram regulamentos da CBS e do IBS",
+      "resumo": "As normas detalham substituição de documentos fiscais, preservação de créditos, brindes, doações, antecipações, emissão documental e estrutura da DeRE.",
+      "publicacao": "2026-12-02",
+      "vigencia": "2026-12-02",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais",
+        "Créditos tributários",
+        "DeRE"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Normas publicadas — alteração regulamentar",
+      "norma": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026",
+      "antes": "Os regulamentos não continham o mesmo detalhamento sobre substituição de documentos com erro, efeitos nos créditos, antecipações, brindes/doações e eventos da DeRE.",
+      "depois": "Passam a existir regras específicas para correção/substituição documental, preservação de créditos e os demais procedimentos regulamentados.",
+      "providencias": "Mapear por CNPJ e documento fiscal os fluxos de erro, devolução, antecipação, brinde/doação e crédito; homologar ERP/TMS conforme leiautes. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Ministério da Fazenda — aperfeiçoamentos nos regulamentos",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria/"
+        }
+      ],
+      "observacoes": "Aplicar cada regra por operação, CNPJ e documento; Lucro Real não substitui os critérios próprios de IBS/CBS.",
+      "radares": [
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "2026-ato9-pnct-2027",
+      "titulo": "PNCT regulamenta conformidade e boa-fé na transição de 2027",
+      "resumo": "O Ato Conjunto RFB/CGIBS 9/2026 disciplina autorregularização, harmonização interpretativa e tratamento de divergências fundamentadas durante 2027.",
+      "publicacao": "2026-12-02",
+      "vigencia": "2026-12-02",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "IBS",
+        "CBS",
+        "Conformidade tributária",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Norma publicada — programa de conformidade",
+      "norma": "Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026",
+      "antes": "O tratamento anunciado para erros de boa-fé ainda não possuía a regulamentação específica do PNCT para 2027.",
+      "depois": "Há procedimento para dúvidas interpretativas, autorregularização e assistência, com proteção condicionada ao cumprimento dos requisitos e à fundamentação técnica.",
+      "providencias": "Criar dossiês de decisões tributárias, manter XMLs e testes, registrar correções e acompanhar comunicações por CNPJ. Para Med Fest, a documentação deve ser própria do estabelecimento/operação.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Programa Nacional de Conformidade",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/"
+        },
+        {
+          "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+        }
+      ],
+      "observacoes": "Não constitui anistia geral nem prorrogação de obrigações; não protege omissão deliberada.",
+      "radares": [
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "2026-cmed-portaria11-sammed",
+      "titulo": "CMED lista apresentações passíveis de inativação no SAMMED",
+      "resumo": "A Portaria CMED 11/2026 lista apresentações sem comercialização reportada nos últimos seis semestres e estabelece prazo para manifestação da empresa responsável.",
+      "publicacao": "2026-11-30",
+      "vigencia": "2026-12-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "CMED",
+        "SAMMED",
+        "Preços"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Norma publicada — manutenção cadastral e preço",
+      "norma": "Portaria CMED nº 11, de 26/11/2026",
+      "antes": "As apresentações listadas permaneciam ativas no SAMMED e na Lista de Preços apesar da ausência de comercialização nos períodos considerados.",
+      "depois": "Podem ser inativadas e excluídas da Lista de Preços se a empresa responsável não se manifestar em 30 dias ou tiver o pedido indeferido; retomada exigirá novo DIP.",
+      "providencias": "Cruzar a lista com EAN, registro, cadastro, estoque e compras da Oncoexo e confirmar manifestação com o detentor. Não excluir ou alterar preço apenas por constar como passível. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "CMED — Portarias 2026 e lista de apresentações",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/legislacao/portarias"
+        },
+        {
+          "titulo": "DOU — Portaria CMED nº 11/2026",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/legislacao/portaria-cmed-11-2026-dou.pdf/@@display-file/file"
+        }
+      ],
+      "observacoes": "A obrigação de manifestação é da empresa responsável pela apresentação. A portaria não altera automaticamente ICMS-ST ou PMC estadual.",
+      "radares": [
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "pb-decreto-49214-2026-icms-cultural-saldo",
       "titulo": "PB altera aproveitamento do crédito outorgado de ICMS do incentivo cultural",
       "resumo": "Decreto 49.214/2026, publicado em 02/12, permite manter excedente de crédito outorgado de aportes culturais para compensação em períodos posteriores, observadas as condições e a vigência do programa.",
