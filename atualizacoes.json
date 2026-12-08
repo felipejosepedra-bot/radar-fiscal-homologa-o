@@ -1,6 +1,329 @@
 {
   "atualizacoes": [
     {
+      "id": "pe-decreto-61284-2026-icms-st-farmaceuticos",
+      "titulo": "PE: ICMS-ST de produtos farmacêuticos migra para o RICMS em janeiro",
+      "resumo": "Decreto 61.284/2026 revoga os Decretos 28.247/2005 e 42.563/2015 e incorpora as regras de ICMS-ST de produtos farmacêuticos ao Anexo 37 do RICMS/PE.",
+      "publicacao": "2026-09-01",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PE"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Medicamentos",
+        "Calendário de obrigatoriedades"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Norma publicada com vigência futura",
+      "norma": "Decreto PE nº 61.284/2026, arts. 2º, V, 5º, III, e 6º, II; Decreto nº 44.650/2017, Anexo 37, arts. 121 a 137",
+      "antes": "Até 31/12/2026, os Decretos 28.247/2005 e 42.563/2015 permanecem como referências da sistemática anterior.",
+      "depois": "A partir de 01/01/2027, as regras específicas passam a integrar o Anexo 37 do RICMS/PE e os decretos anteriores são revogados. O art. 127 tem efeitos retroativos a 01/07/2019.",
+      "providencias": "Revisar produtos por NCM/CEST, responsabilidade, inscrições, base de ST e regras do emissor e do ERP antes da virada. Conferir cada cenário em que a ST seja aplicável.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PE — Decreto 61.284/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61284_2026.htm"
+        }
+      ],
+      "observacoes": "Prazo recuperado. O decreto foi publicado em setembro, com errata em outubro.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-48857-2026-vedacao-referencia-nfce",
+      "titulo": "PB: vedação à referência de NFC-e em NF-e de saída passa a produzir efeitos em 14/12",
+      "resumo": "A NF-e de saída vedada pelo § 9º do art. 166-C do RICMS/PB não poderá referenciar NFC-e, ressalvada a NF-e complementar.",
+      "publicacao": "2026-09-29",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "Calendário de obrigatoriedades"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Prazo de produção de efeitos",
+      "norma": "Decretos PB nº 48.857/2026 e nº 47.316/2025; Ajustes SINIEF 29/2026 e 32/2025",
+      "antes": "A redação anterior do cronograma previa 05/10/2026 para a entrada em efeito da vedação.",
+      "depois": "A vedação produz efeitos em 14/12/2026. Permanece a exceção para NF-e complementar.",
+      "providencias": "Identificar o fluxo que referencia NFC-e e homologar antes de 14/12 a emissão para cada hipótese aplicável.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto 48.857/2026",
+          "url": "https://sefaz.pb.gov.br/legislacao/397-decretos-estaduais/icms/icms-2026/17965-decreto-n-48-857-de-28-de-setembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto 47.316/2025",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/379-decretos-estaduais/icms/icms-2025/16957-decreto-n-47-316-de-30-de-outubro-de-2025"
+        }
+      ],
+      "observacoes": "Prazo recuperado. Impacto depende do fluxo de emissão. O dispositivo trata da NF-e de saída.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-lei-15573-2026-abastecimento-sus",
+      "titulo": "SUS terá acompanhamento integrado de estoques de medicamentos",
+      "resumo": "Lei 15.573/2026 determina controle integrado, em tempo real, do consumo e do estoque de medicamentos e produtos para a saúde no SUS.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-06-05",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "SUS",
+        "Estoque"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Lei publicada com vigência futura",
+      "norma": "Lei nº 15.573/2026, arts. 1º e 2º; Lei nº 8.080/1990, art. 19-M, § 1º",
+      "antes": "O art. 19-M não continha a determinação específica de acompanhamento integrado e em tempo real do abastecimento.",
+      "depois": "A gestão do SUS passa a ter um sistema integrado de consumo e estoque, com agregação por Estado e DF e administração compartilhada entre as esferas de gestão.",
+      "providencias": "Acompanhar atos de implementação e eventuais exigências em editais e contratos públicos antes de avaliar integração sistêmica.",
+      "fontes": [
+        {
+          "titulo": "Planalto — Lei 15.573/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15573.htm"
+        }
+      ],
+      "observacoes": "A lei fixa vacância de 180 dias e dirige o controle à gestão do SUS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-lei-15572-2026-implantes-cirurgicos",
+      "titulo": "Lei estabelece requisitos sanitários para implantes cirúrgicos",
+      "resumo": "Lei 15.572/2026 condiciona produção, importação e comercialização de implantes a autorização sanitária federal e obriga profissionais e serviços de saúde a notificar falhas.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Materiais hospitalares",
+        "Implantes",
+        "Vigilância sanitária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Lei publicada e vigente",
+      "norma": "Lei nº 15.572/2026, arts. 2º a 8º",
+      "antes": "A regulação sanitária de dispositivos médicos já exigia controles conforme o produto.",
+      "depois": "A lei explicita requisitos de materiais e autorização sanitária para implantes cirúrgicos e atribui a notificação de falhas a profissionais e serviços de saúde.",
+      "providencias": "Para quem comercializa implantes, conferir documentação de autorização e regularização do portfólio com a área de Qualidade e acompanhar especificações do órgão sanitário federal.",
+      "fontes": [
+        {
+          "titulo": "Planalto — Lei 15.572/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15572.htm"
+        }
+      ],
+      "observacoes": "Impacto condicionado à comercialização ou movimentação contratada de implantes cirúrgicos. Sem mudança de ICMS identificada nesses dispositivos.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "2026-atc14-nt2025002-v160",
+      "titulo": "NF-e/NFC-e recebem NT 2025.002 v1.60 com implantação escalonada",
+      "resumo": "O Ato Técnico Conjunto 14/2026 aprovou a NT 2025.002 v1.60, novos eventos e DANFE RTC, com primeira implantação em 14/12/2026.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-04",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Documentação técnica oficialmente aprovada",
+      "norma": "Ato Técnico Conjunto RFB/Sufis/CGIBS nº 14/2026; NT 2025.002 v1.60",
+      "antes": "Vigoravam versões anteriores dos schemas e validações da NF-e/NFC-e para a RTC.",
+      "depois": "A versão 1.60 acrescenta campos e flexibilizações, com etapas em 14/12/2026, 22/03/2027 e 26/04/2027; também são aprovadas NT 2026.011 v1.00 e NT 2026.010 v1.10.",
+      "providencias": "Atualizar e homologar ERP/emissor por filial; testar devoluções, notas de crédito/débito, ajustes de operações anteriores e arredondamentos. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Portal NF-e — informe da versão 1.60",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx"
+        },
+        {
+          "titulo": "CGIBS — Ato Técnico Conjunto nº 14/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
+        }
+      ],
+      "observacoes": "Flexibilização de validação não é dispensa de informação correta. O impacto para LE Logística é indireto quando o documento próprio for CT-e.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "2026-nfse-nt009-releases123-producao",
+      "titulo": "Releases 1, 2 e 3 da NT 009 da NFS-e entram em produção",
+      "resumo": "A NFS-e nacional passou a operar os Releases 1 a 3 da NT 009 v1.02, com novos fatos geradores, ajustes IBS/CBS, validações e endpoints.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Implantação técnica em produção",
+      "norma": "Nota Técnica CGNFS-e nº 009, versão 1.02 — Releases 1, 2 e 3",
+      "antes": "Os releases estavam previstos/documentados, mas ainda não operavam integralmente no ambiente de produção.",
+      "depois": "Os releases passam a operar em produção em 07/12/2026, com novos endpoints e regras técnicas.",
+      "providencias": "Validar schemas, endpoints, procurações e integração com a Calculadora de Tributos por CNPJ emissor. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Portal NFS-e — implantação dos Releases 1, 2 e 3",
+          "url": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro"
+        }
+      ],
+      "observacoes": "Não altera CT-e/MDF-e. Não rejeição até 31/12/2026 não elimina a desconformidade dos campos ausentes.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "2026-anvisa-re4730-re4731-recolhimentos",
+      "titulo": "Anvisa suspende lotes de antibióticos, dobutamina e diluentes",
+      "resumo": "As RE Anvisa 4.730 e 4.731/2026 determinaram suspensão, recolhimento ou apreensão de medicamentos e diluentes com desvios de qualidade ou ausência de registro.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Recolhimento",
+        "Rastreabilidade"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Normas publicadas — medidas de fiscalização sanitária",
+      "norma": "Resoluções-RE Anvisa nº 4.730/2026 e nº 4.731/2026",
+      "antes": "Os lotes/produtos não estavam abrangidos pelas medidas específicas divulgadas nessas resoluções.",
+      "depois": "Ficam suspensos/recolhidos os lotes indicados de amoxicilina+clavulanato, Hytamicina e dobutamina; diluentes Bacwater sem registro são apreendidos.",
+      "providencias": "Bloquear no ERP/WMS, conferir estoque/pedidos/trânsito, segregar unidades e acionar Qualidade, fornecedor e Vigilância Sanitária. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — suspensão e recolhimento de medicamentos",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-lotes-de-dois-antibioticos"
+        }
+      ],
+      "observacoes": "Não altera automaticamente ICMS-ST; LE Logística somente se houver custódia ou transporte.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "2026-anvisa-re4779-re4793-semaglutida",
+      "titulo": "Anvisa registra Ozivy e Glinovy à base de semaglutida",
+      "resumo": "As RE Anvisa 4.779 e 4.793/2026 aprovaram Ozivy para controle de peso e Glinovy para diabetes tipo 2.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Registro sanitário",
+        "GLP-1"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Normas publicadas — registro sanitário",
+      "norma": "Resoluções-RE Anvisa nº 4.779/2026 e nº 4.793/2026",
+      "antes": "Os produtos ainda não possuíam os registros sanitários divulgados.",
+      "depois": "Ozivy e Glinovy passam a ter registros nas indicações e apresentações aprovadas.",
+      "providencias": "Antes de cadastrar ou comprar, validar registro, apresentação, detentor, conservação, preço CMED e NCM/CEST/ICMS-ST por UF. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — novas canetas de semaglutida",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida"
+        }
+      ],
+      "observacoes": "Registro sanitário não cria automaticamente preço CMED ou benefício de IBS/CBS.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "2026-dec13194-cgibs23-regulamentos",
       "titulo": "Decreto 13.194 e Resolução CGIBS 23 alteram regulamentos da CBS e do IBS",
       "resumo": "As normas detalham substituição de documentos fiscais, preservação de créditos, brindes, doações, antecipações, emissão documental e estrutura da DeRE.",
