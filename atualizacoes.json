@@ -1,6 +1,309 @@
 {
   "atualizacoes": [
     {
+      "id": "mg-decreto-49326-2026-cte-simplificado",
+      "titulo": "MG amplia o agrupamento no CT-e Simplificado e revoga a previsão de EPEC",
+      "resumo": "O Decreto nº 49.326/2026 permite agrupar prestações que terminem em municípios distintos da mesma UF, atendidos os demais requisitos do CT-e Simplificado.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-04",
+      "uf": [
+        "MG"
+      ],
+      "tema": [
+        "CT-e",
+        "CT-e Simplificado",
+        "ICMS",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual",
+      "norma": "Decreto MG nº 49.326/2026, arts. 1º a 3º; RICMS/MG, Anexo V, Parte 1, art. 97, § 10, III, b, e art. 98, § 6º; Ajuste SINIEF 26/2026",
+      "antes": "A redação dada pelo Decreto MG nº 49.099/2025 exigia que as prestações terminassem no mesmo município. O art. 98, § 6º, disciplinava o EPEC.",
+      "depois": "O critério passou a ser a mesma UF de término. O § 6º do art. 98 foi revogado.",
+      "providencias": "Revisar o agrupamento por UF no emissor de CT-e e testar a contingência homologada. Aplicar nos fluxos sujeitos ao RICMS/MG, respeitando os demais critérios do agrupamento.",
+      "fontes": [
+        {
+          "titulo": "ALMG — Decreto nº 49.326/2026",
+          "url": "https://www.almg.gov.br/legislacao-mineira/texto/DEC/49326/2026/original"
+        },
+        {
+          "titulo": "ALMG — Decreto nº 49.099/2025",
+          "url": "https://www.almg.gov.br/legislacao-mineira/texto/DEC/49099/2025/"
+        },
+        {
+          "titulo": "SEF-MG — índice de publicação",
+          "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/novidades/indice_mes_atual.html"
+        }
+      ],
+      "observacoes": "Validar a implantação técnica da contingência no autorizador aplicável. Para o tomador farmacêutico, o efeito direto depende do fluxo de transporte.",
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "ro-decreto-32311-2026-estorno-perdas",
+      "titulo": "RO torna sem efeito o ato sobre procedimentos de estorno por perdas",
+      "resumo": "O Decreto nº 32.311/2026 torna sem efeito a inclusão dos arts. 47-A e 47-B do RICMS/RO e extingue processos administrativos em curso decorrentes da aplicação do ato anterior.",
+      "publicacao": "2026-12-01",
+      "vigencia": "2026-12-01",
+      "uf": [
+        "RO"
+      ],
+      "tema": [
+        "ICMS",
+        "Estorno de crédito",
+        "Estoque"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Ato tornado sem efeito",
+      "norma": "Decreto RO nº 32.311/2026, arts. 1º a 3º; Decreto RO nº 31.964/2026; RICMS/RO, arts. 47-A e 47-B",
+      "antes": "O Decreto nº 31.964/2026 havia incluído procedimentos específicos para estorno de créditos relativos a mercadorias atingidas por perdas e ocorrências correlatas.",
+      "depois": "O ato anterior foi tornado sem efeito. Ficam extintos os processos administrativos em curso decorrentes da sua aplicação.",
+      "providencias": "Validar os fluxos de perdas, vencimentos e sinistros aplicáveis a estabelecimentos em RO. Revisar parametrizações criadas especificamente para os arts. 47-A e 47-B e aplicar a disciplina geral confirmada para cada situação.",
+      "fontes": [
+        {
+          "titulo": "SEFIN-RO — Decreto nº 32.311/2026",
+          "url": "https://legislacao.sefin.ro.gov.br/documentos/3614#page=1"
+        }
+      ],
+      "observacoes": "Recuperação de publicação de 01/12. O decreto trata do procedimento específico e dos processos em curso.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "sp-rc-33977-2026-difal-ie-consumidor-final",
+      "titulo": "SP esclarece o responsável pelo DIFAL quando o consumidor final tem inscrição estadual",
+      "resumo": "A Consultoria Tributária paulista analisa a condição de contribuinte pela atividade efetivamente exercida. Uma inscrição aberta para obrigações acessórias é insuficiente para definir essa condição.",
+      "publicacao": "2026-12-04",
+      "vigencia": "",
+      "uf": [
+        "SP"
+      ],
+      "tema": [
+        "ICMS",
+        "DIFAL",
+        "Cadastro fiscal"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Consulta tributária",
+      "norma": "Resposta à Consulta Tributária SP nº 33.977/2026, itens 7 a 12; LC nº 87/1996, art. 4º, § 2º; RICMS/SP, arts. 2º, 9º e 10-A",
+      "antes": "A responsabilidade já decorria da LC nº 87/1996 e do RICMS/SP. A dúvida submetida ao fisco era como tratar destinatário com inscrição estadual mantida para fins cadastrais.",
+      "depois": "A resposta confirmou a responsabilidade do vendedor na venda interestadual a consumidor final paulista não contribuinte e do destinatário quando este for contribuinte e comprar como consumidor final.",
+      "providencias": "Revisar a classificação fiscal dos destinatários paulistas e validar o indicador de IE e o DIFAL no ERP com base na atividade real e na finalidade da aquisição.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-SP — RC nº 33.977/2026",
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/RC33977_2026.aspx"
+        }
+      ],
+      "observacoes": "Resposta individual publicada em 04/12. A análise de hospitais depende da atividade de cada estabelecimento. A consulta aplica a legislação vigente ao caso relatado.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "sp-rc-40048-2026-devolucao-marketplace",
+      "titulo": "SP orienta sobre devolução por contribuinte em vendas por marketplace",
+      "resumo": "A SEFAZ-SP orienta que o adquirente contribuinte emita o documento de devolução e que o crédito seja conferido com a operação original.",
+      "publicacao": "2026-12-04",
+      "vigencia": "",
+      "uf": [
+        "SP"
+      ],
+      "tema": [
+        "ICMS",
+        "NF-e",
+        "Devoluções",
+        "Comércio eletrônico"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Consulta tributária",
+      "norma": "Resposta à Consulta Tributária SP nº 40.048/2026, itens 12 a 18; RICMS/SP, arts. 4º, IV, 59, 125, I, 136, I, a, e 182",
+      "antes": "A legislação paulista já atribuía ao adquirente contribuinte ou obrigado à emissão a formalização da devolução, inclusive parcial.",
+      "depois": "A orientação confirma que a NF-e de entrada pelo fornecedor cabe nas hipóteses legais para adquirente não contribuinte ou dispensado de emitir. Na hipótese consultada, a devolução por contribuinte exige documento próprio. Em destaque a maior, o crédito é limitado ao valor da operação original, proporcional à devolução. Em destaque a menor, cabe NF complementar.",
+      "providencias": "Testar a conferência da chave original, base, alíquota, CST e valor do imposto nas entradas de devolução. Tratar DC-e e NF-e original como documentos insuficientes para a devolução pelo contribuinte na hipótese analisada.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-SP — RC nº 40.048/2026",
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/RC40048_2026.aspx"
+        }
+      ],
+      "observacoes": "Resposta individual sobre a legislação paulista. O caso trata de mercadoria recebida e depois devolvida.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "sp-rc-40022-2026-deposito-terceiro",
+      "titulo": "SP esclarece tratamento de mercadorias em depósito comum de terceiro",
+      "resumo": "Para o caso consultado, a remessa interestadual a depósito comum de terceiro em SP e a saída subsequente seguem as regras gerais do ICMS e da ST, quando cabível.",
+      "publicacao": "2026-12-04",
+      "vigencia": "",
+      "uf": [
+        "SP"
+      ],
+      "tema": [
+        "ICMS",
+        "ICMS-ST",
+        "Armazenagem",
+        "NF-e"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Consulta tributária",
+      "norma": "Resposta à Consulta Tributária SP nº 40.022/2026, itens 9 a 15; RICMS/SP, Anexo VII; Portaria CAT nº 31/2019",
+      "antes": "O RICMS/SP e a Portaria CAT nº 31/2019 já previam tratamento próprio conforme a qualificação do estabelecimento e o fluxo efetuado.",
+      "depois": "A resposta aplica as regras gerais ao depósito comum do caso e afasta o procedimento de remessa e retorno simbólicos nas condições relatadas.",
+      "providencias": "Validar a qualificação fiscal do prestador de armazenagem antes de definir CFOP, documentação de saída e tratamento da ST em operações semelhantes.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-SP — RC nº 40.022/2026",
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/RC40022_2026.aspx"
+        }
+      ],
+      "observacoes": "Resposta individual. A análise depende da qualificação do depositário e de eventual acordo entre as UFs.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "federal-in-rfb-2352-2026-habilitacao-beneficios",
+      "titulo": "Receita Federal padroniza pedidos de habilitação a benefícios e regimes federais",
+      "resumo": "A IN RFB nº 2.352/2026 disciplina requerimentos e requisitos gerais para regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-04",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Regimes especiais",
+        "Benefícios fiscais",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Norma publicada e vigente",
+      "norma": "IN RFB nº 2.352/2026, arts. 1º a 7º, 15 e 16; Lei nº 14.973/2024, art. 43, § 2º",
+      "antes": "Havia regras procedimentais específicas, inclusive dispositivos das IN RFB nº 2.121/2022 e 1.370/2013, parcialmente revogados pelo art. 15.",
+      "depois": "A instrução consolida procedimentos e estabelece requisitos gerais, incluindo regularidade cadastral, DTE, CND ou CPEND, Cadin e FGTS, observadas as exceções e regras específicas.",
+      "providencias": "Nos pedidos federais abrangidos, conferir requisitos, certidões e o fluxo digital aplicável. Mapear os processos federais que utilizavam os dispositivos revogados.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — IN RFB nº 2.352/2026",
+          "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=154937"
+        },
+        {
+          "titulo": "DOU de 04/12/2026, edição extra, p. 11",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=601&pagina=11"
+        }
+      ],
+      "observacoes": "Efeitos condicionados à existência de pedido ou programa abrangido. O ato disciplina benefícios operacionalizados pela Receita Federal.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "ba-edital-pge-02-2026-transacao-icms-prazo",
+      "titulo": "BA recebe adesões à transação de ICMS inscrito em dívida ativa até 18/12",
+      "resumo": "O Edital de Transação por Adesão PGE nº 2/2026 oferece condições para regularizar débitos elegíveis de ICMS. A adesão e o pagamento do DAE da parcela inicial ou única formalizam a transação.",
+      "publicacao": "2026-09-12",
+      "vigencia": "2026-09-15",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS",
+        "Dívida ativa",
+        "Calendário de obrigatoriedades"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Prazo recuperado",
+      "norma": "Edital de Transação por Adesão PGE-BA nº 2/2026, itens 2, 4 e 8; Lei BA nº 14.727/2024; Decreto BA nº 23.622/2025",
+      "antes": "O edital foi publicado em setembro e abriu a adesão em 15/09/2026.",
+      "depois": "O prazo de adesão se encerra em 18/12/2026. Para a categoria elegível, o desconto sobre juros e multas pode chegar a 95% à vista. A adesão depende do pagamento previsto no DAE.",
+      "providencias": "Consultar a elegibilidade de eventuais débitos no portal oficial. Avaliar condições, simulação, confissão da dívida e desistência aplicável antes de aderir.",
+      "fontes": [
+        {
+          "titulo": "Governo da Bahia — confirmação oficial do prazo",
+          "url": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386092/audio-transacao-tributaria-pode-reduzir-dividas-com-icms-em-ate-95-e-tem"
+        },
+        {
+          "titulo": "PGE-BA — Portal da Dívida Ativa",
+          "url": "https://dividaativa.pge.ba.gov.br/portal-divida-ativa/portal/transacao-fiscal"
+        }
+      ],
+      "observacoes": "A data no campo vigência corresponde à abertura da adesão. Trata-se de prazo recuperado de edital publicado em setembro.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
       "id": "pe-decreto-61284-2026-icms-st-farmaceuticos",
       "titulo": "PE: ICMS-ST de produtos farmacêuticos migra para o RICMS em janeiro",
       "resumo": "Decreto 61.284/2026 revoga os Decretos 28.247/2005 e 42.563/2015 e incorpora as regras de ICMS-ST de produtos farmacêuticos ao Anexo 37 do RICMS/PE.",
