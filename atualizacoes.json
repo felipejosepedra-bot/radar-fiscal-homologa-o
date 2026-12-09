@@ -1,6 +1,849 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-convenio-icms-166-2026-anexo-xiv-cest-farmaceuticos",
+      "titulo": "Nacional — medicamentos e correlatos: Confaz substitui a tabela CEST a partir de janeiro",
+      "resumo": "O Convênio ICMS nº 166/2026 substitui integralmente o Anexo XIV do Convênio nº 142/2018. A nova tabela reorganiza os códigos de medicamentos e de outros produtos farmacêuticos com efeitos em 1º de janeiro de 2027.",
+      "publicacao": "2026-12-09",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "CEST",
+        "NCM",
+        "Medicamentos",
+        "Materiais hospitalares"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração de anexo com efeitos futuros",
+      "norma": "Convênio ICMS nº 166/2026, cláusulas primeira e segunda; Convênio ICMS nº 142/2018, Anexo XIV",
+      "antes": "A tabela anterior distinguia, entre outros casos, medicamentos de referência das listas positiva, negativa e neutra, com CEST 13.001.00, 13.001.01 e 13.001.02.",
+      "depois": "Os medicamentos de referência NCM 3003/3004, exceto veterinários, constam em 13.001.00. A tabela também consolida os itens principais de genéricos, similares e outros medicamentos nos CEST 13.002.00 a 13.004.00 e reescreve o anexo de correlatos.",
+      "providencias": "Antes de 01/01/2027, mapear SKU por descrição, NCM e CEST, revisar cadastro e matriz de ICMS-ST por UF no ERP e testar NF-e de venda, devolução e transferência. Conferir os tratamentos estaduais de ST, antecipação e base de cálculo.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União — edição de 09/12/2026, início do Despacho CONFAZ nº 58 (p. 104)",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução indexada do Convênio ICMS nº 166/2026",
+          "url": "https://converterofx.com/blog/convenio-icms-166-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PE — RICMS, Decreto nº 61.284/2026, correspondência estadual de CEST",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61284_2026.htm"
+        },
+        {
+          "titulo": "SEFAZ-SP — Anexo IX em redação histórica, códigos CEST anteriores",
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-CAT-68-de-2019.aspx"
+        }
+      ],
+      "observacoes": "Vigência em 09/12/2026 e efeitos em 01/01/2027. Risco de enquadramento e XML incorretos. Para o transporte, efeito indireto na conferência documental. A Imprensa Nacional não retornou o texto para esta consulta. O link oficial aponta para o início do despacho e a reprodução indexada identifica o ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ba-decreto-24942-2026-nfe-correcoes-retornos-perdas",
+      "titulo": "BA — NF-e: Bahia ajusta correções e adota novos procedimentos para devoluções e perdas",
+      "resumo": "A Bahia altera o art. 83 do RICMS e incorpora procedimentos nacionais para perdas, redução de valores ou quantidades, pagamento antecipado e recusa de entrega.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "NF-e",
+        "Devoluções",
+        "Perdas de estoque",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual",
+      "norma": "Decreto BA nº 24.942/2026, art. 1º e art. 8º, I; RICMS/BA, art. 83, XII-A, XII-B e § 8º; Ajustes SINIEF 13/2024, 14/2024 e 49/2025",
+      "antes": "O art. 83 regulava situações específicas de emissão de NF-e. A nova redação passa a explicitar as hipóteses de correção e anulação e acrescenta remissão ao Ajuste 49/2025.",
+      "depois": "O inciso XII-A prevê correção em até 168 horas da entrega nas hipóteses indicadas, sem circulação decorrente da correção. O inciso XII-B prevê até 72 horas nas hipóteses do Ajuste 14/2024. Em 01/01/2027 o § 8º habilita a aplicação dos procedimentos do Ajuste 49/2025 nas quatro operações indicadas.",
+      "providencias": "Testar no ERP os tipos de nota de débito e crédito e os eventos de entrega, perda e retorno. Validar a regra temporal aplicável a cada cenário, em especial na transição, e alinhar o fluxo com as transportadoras.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 24.942/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1371329"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — p. 1",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — p. 4",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=4"
+        }
+      ],
+      "observacoes": "Risco de crédito indevido, baixa incorreta do estoque ou anulação fora do prazo. Aplicação conforme sujeição da operação às regras baianas. O endereço oficial da EGBA não retornou o conteúdo para esta consulta. Dispositivos conferidos na cópia da edição do DOE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "ba-decreto-24942-2026-cte-substituicao",
+      "titulo": "BA — CT-e: Bahia limita a um o documento substituto por erro",
+      "resumo": "O Decreto nº 24.942/2026 explicita o limite de um CT-e substituto por documento emitido com erro e a impossibilidade de cancelar o substituto.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "CT-e",
+        "Substituição de valores",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Alteração de regulamento estadual",
+      "norma": "Decreto BA nº 24.942/2026, art. 1º; RICMS/BA, regras de substituição de valores, §§ 11 e 15; Ajuste SINIEF 9/2007",
+      "antes": "O regulamento já tratava da substituição de valores no CT-e nos casos de erro que preservassem a natureza da prestação.",
+      "depois": "O § 11 remete aos procedimentos do Ajuste 9/2007 e o § 15 fixa um substituto por CT-e com erro, sem cancelamento posterior do substituto.",
+      "providencias": "Revisar a alçada de aprovação antes de emitir CT-e substituto e testar o bloqueio de emissão em duplicidade no sistema de transporte. Conferir o documento no recebimento do frete.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 24.942/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1371329"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — p. 2",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=2"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — p. 4",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=4"
+        }
+      ],
+      "observacoes": "Risco de documento de frete sem correção pelo fluxo habitual. Aplicável a prestações sujeitas à regra baiana. O endereço oficial da EGBA não retornou o conteúdo para esta consulta. Dispositivos conferidos na cópia da edição do DOE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "ms-decreto-16818-2026-cte-simplificado-valor-menor",
+      "titulo": "MS — CT-e Simplificado: valor a menor passa a ser corrigido por substituição",
+      "resumo": "O Decreto nº 16.818/2026 disciplina a correção de valor informado a menor no CT-e Simplificado e dispensa o evento indicado no regulamento para essa hipótese.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "CT-e Simplificado",
+        "Obrigações acessórias",
+        "Substituição de valores"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual",
+      "norma": "Decreto MS nº 16.818/2026, arts. 3º e 10; Anexo XV, Subanexo XIII, art. 4º-B, §§ 3º e 4º, do RICMS/MS",
+      "antes": "O art. 4º-B disciplinava a emissão do CT-e Simplificado antes do acréscimo do procedimento específico para valores a menor.",
+      "depois": "Para erro comprovado que preserve a natureza da prestação, a correção de valor a menor é feita por CT-e substituto. O CT-e de complemento e o evento indicado no inciso XV do § 1º do art. 20-A ficam fora desse fluxo.",
+      "providencias": "Teste imediato no emissor de CT-e, com checagem da vinculação à prestação e escrituração no Bloco D. Aplicar quando a prestação estiver sujeita à legislação sul-mato-grossense.",
+      "fontes": [
+        {
+          "titulo": "Legislação oficial de MS — Decreto nº 16.818/2026",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/ff5f9d989c75552a04258ec7004f38bf?OpenDocument="
+        },
+        {
+          "titulo": "Diário Oficial de MS nº 12.354 — p. 5",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/08/DO12354_08_12_2026.pdf#page=5"
+        }
+      ],
+      "observacoes": "Risco de documento incorreto e conciliação de frete inconsistente. Para os tomadores, efeito indireto no recebimento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "ms-decreto-16819-2026-nfe-recusa-evento-cte",
+      "titulo": "MS — recusa de entrega: NF-e e CT-e ganham novos procedimentos de retorno",
+      "resumo": "O Decreto nº 16.819/2026 distingue recusa total, não localização e recusa parcial, conforme a condição do destinatário. A regra prevê eventos de insucesso no transporte nas hipóteses indicadas.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "NF-e",
+        "CT-e",
+        "Recusa de entrega",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto MS nº 16.819/2026, art. 1º; art. 226, §§ 1º a 3º, do RICMS/MS; Ajuste SINIEF 49/2025, cláusula quinta",
+      "antes": "O retorno já era acobertado pelo documento fiscal do remetente com registro do motivo da não entrega. O decreto detalha o procedimento eletrônico e a emissão por tipo de recusa.",
+      "depois": "A partir de 01/01/2027, recusa total ou não localização gera NF-e de entrada, finalidade 5 tipo 03. Na recusa parcial, o remetente emite nota de crédito tipo 06 se o destinatário é não contribuinte, ou o destinatário contribuinte emite nota de débito tipo 09. O transportador registra o evento de insucesso pertinente nos casos de recusa total ou não localização.",
+      "providencias": "Testar no ERP os três cenários, os papéis do remetente e destinatário e a vinculação ao XML de origem. Configurar os eventos no emissor de transporte até 01/01/2027.",
+      "fontes": [
+        {
+          "titulo": "Legislação oficial de MS — Decreto nº 16.819/2026",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/1670f50a67e1858504258ec700538baf?OpenDocument="
+        },
+        {
+          "titulo": "Diário Oficial de MS nº 12.354 — p. 7",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/08/DO12354_08_12_2026.pdf#page=7"
+        }
+      ],
+      "observacoes": "Risco de retorno desacobertado, estorno incorreto e desconciliação do estoque. Aplicação sujeita à legislação de MS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "ms-decreto-16819-2026-nfe-perda-estoque-estorno",
+      "titulo": "MS — perdas de estoque: NF-e de saída passa a documentar a baixa e o estorno",
+      "resumo": "O art. 224-H do RICMS/MS passa a disciplinar a NF-e de saída e a escrituração do estorno do crédito de ICMS nas perdas de estoque.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "NF-e",
+        "ICMS",
+        "Estorno de crédito",
+        "Perdas de estoque"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto MS nº 16.819/2026, art. 1º; art. 224-H do RICMS/MS; Ajuste SINIEF 49/2025, cláusula terceira",
+      "antes": "O estorno por perda já era disciplinado pela legislação estadual. O decreto acrescenta o art. 224-H com procedimento documental específico.",
+      "depois": "A partir de 01/01/2027, emitir e escriturar a NF-e de saída nas perdas por extravio, perecimento, deterioração, furto ou roubo. Estornar o ICMS anteriormente creditado, quando houver.",
+      "providencias": "Vincular baixas de estoque por perdas ao fluxo de NF-e e testar a escrituração e os controles de lote até 01/01/2027.",
+      "fontes": [
+        {
+          "titulo": "Legislação oficial de MS — Decreto nº 16.819/2026",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/1670f50a67e1858504258ec700538baf?OpenDocument="
+        },
+        {
+          "titulo": "Diário Oficial de MS nº 12.354 — p. 7",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/08/DO12354_08_12_2026.pdf#page=7"
+        }
+      ],
+      "observacoes": "Risco de manutenção de crédito indevido e divergência entre estoque físico e fiscal. Aplicável ao titular de estoque sujeito ao RICMS/MS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ms-decreto-16819-2026-nfe-entrega-futura-pagamento",
+      "titulo": "MS — entrega futura: pagamento antecipado exige NF-e de débito",
+      "resumo": "O Decreto nº 16.819/2026 prevê NF-e de débito no pagamento antecipado e referência à chave desse documento na NF-e da saída efetiva.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "NF-e",
+        "Venda para entrega futura",
+        "Pagamento antecipado"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto MS nº 16.819/2026, art. 3º; Anexo XV, art. 62, §§ 6º e 7º, do RICMS/MS; Ajuste SINIEF 49/2025, cláusula segunda",
+      "antes": "A venda para entrega futura já possuía disciplina estadual. O ato acrescenta os parágrafos para pagamento antecipado total ou parcial.",
+      "depois": "A partir de 01/01/2027, o antecipado gera NF-e de débito, finalidade 6 e tipo 06, CFOP 5.922 ou 6.922 e sem destaque do ICMS. A NF-e de venda efetiva referencia a chave e destaca o ICMS, quando devido.",
+      "providencias": "Revisar a integração financeiro-faturamento e testar o vínculo entre adiantamento e entrega efetiva até 01/01/2027.",
+      "fontes": [
+        {
+          "titulo": "Legislação oficial de MS — Decreto nº 16.819/2026",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/1670f50a67e1858504258ec700538baf?OpenDocument="
+        },
+        {
+          "titulo": "Diário Oficial de MS nº 12.354 — p. 10",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/08/DO12354_08_12_2026.pdf#page=10"
+        }
+      ],
+      "observacoes": "Risco de destaque em momento incorreto ou duplicidade. Impacto depende da existência de operações de entrega futura sujeitas ao RICMS/MS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ms-decreto-16819-2026-nfe-reducao-valor-quantidade",
+      "titulo": "MS — NF-e: redução de valores ou quantidades passa a usar nota de crédito",
+      "resumo": "A partir de janeiro, o remetente deve emitir NF-e de entrada como nota de crédito para reduzir valores ou quantidades quando a NF-e de saída não puder ser cancelada.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "NF-e",
+        "Nota de crédito",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto MS nº 16.819/2026, arts. 3º e 4º; Anexo XV, art. 9º-A, e Subanexo XII, art. 17-A, do RICMS/MS; Ajuste SINIEF 49/2025, cláusula quarta",
+      "antes": "A legislação disciplinava nota complementar, correção e cancelamento. O art. 9º-A passa a prever recurso específico para reduzir os valores de NF-e cuja saída não possa ser cancelada.",
+      "depois": "O remetente emite NF-e de entrada na modalidade redução de valores, referencia o XML original, fundamenta a redução e informa os valores ou quantidades a deduzir. O § 2º do art. 17-A remete a esse procedimento ou à nota complementar conforme a hipótese.",
+      "providencias": "Homologar redução parcial por item e conferir ICMS, CFOP, quantidades e chave referenciada até 01/01/2027.",
+      "fontes": [
+        {
+          "titulo": "Legislação oficial de MS — Decreto nº 16.819/2026",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/1670f50a67e1858504258ec700538baf?OpenDocument="
+        },
+        {
+          "titulo": "Diário Oficial de MS nº 12.354 — p. 10",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/08/DO12354_08_12_2026.pdf#page=10"
+        }
+      ],
+      "observacoes": "Risco de ajuste em duplicidade ou redução sem vínculo com a operação de origem. Aplicação condicionada às operações sujeitas à legislação de MS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-convenio-icms-160-2026-barras-acessibilidade",
+      "titulo": "PB, CE e PA — barras de apoio: Confaz autoriza isenção para itens de acessibilidade",
+      "resumo": "O Convênio ICMS nº 160/2026 autoriza 11 estados, entre eles PB, CE e PA, a conceder isenção nas operações com barras de apoio especificadas e a tratar créditos tributários anteriores.",
+      "publicacao": "2026-12-09",
+      "vigencia": "",
+      "uf": [
+        "AC",
+        "AP",
+        "CE",
+        "GO",
+        "MA",
+        "MG",
+        "PA",
+        "PB",
+        "RO",
+        "RR",
+        "RS"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção",
+        "NCM",
+        "Acessibilidade"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Autorização sujeita a ratificação e adoção estadual",
+      "norma": "Convênio ICMS nº 160/2026, cláusulas primeira a terceira",
+      "antes": "A autorização específica decorre do novo convênio. O tratamento até sua aplicação depende da legislação vigente em cada estado.",
+      "depois": "A autorização alcança barras de apoio para pessoa com deficiência física, NCM 8302.41.00, e créditos tributários das operações até a ratificação. Valores já pagos ou compensados ficam sem restituição ou compensação pela medida.",
+      "providencias": "Checar descrição e NCM dos produtos. Acompanhar a ratificação nacional e o ato estadual de cada UF antes de habilitar isenção no ERP.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União — edição de 09/12/2026, início do Despacho CONFAZ nº 58 (p. 104)",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução indexada do Convênio ICMS nº 160/2026",
+          "url": "https://converterofx.com/blog/convenio-icms-160-de-4-de-dezembro-de-2026"
+        }
+      ],
+      "observacoes": "Vigência na ratificação nacional, ainda sem confirmação. Eventual benefício ligado à mercadoria. Aplicação depende de UF, descrição e ato estadual. A Imprensa Nacional não retornou o texto para esta consulta. O link oficial aponta para o início do despacho e a reprodução indexada identifica o ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-convenio-icms-157-2026-prorrogacao-condicionantes",
+      "titulo": "Nacional — benefícios de ICMS: Confaz prorroga autorização sobre condicionantes federais até 2028",
+      "resumo": "O Convênio ICMS nº 157/2026 estende a autorização do Convênio nº 28/2026 para casos de desenquadramento decorrente do art. 4º da LC nº 224/2025.",
+      "publicacao": "2026-12-09",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "Tributos federais",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Prorrogação sujeita a ratificação",
+      "norma": "Convênio ICMS nº 157/2026; Convênio ICMS nº 28/2026, cláusula terceira; LC nº 224/2025, art. 4º",
+      "antes": "O Convênio nº 28/2026 previa efeitos até 31/12/2026 e autorizava o tratamento de condicionantes federais nas hipóteses especificadas.",
+      "depois": "O ato prorroga a autorização até 31/12/2028 e preserva a previsão de efeitos desde 01/01/2026, após a entrada em vigor do ato modificador pela ratificação nacional.",
+      "providencias": "Inventariar benefícios efetivamente fruídos com essas condicionantes e cruzar a ratificação com o tratamento de cada UF antes de ajustar o ERP.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União — edição de 09/12/2026, início do Despacho CONFAZ nº 58 (p. 104)",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução indexada do Convênio ICMS nº 157/2026",
+          "url": "https://converterofx.com/blog/convenio-icms-157-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEF-MG — implementação do Convênio nº 28/2026 em MG",
+          "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/atos_confaz/atos_confaz_ano_2026.html"
+        }
+      ],
+      "observacoes": "Vigência do modificador na ratificação, ainda sem confirmação. A prorrogação alcança as condicionantes descritas. A Imprensa Nacional não retornou o texto para esta consulta. O link oficial aponta para o início do despacho e a reprodução indexada identifica o ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "mt-convenio-icms-155-2026-isencao-administracao-publica",
+      "titulo": "MT — compras públicas: Confaz autoriza flexibilizar comprovação do desconto de ICMS",
+      "resumo": "O Convênio ICMS nº 155/2026 autoriza Mato Grosso a dispensar a condição do desconto de ICMS prevista no Convênio nº 73/2004 e a convalidar atos anteriores nas condições estaduais.",
+      "publicacao": "2026-12-09",
+      "vigencia": "",
+      "uf": [
+        "MT"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Autorização sujeita a ratificação e adoção estadual",
+      "norma": "Convênio ICMS nº 155/2026; Convênio ICMS nº 73/2004, cláusula primeira, §§ 5º e 6º",
+      "antes": "O § 5º exigia a dedução do valor da isenção no preço e sua demonstração no documento fiscal. O § 6º autorizava a dispensa pelo Acre.",
+      "depois": "O § 6º passa a incluir Mato Grosso e o modificador autoriza MT a convalidar atos anteriores conforme a legislação estadual.",
+      "providencias": "Checar eventual operação ou prestação interna destinada ao Poder Executivo de MT e entidades abrangidas. Verificar ratificação e disciplina local antes de modificar a NF-e ou o CT-e.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União — edição de 09/12/2026, início do Despacho CONFAZ nº 58 (p. 104)",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução indexada do Convênio ICMS nº 155/2026",
+          "url": "https://converterofx.com/blog/convenio-icms-155-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-MT — redação anterior do Convênio ICMS nº 73/2004",
+          "url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/07fa81bed2760c6b84256710004d3940/86381281023883f004256f26004f1a18"
+        }
+      ],
+      "observacoes": "Mudança relacionada especificamente a MT. Não há operação interna elegível confirmada. A Imprensa Nacional não retornou o texto para esta consulta. O link oficial aponta para o início do despacho e a reprodução indexada identifica o ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "rs-convenio-icms-164-2026-st-pneumaticos",
+      "titulo": "RS — pneumáticos: Confaz retira o estado da lista do acordo interestadual de ST",
+      "resumo": "O Convênio ICMS nº 164/2026 modifica a lista de estados do Convênio nº 102/2017. A Bahia segue na lista, assim como CE, PA, PB e PE.",
+      "publicacao": "2026-12-09",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "RS"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Pneumáticos",
+        "Operações interestaduais"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Alteração de acordo com efeitos futuros",
+      "norma": "Convênio ICMS nº 164/2026; Convênio ICMS nº 102/2017, cláusula primeira, com redação do Convênio nº 90/2026",
+      "antes": "A redação de julho já excluía São Paulo, mantinha o RS e já previa exceções para os quatro CEST especificados.",
+      "depois": "A partir de 01/01/2027, a nova redação suprime o RS da lista e conserva as exceções dos CEST 16.005.00, 16.006.00, 16.007.01 e 16.009.00.",
+      "providencias": "Checar o regime interno no RS, as responsabilidades entre origem e destino e outros acordos aplicáveis, antes de revisar retenção de mercadorias ou cadastro de compras de frota.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União — edição de 09/12/2026, início do Despacho CONFAZ nº 58 (p. 104)",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução indexada do Convênio ICMS nº 164/2026",
+          "url": "https://converterofx.com/blog/convenio-icms-164-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "CONFAZ — Convênio ICMS nº 90/2026, redação anterior",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV090_26"
+        }
+      ],
+      "observacoes": "Vigência em 09/12/2026 e efeitos em 01/01/2027. Para transportadoras, conferência condicionada às compras abrangidas. A Imprensa Nacional não retornou o texto para esta consulta. O link oficial aponta para o início do despacho e a reprodução indexada identifica o ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "rs-decreto-59112-2026-st-higiene-perfumaria",
+      "titulo": "RS — higiene e perfumaria: saída do ICMS-ST passa para julho de 2027",
+      "resumo": "O Decreto nº 59.112/2026 posterga a saída do regime de ST para higiene pessoal, perfumaria, cosméticos e outros itens do Decreto nº 58.626/2026, inclusive com reflexos no estoque e crédito fiscal.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2027-07-01",
+      "uf": [
+        "RS"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Higiene pessoal",
+        "Perfumaria",
+        "Estoque"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de vigência e prazos",
+      "norma": "Decreto RS nº 59.112/2026; Decreto RS nº 58.626/2026; RICMS/RS, Livro V, art. 59",
+      "antes": "A exclusão do regime para os itens relacionados estava programada para 01/01/2027.",
+      "depois": "A saída passa para 01/07/2027. Nos casos abrangidos, o levantamento de estoque será em 30/06 e a emissão da NF-e do crédito e a apropriação da primeira parcela até 31/07/2027.",
+      "providencias": "Reprogramar matriz fiscal e calendário de estoque para os CEST cobertos. Simples Nacional deve verificar o procedimento de restituição indicado pela Receita Estadual.",
+      "fontes": [
+        {
+          "titulo": "Receita Estadual do RS — comunicado específico sobre o Decreto nº 59.112/2026",
+          "url": "https://receita.fazenda.rs.gov.br/08-12-2026-icms-st-prorrogada-para-julho-de-2027-a-exclusao-de-mercadorias-do-regime-de-substituicao-tributaria"
+        }
+      ],
+      "observacoes": "Aplicação depende do sortimento e das operações sujeitas ao RICMS/RS. Risco de interromper prematuramente a retenção.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ba-decreto-24942-2026-credito-fabricantes-luvas",
+      "titulo": "BA — luvas de borracha natural: incentivo a fabricantes é prorrogado até 2028",
+      "resumo": "O Decreto nº 24.942/2026 prorroga o incentivo fiscal de fabricantes de luvas de borracha natural previsto no Decreto nº 7.721/1999.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS",
+        "Incentivo fiscal",
+        "Luvas de borracha natural"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação estadual",
+      "norma": "Decreto BA nº 24.942/2026, arts. 6º, I, e 8º; Decreto BA nº 7.721/1999",
+      "antes": "O Decreto nº 7.721/1999 disciplinava incentivos aos fabricantes abrangidos com prazo de vigência.",
+      "depois": "O prazo foi prorrogado até 31/12/2028 para os fabricantes enquadrados.",
+      "providencias": "Validar efeitos comerciais em compras com fornecedores enquadrados. Aplicar o incentivo exclusivamente à atividade e às operações expressamente abrangidas.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 24.942/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1371329"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — p. 4",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=4"
+        }
+      ],
+      "observacoes": "Efeito potencial no custo de aquisição para a cadeia de distribuição. O endereço oficial da EGBA não retornou o conteúdo para esta consulta. Dispositivos conferidos na cópia da edição do DOE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pa-doe-20261126-acordao10100-medicamento-ncm-conv87",
+      "titulo": "Pará publica decisão sobre isenção do Convênio 87/2002 e NCM atualizada",
+      "resumo": "Acórdão 10.100 da 2ª CPJ do Pará, julgado em 15/10/2026 e publicado no DOE de 26/11/2026, manteve isenção em operação com medicamento destinado à Administração Pública quando a divergência de NCM decorria apenas da atualização da nomenclatura, permanecendo coincidentes descrição e apresentação do item 101.",
+      "publicacao": "2026-11-26",
+      "vigencia": "",
+      "uf": [
+        "PA"
+      ],
+      "tema": [
+        "ICMS",
+        "DIFAL",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "NCM",
+        "Jurisprudência administrativa"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Acórdão administrativo publicado — orientação interpretativa, sem alteração de convênio",
+      "norma": "Acórdão nº 10.100, 2ª CPJ/PA; art. 42 do Anexo II do RICMS/PA; Convênio ICMS 87/2002",
+      "antes": "Controvérsia fiscal do caso: autuação considerava NCM divergente da descrita no Anexo Único do Convênio ICMS 87/2002, ainda que relacionada à atualização da nomenclatura.",
+      "depois": "Decisão no caso concreto manteve isenção e afastou a exigência ao reconhecer correspondência da descrição/apresentação do medicamento do item 101; o art. 42 do Anexo II do RICMS/PA foi interpretado como abrangendo operações internas e interestaduais destinadas a órgão público, sem afastamento automático por mera atualização de NCM.",
+      "providencias": "Oncoexo: documentar correspondência entre NCM histórica/atual e descrição/apresentação de medicamentos vendidos para órgãos públicos no Pará; preservar cadastro, XML e fundamento legal. Não estender automaticamente a decisão a outras NCMs/operações nem alterar WinThor sem validação. Med Fest: depende de confirmação da operação/estabelecimento. LE Logística: sem benefício de transporte criado pela decisão.",
+      "fontes": [
+        {
+          "titulo": "DOE/PA de 26/11/2026, página 11 — Acórdão 10.100",
+          "url": "https://www.ioepa.com.br/arquivos/2026/2026.11.26.DOE.pdf#page=11"
+        },
+        {
+          "titulo": "CONFAZ — Convênio ICMS 87/2002",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        }
+      ],
+      "observacoes": "Julgamento em 15/10/2026, publicação em 26/11/2026. Decisão administrativa específica, não norma geral nem mudança no texto do Convênio 87/2002. Não publicar identificadores de contribuintes/processos.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv136-tenecteplase",
+      "titulo": "Convênio 136/2026 inclui tenecteplase 25 mg e altera NCM de referência para 2027",
+      "resumo": "A ratificação nacional do Convênio ICMS 136/2026 em 07/12/2026 altera o inciso XVI do Convênio 140/2001: a tenecteplase, antes 40 e 50 mg na NCM 3004.90.99, passa a constar com 25, 40 e 50 mg na NCM 3004.90.19, produzindo efeitos em 01/01/2027.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Convênio 140/2001",
+        "NCM",
+        "Apresentação"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — mudança de NCM e de concentração com efeitos futuros",
+      "norma": "Convênio ICMS 136/2026; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Inciso XVI do Convênio 140/2001: Tenecteplase 40 mg e 50 mg, NCM 3004.90.99.",
+      "depois": "Inciso XVI passa a descrever Tenecteplase 25 mg, 40 mg e 50 mg, NCM 3004.90.19; efeitos a partir de 01/01/2027.",
+      "providencias": "Oncoexo: cruzar descrições/registro Anvisa, concentrações e NCM do cadastro de tenecteplase; verificar incorporação e condições estaduais PE/PB/CE/BA/PA, CFOP, CST e crédito antes de atualizar WinThor 203/514/4000; evitar aplicar a mudança antes de sua data de efeitos. Med Fest: confirmar efetiva operação. LE Logística: impacto tributário direto não demonstrado.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 136/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV136_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 140/2001 (redação anterior)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2001/CV140_01"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Convênio publicado em 18/11/2026 e ratificado em 07/12/2026. Diferença de concentração e NCM nacional comprovada; ainda não confirmada aplicação de forma idêntica por todos os estados. Não representa exclusão geral de tenecteplase.",
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv135-omalizumabe-item273",
+      "titulo": "Convênio 135/2026: omalizumabe muda de apresentação no item 273 em 2028",
+      "resumo": "Convênio 135/2026, ratificado em 07/12/2026, substitui a redação do item 273 do Convênio ICMS 87/2002: omalizumabe 150 mg em frasco-ampola de pó liofilizado dá lugar à referência a seringas preenchidas de 75 mg e 150 mg, com efeitos em 01/01/2028.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2028-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "Convênio 87/2002",
+        "Alteração de apresentação"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — substituição de apresentação com efeitos em 2028",
+      "norma": "Convênio ICMS 135/2026, cláusula primeira, II, item 273; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Item 273 do Convênio ICMS 87/2002: Omalizumabe 150 mg, pó liofilizado por frasco-ampola; fármaco NCM 3002.13.00 e medicamento NCM 3002.15.90.",
+      "depois": "Item 273 passa a descrever Omalizumabe 75 mg e 150 mg em seringa preenchida, com as mesmas classificações NCM de fármaco 3002.13.00 e de medicamento 3002.15.90. A apresentação em frasco-ampola deixa de aparecer na nova redação nacional, que produz efeitos em 01/01/2028.",
+      "providencias": "Oncoexo: segregar produtos e apresentações de omalizumabe em frasco-ampola versus seringas, revisar o efeito futuro por filial e fornecedor/destinatário antes da mudança de isenção ou cadastro no WinThor. Med Fest: enquadramento depende de operação/estabelecimento. LE Logística: sem mudança tributária do frete.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 135/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV135_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 87/2002 (redação anterior)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Publicação original do Convênio 135 em 18/11/2026; ratificação 07/12/2026. Efeito apenas em 2028. Não se pode afirmar perda imediata de isenção da apresentação antiga em cada estado sem validar a internalização estadual.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv135-deferiprona-item31",
+      "titulo": "Convênio 135/2026: deferiprona 1.000 mg passa a constar do item 31 para 2027",
+      "resumo": "Ratificação nacional no DOU de 07/12/2026 do Convênio ICMS 135/2026, que altera o item 31 do Convênio 87/2002: além da deferiprona 500 mg, prevê comprimido revestido de liberação modificada de 1.000 mg, com efeitos a partir de 01/01/2027.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "Convênio 87/2002"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — alteração de anexo com efeitos futuros",
+      "norma": "Convênio ICMS 135/2026, cláusula primeira, I, item 31; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Item 31: Deferiprona 500 mg por comprimido. Fármaco deferiprona NCM 2942.00.00; medicamento NCM 3003.90.58/3004.90.49.",
+      "depois": "Item 31: mantém 500 mg por comprimido e passa a listar Deferiprona 1.000 mg, comprimido revestido de liberação modificada; NCMs do item mantidas (fármaco 2942.00.00, medicamentos 3003.90.58/3004.90.49). Produz efeitos em 01/01/2027.",
+      "providencias": "Oncoexo: localizar registros de deferiprona 500/1000 mg por apresentação, identificar vendas a órgãos públicos, conferir legislação de cada filial PE/PB/CE/BA/PA e requisitos do Convênio 87/2002 antes de parametrizar WinThor rotinas 514/4000. Med Fest: aplicabilidade depende de confirmação da operação/estabelecimento. LE Logística: sem efeito direto no imposto sobre frete.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 135/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV135_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 87/2002 (redação de referência)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Convênio celebrado em 17/11 e publicado em 18/11/2026; fato novo monitorado é a ratificação de 07/12. Ratificação nacional confirmada; incorporação/alcance por PE, PB, CE, BA e PA não comprovados. Não presumir isenção automática, especialmente sem conferência de destinatário e apresentação.",
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
       "id": "mg-decreto-49326-2026-cte-simplificado",
       "titulo": "MG amplia o agrupamento no CT-e Simplificado e revoga a previsão de EPEC",
       "resumo": "O Decreto nº 49.326/2026 permite agrupar prestações que terminem em municípios distintos da mesma UF, atendidos os demais requisitos do CT-e Simplificado.",
