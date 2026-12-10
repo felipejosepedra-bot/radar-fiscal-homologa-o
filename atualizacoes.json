@@ -1,6 +1,102 @@
 {
   "atualizacoes": [
     {
+      "id": "ba-decreto-24942-2026-importacao-atacadista-requisito-30",
+      "titulo": "BA — importação atacadista: revogada a exigência de destinar 30% a outras UFs",
+      "resumo": "O Decreto nº 24.942/2026 elimina o inciso II do art. 7º-C do Decreto nº 7.799/2000. A redução do ICMS na importação atacadista continua condicionada aos demais requisitos legais.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS",
+        "Importação",
+        "Atacado",
+        "Benefícios fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Revogação de requisito para benefício fiscal",
+      "norma": "Decreto BA nº 24.942/2026, arts. 7º, II, e 8º; Decreto BA nº 7.799/2000, art. 7º-C, II",
+      "antes": "Um dos requisitos da redução de base de cálculo, com carga de 4%, era destinar a outras UFs pelo menos 30% do valor das operações subsequentes com as mercadorias recebidas do exterior.",
+      "depois": "O inciso II foi revogado. As demais condições do art. 7º-C continuam aplicáveis, inclusive credenciamento e exclusão das mercadorias sujeitas à ST por antecipação.",
+      "providencias": "Validar o estabelecimento importador, o credenciamento, a operação e a mercadoria com o fiscal. Se enquadrado, revisar a regra de elegibilidade e testar a base no ERP antes de aplicar a carga reduzida.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 24.942/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1371329"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — edição de 08/12/2026, p. 4",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=4"
+        },
+        {
+          "titulo": "SEFAZ-BA — Decreto nº 7.799/2000, redação anterior",
+          "url": "https://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2000_7799.pdf#page=24"
+        }
+      ],
+      "observacoes": "Risco de aplicar a carga reduzida a operação excluída ou sem os requisitos restantes. Impacto direto condicionado a importação por estabelecimento atacadista abrangido na BA. O endereço oficial da EGBA não retornou o conteúdo na consulta. Dispositivo modificador conferido na cópia da edição do DOE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ba-decreto-24942-2026-diferimento-insumos-farmaceuticos",
+      "titulo": "BA — insumos farmacêuticos: diferimento na importação prorrogado até 2028",
+      "resumo": "O Decreto nº 24.942/2026 prorroga por dois anos o diferimento na importação de insumos para medicamentos e suplementos de uso humano por fabricantes habilitados na Bahia.",
+      "publicacao": "2026-12-08",
+      "vigencia": "2026-12-08",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS",
+        "Importação",
+        "Diferimento",
+        "Medicamentos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de diferimento",
+      "norma": "Decreto BA nº 24.942/2026, arts. 3º e 8º; Decreto BA nº 6.734/1997, art. 2º, XXXI",
+      "antes": "A redação anterior do inciso XXXI permitia o diferimento até 31/12/2026, na importação de insumos para fabricação de medicamentos ou suplementos para uso humano, excetuados petrolato e polietilenoglicol, nas condições previstas.",
+      "depois": "O prazo final foi ampliado para 31/12/2028. A regra alcança fabricantes com aprovação técnica de incentivo fiscal e difere o recolhimento para a saída do produto industrializado.",
+      "providencias": "Na cadeia de compras, verificar se a prorrogação se reflete em contratos com fabricantes abrangidos. Se houver estabelecimento fabricante habilitado na BA, conferir a extensão do calendário no ERP e a documentação de aprovação.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 24.942/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1371329"
+        },
+        {
+          "titulo": "Cópia do Diário Oficial da Bahia — edição de 08/12/2026, p. 4",
+          "url": "https://www.escavador.com/diarios/29004268/DOEBA/P/2026-12-08?page=4"
+        },
+        {
+          "titulo": "SEFAZ-BA — texto consolidado anterior do Decreto nº 6.734/1997",
+          "url": "https://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_1997_6734.pdf"
+        }
+      ],
+      "observacoes": "Efeito indireto para distribuidores quando um fornecedor industrial estiver abrangido. O endereço oficial da EGBA não retornou o conteúdo na consulta. Dispositivo modificador conferido na cópia da edição do DOE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-convenio-icms-166-2026-anexo-xiv-cest-farmaceuticos",
       "titulo": "Nacional — medicamentos e correlatos: Confaz substitui a tabela CEST a partir de janeiro",
       "resumo": "O Convênio ICMS nº 166/2026 substitui integralmente o Anexo XIV do Convênio nº 142/2018. A nova tabela reorganiza os códigos de medicamentos e de outros produtos farmacêuticos com efeitos em 1º de janeiro de 2027.",
