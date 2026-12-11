@@ -1,6 +1,443 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-nt-2025-002-rtc-v161-validacoes",
+      "titulo": "Nacional — NF-e e NFC-e: versão 1.61 altera 11 validações da Reforma Tributária",
+      "resumo": "A NT 2025.002-RTC v1.61 tem aplicação técnica imediata e altera o conjunto de validações da v1.60. O cronograma das três etapas anteriores permanece em 14/12/2026, 22/03/2027 e 26/04/2027.",
+      "publicacao": "2026-12-09",
+      "vigencia": "2026-12-09",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "Notas técnicas",
+        "IBS",
+        "CBS"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Nota técnica publicada — revisão de validações",
+      "norma": "NT 2025.002-RTC v1.61, histórico de alterações e cronograma, versão anterior v1.60",
+      "antes": "A v1.60 continha o escalonamento do leiaute e das regras, com a matriz anterior de validações.",
+      "depois": "A v1.61 cria UB122-12, que valida a indicação de apropriação via NF para cCredPres, revisa oito regras (N11-10, N12-110, UB62-10, UB89b-10, UB99b-10, UB120-20, W11-10 e W16-10) e remove UB62a-10 e UB63-10. O histórico oficial indica implantação imediata dos ajustes da v1.61 em homologação e produção.",
+      "providencias": "Confirmar a versão do emissor e testar as regras dos XML de devolução, notas de crédito e débito, crédito presumido e internação quando aplicável. Manter os testes das etapas de 14/12, 22/03 e 26/04 conforme o cronograma anterior.",
+      "fontes": [
+        {
+          "titulo": "MOC NF-e/NFC-e — histórico oficial de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "SVRS — publicação da NT v1.61 em 09/12",
+          "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+        },
+        {
+          "titulo": "Portal Nacional NF-e — arquivo da NT v1.61",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YtdheW9Fohk%3D"
+        }
+      ],
+      "observacoes": "Risco de rejeição imediata em XML abrangidos. A revisão técnica da NF-e/NFC-e tem os efeitos e datas descritos no histórico oficial. O arquivo do Portal Nacional não abriu na consulta. A publicação e o cronograma foram confirmados na SVRS e no MOC.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-nt-2026-011-v100-eventos-rtc-nfe",
+      "titulo": "Nacional — NF-e e NFC-e: novos eventos de devolução, recusa e créditos de IBS/CBS",
+      "resumo": "A NT 2026.011 v1.00 consolida eventos da Reforma Tributária e cria novos fluxos em duas etapas. A primeira entra em produção em 18/01/2027 e a segunda em 05/04/2027, com marcos próprios por evento.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-01-18",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "Notas técnicas",
+        "IBS",
+        "CBS",
+        "Eventos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Nota técnica publicada — novos eventos fiscais",
+      "norma": "NT 2026.011 v1.00; Ato Técnico Conjunto nº 14/2026, art. 1º, I, b",
+      "antes": "Os eventos já existentes eram documentados no conjunto das versões anteriores da NT 2025.002. A v1.60 separou os eventos em documentação própria.",
+      "depois": "Primeira etapa em homologação em 11/01 e produção em 18/01/2027, com 211122 (crédito de CBS por devolução de vendas anteriores a janeiro/2027) e 211134 (aceite de crédito por emissão de nota de débito). Segunda etapa em homologação em 08/03 e produção a partir de 05/04/2027, com pagamento antecipado, estornos e ajustes, observados marcos específicos.",
+      "providencias": "Preparar cenários de devolução da transição, aceite de crédito em recusa parcial e estorno em homologação. Validar a destinação do 211122 ao Ambiente Nacional e dos demais novos eventos ao autorizador previsto na NT. Conferir o gatilho legal de cada evento antes de emitir.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional NF-e — texto integral da NT 2026.011",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=lCYgbVn2A%2FA%3D"
+        },
+        {
+          "titulo": "MOC NF-e/NFC-e — histórico oficial de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        },
+        {
+          "titulo": "DOU de 04/12/2026 — Ato Técnico Conjunto nº 14/2026",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=4URZVQmKGDI%3D"
+        }
+      ],
+      "observacoes": "O ato de aprovação foi publicado em 04/12 e o portal SVRS lista a NT em 07/12. As datas técnicas correspondem à disponibilidade do serviço. A obrigatoriedade depende do evento e da hipótese da legislação. Risco de crédito perdido ou apuração assistida divergente.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-nt-2026-010-v110-danfe-preco-comercial",
+      "titulo": "Nacional — DANFE: versão 1.10 inclui preço comercial e disciplina total impresso",
+      "resumo": "A NT 2026.010 v1.10 altera o DANFE da Reforma Tributária. O cronograma oficial da nova versão indica produção até janeiro de 2027, com regra transitória de impressão dos valores comerciais.",
+      "publicacao": "2026-12-04",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "DANFE",
+        "Notas técnicas",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Nova versão técnica — leiaute de impressão",
+      "norma": "NT 2026.010 v1.10 e v1.00; Ato Técnico Conjunto nº 14/2026, art. 1º, I, c",
+      "antes": "A v1.00 tratava do novo leiaute, com marco de produção de 01/12/2026.",
+      "depois": "A v1.10 prevê campo para preservar o preço unitário comercial anunciado ou pactuado, regras transitórias para valores comerciais, acréscimos e descontos e conciliação com vNFTot quando informado. O cronograma da versão indica até janeiro de 2027, sem dia determinado.",
+      "providencias": "Atualizar o modelo de DANFE e testar preço, descontos, frete e total impresso com os XML de venda. Separar a regra de impressão da apuração prevista para a operação.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional NF-e — NT 2026.010 v1.10",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=bKlqICSxX2g%3D"
+        },
+        {
+          "titulo": "DOU de 04/12/2026 — Ato Técnico Conjunto nº 14/2026",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=4URZVQmKGDI%3D"
+        },
+        {
+          "titulo": "MOC NF-e/NFC-e — histórico oficial de implantação",
+          "url": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/HistoricoDeImpla.html"
+        }
+      ],
+      "observacoes": "A data de publicação é a da aprovação no DOU. A NT técnica indica o mês de dezembro e o cronograma da v1.10 informa somente o mês limite de produção. A versão anterior permanece documentada no histórico.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-sinief-41-2026-danfe-tipo2-valor",
+      "titulo": "Nacional — DANFE Simplificado Tipo 2: Confaz limita uso a operações abaixo de R$ 200 mil",
+      "resumo": "O Ajuste SINIEF 41/2026 altera o § 5º-D da cláusula nona do Ajuste 7/2005. O limite vale quando se opta pela NF-e em operações previstas para NFC-e.",
+      "publicacao": "2026-12-10",
+      "vigencia": "2026-12-10",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "DANFE",
+        "Documentos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração nacional com efeitos imediatos",
+      "norma": "Ajuste SINIEF 41/2026, cláusula primeira, I, e cláusula terceira, I; Ajuste SINIEF 7/2005, cláusula nona, § 5º-D",
+      "antes": "O DANFE Tipo 2 já era previsto na opção por NF-e em operações de NFC-e. A redação anterior consultada não trazia esse teto.",
+      "depois": "A forma simplificada fica condicionada ao valor total da operação inferior a R$ 200 mil e às especificações do MOC. O valor exatamente igual ao teto fica fora da hipótese.",
+      "providencias": "Verificar emissão e impressão nas operações em que a UF admite NF-e em lugar da NFC-e. Preparar DANFE cabível para operação a partir do limite e testar parametrização antes de usar o Tipo 2.",
+      "fontes": [
+        {
+          "titulo": "DOU de 10/12/2026, Seção 1, edição 232, p. 86 — Ajustes SINIEF",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=86"
+        },
+        {
+          "titulo": "Reprodução do Ajuste SINIEF 41/2026",
+          "url": "https://converterofx.com/blog/ajuste-sinief-41-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-MS — redação estadual anterior que já previa o Tipo 2",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7382b3a89b695e7a04256b1f00725c1e/ff5f9d989c75552a04258ec7004f38bf?OpenDocument="
+        }
+      ],
+      "observacoes": "Risco de DANFE inadequado quando o fluxo de substituição da NFC-e é utilizado. O link aponta para a página específica do DOU. O acesso direto ao DOU falhou e a conferência foi feita também em reprodução indexada do ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-sinief-41-2026-cancelamento-nfe-contingencia",
+      "titulo": "Nacional — NF-e: cancelamento por substituição em contingência ganha novo marco",
+      "resumo": "A partir de 05/05/2027, o Ajuste SINIEF 41/2026 disciplina o registro de evento para cancelamento de NF-e com DANFE Tipo 2 quando outra NF-e em contingência acoberta a mesma operação.",
+      "publicacao": "2026-12-10",
+      "vigencia": "2027-05-05",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Contingência",
+        "Cancelamento",
+        "Documentos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração nacional com efeitos futuros",
+      "norma": "Ajuste SINIEF 41/2026, cláusula primeira, II, cláusula segunda e cláusula terceira, II; Ajuste SINIEF 7/2005, cláusulas décima segunda-A e décima quinta-A",
+      "antes": "O Ajuste 7/2005 já disciplinava o cancelamento e os procedimentos de contingência. O modificador dá nova redação à cláusula décima segunda-A e inclui o evento específico entre os eventos da NF-e.",
+      "depois": "A NF-e com DANFE Tipo 2 poderá ser cancelada por evento, referenciando outra NF-e em contingência para a mesma operação. Limite nacional de até 168 horas contadas da autorização de uso, sujeito a prazo menor por UF.",
+      "providencias": "Configurar o fluxo de contingência e impedir documentos duplicados. Conferir o prazo da UF e testar o vínculo entre as chaves antes de 05/05/2027.",
+      "fontes": [
+        {
+          "titulo": "DOU de 10/12/2026, Seção 1, edição 232, p. 86 — Ajustes SINIEF",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=86"
+        },
+        {
+          "titulo": "Reprodução do Ajuste SINIEF 41/2026",
+          "url": "https://converterofx.com/blog/ajuste-sinief-41-de-4-de-dezembro-de-2026"
+        }
+      ],
+      "observacoes": "Vigência do ato em 10/12. Efeitos do procedimento em 05/05/2027. As 168 horas deste caso correm da autorização da NF-e. O link aponta para a página específica do DOU. O acesso direto ao DOU falhou e a conferência foi feita também em reprodução indexada do ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-sinief-43-2026-nfce-contingencia",
+      "titulo": "Nacional — NFC-e: Confaz revisa transmissão e impressão em contingência",
+      "resumo": "O Ajuste SINIEF 43/2026 altera os procedimentos de NFC-e emitida em contingência. As novas regras produzem efeitos em 05/04/2027.",
+      "publicacao": "2026-12-10",
+      "vigencia": "2027-04-05",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFC-e",
+        "Contingência",
+        "Documentos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração nacional com efeitos futuros",
+      "norma": "Ajuste SINIEF 43/2026, cláusulas primeira a terceira; Ajuste SINIEF 19/2016, cláusulas décima primeira, décima terceira e décima quarta",
+      "antes": "O Ajuste 19/2016 disciplinava alternativas e formalidades de contingência. A transmissão posterior já era prevista para a modalidade de geração prévia.",
+      "depois": "O texto exige data e hora com minutos e segundos do início da contingência. Fixa transmissão logo após a normalização e até o primeiro dia útil seguinte à emissão. Na hipótese prevista, caracteriza a emissão na impressão do DANFE em contingência, sujeita à autorização posterior. Revoga os dispositivos indicados no ato.",
+      "providencias": "Revisar a fila de retransmissão, registro de horário e impressão de contingência no emissor. Confirmar se o estabelecimento emite NFC-e e homologar as alterações até 05/04.",
+      "fontes": [
+        {
+          "titulo": "DOU de 10/12/2026, Seção 1, edição 232, p. 86 — Ajustes SINIEF",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=86"
+        },
+        {
+          "titulo": "Reprodução do Ajuste SINIEF 43/2026",
+          "url": "https://converterofx.com/blog/ajuste-sinief-43-de-4-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-MG — disciplina anterior da contingência da NFC-e",
+          "url": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/Perguntas-Frequentes/respostas_iii/index.html"
+        }
+      ],
+      "observacoes": "Vigência em 10/12 e efeitos em 05/04/2027. Risco de documento pendente de autorização após a contingência. O link aponta para a página específica do DOU. O acesso direto ao DOU falhou e a conferência foi feita também em reprodução indexada do ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-convenio-icms-142-2026-suspensao-farmacia-popular-drawback",
+      "titulo": "Nacional — ICMS: condicionantes de suspensão passam a abranger Farmácia Popular e drawback",
+      "resumo": "O Convênio ICMS 142/2026 inclui as condicionantes de suspensão relacionadas aos tributos federais e acrescenta ao Anexo Único dois convênios setoriais. A vigência depende de ratificação nacional.",
+      "publicacao": "2026-12-09",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção",
+        "Medicamentos",
+        "PIS/Cofins",
+        "IPI",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração de convênio — ratificação a confirmar",
+      "norma": "Convênio ICMS 142/2026; Convênio ICMS 132/2026, nova cláusula segunda-A e Anexo Único, itens 38 e 39",
+      "antes": "O Convênio 132/2026 tratava das condicionantes de desoneração ou redução de PIS/Pasep, Cofins e IPI para os atos de seu anexo, que ainda não listava os Convênios 27/1990 e 81/2008.",
+      "depois": "Inclui condicionantes de suspensão, acrescenta a isenção de ICMS das importações enquadradas no drawback integrado suspensão e as operações abrangidas do Programa Farmácia Popular. O ato prevê efeitos retroativos a 24/11/2026 após ratificação nacional.",
+      "providencias": "Identificar operações que se enquadrem efetivamente nos Convênios 27/1990 ou 81/2008. Verificar ratificação e legislação da UF e manter a documentação do enquadramento antes de alterar o ERP.",
+      "fontes": [
+        {
+          "titulo": "DOU de 09/12/2026 — Despacho CONFAZ nº 58, p. 104",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=104"
+        },
+        {
+          "titulo": "Reprodução integral do Despacho nº 58/2026",
+          "url": "https://atlaspublico.com.br/regulacao/dou/despacho-n-58-de-8-de-dezembro-de-2026-980822"
+        },
+        {
+          "titulo": "SEFAZ-MT — Convênio 132/2026, texto-base",
+          "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/07fa81bed2760c6b84256710004d3940/7f01e6fa3e306d2203258eb3004c5127?OpenDocument="
+        }
+      ],
+      "observacoes": "A pesquisa de atos declaratórios não confirmou ratificação. O enquadramento em comércio eletrônico, por si só, é distinto das condições dos dois convênios. O link direto ao DOU não abriu.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "rs-decreto-59114-2026-icms-elevidys-duvyzat",
+      "titulo": "RS — Elevidys e Duvyzat: isenções de ICMS prorrogadas até 2028",
+      "resumo": "O Decreto RS 59.114/2026 prorroga os benefícios sobre operações abrangidas com os dois medicamentos para distrofia muscular de Duchenne. A prorrogação produz efeitos em 01/01/2027.",
+      "publicacao": "2026-12-09",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "RS"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção",
+        "Medicamentos",
+        "Doenças raras"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação estadual com efeitos futuros",
+      "norma": "Decreto RS 59.114/2026; RICMS/RS, Livro I, art. 9º, CCXXXVI e CCXLIII",
+      "antes": "As isenções de Elevidys e Duvyzat tinham vigência programada até 31/12/2026, observadas suas condições específicas.",
+      "depois": "O novo decreto prorroga a aplicação até 31/12/2028 para as operações que atendam à descrição e às demais condições.",
+      "providencias": "Verificar o produto, o destino e a operação. Se abrangidos, conferir o prazo da regra fiscal no ERP antes de faturar em janeiro e manter a documentação da isenção.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial do RS — publicação específica do Decreto nº 59.114/2026",
+          "url": "https://www.diariooficial.rs.gov.br/materia?id=1514397"
+        },
+        {
+          "titulo": "Receita Estadual RS — disciplina anterior dos medicamentos",
+          "url": "https://atendimento.receita.rs.gov.br/upload/arquivos/202605/27145629-mini-ricms-produtos-farmaceuticos-v26052026.pdf"
+        },
+        {
+          "titulo": "Atlas Público — referência aos dispositivos do Decreto nº 59.114",
+          "url": "https://atlaspublico.com.br/estados/rs/noticias/rs-altera-regulamento-do-icms-e-leva-a-2028-prazos-de-109153"
+        }
+      ],
+      "observacoes": "Vigência em 09/12 e efeitos em 01/01. A página específica do DOE abriu sem texto legível na consulta. A prorrogação foi cotejada com a referência à edição e a versão oficial anterior.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-prs-76-2026-aprovacao-cbs-referencia-2027",
+      "titulo": "Nacional — CBS: Senado aprova referência de 10,5% para 2027",
+      "resumo": "O Plenário do Senado aprovou o PRS 76/2026 em 09/12, com referência de 10,5% e redutor de 39,7% nas alíquotas das operações públicas previstas. A tramitação oficial indica encaminhamento à promulgação.",
+      "publicacao": "2026-12-09",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Reforma Tributária",
+        "Compras públicas",
+        "Formação de preço"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Marco legislativo — texto aprovado, promulgação e publicação a confirmar",
+      "norma": "Projeto de Resolução do Senado nº 76/2026, arts. 1º a 3º; Parecer nº 266/2026-Plen/SF",
+      "antes": "A alíquota de referência para 2027 estava em tramitação. A votação do Plenário ainda estava pendente.",
+      "depois": "O Plenário aprovou os percentuais de referência e de redução previstos para 2027. O redutor de 39,7% é para as operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive suas importações, nas hipóteses previstas.",
+      "providencias": "Usar o texto aprovado em simulações de preços e contratos, aplicando os redutores previstos para cada operação em cenário separado. Aguardar a publicação da resolução para parametrização definitiva.",
+      "fontes": [
+        {
+          "titulo": "Senado Federal — tramitação oficial do PRS nº 76/2026",
+          "url": "https://www25.senado.leg.br/pt_BR/web/atividade/materias/-/materia/176876"
+        },
+        {
+          "titulo": "Senado Notícias — resultado da votação de 09/12",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+        }
+      ],
+      "observacoes": "Data se refere à aprovação pelo Plenário. O Senado indicava encaminhamento à promulgação na consulta de 10/12. A alíquota efetiva depende das regras de transição e do tratamento próprio da operação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "ba-decreto-24942-2026-importacao-atacadista-requisito-30",
       "titulo": "BA — importação atacadista: revogada a exigência de destinar 30% a outras UFs",
       "resumo": "O Decreto nº 24.942/2026 elimina o inciso II do art. 7º-C do Decreto nº 7.799/2000. A redução do ICMS na importação atacadista continua condicionada aos demais requisitos legais.",
