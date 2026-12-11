@@ -19,6 +19,25 @@
   },
   "relatorios": [
     {
+      "id": "radar-tributario-medicamentos-2026-12-11",
+      "radar": "Radar Tributário de Medicamentos",
+      "data": "2026-12-11",
+      "titulo": "Radar Tributário de Medicamentos — NF-e, SINIEF, Farmácia Popular e estoque do SUS — 11/12/2026",
+      "resumo": "Foram confirmadas novidades materiais em validações da NF-e/NFC-e, DANFE e contingência, condicionantes de ICMS para Farmácia Popular e controle integrado de estoques do SUS. Não houve alteração geral nova de ICMS-ST, CFOP, CEST ou MVA de medicamentos.",
+      "conteudo": "Período: 05 a 11/12/2026.\n\n1. NF-e/NFC-e — NT 2025.002-RTC v1.61. Publicada em 09/12/2026, com aplicação técnica imediata. A revisão altera 11 validações, cria a UB122-12 e mantém o cronograma estrutural de 14/12/2026, 22/03/2027 e 26/04/2027. Impacto: risco de rejeição nos XML abrangidos. Ação: atualizar o emissor, testar devoluções, notas de crédito/débito e crédito presumido. Relevância: Oncoexo MUITO ALTO; LE Logística BAIXO, salvo se emitir NF-e nos fluxos atingidos.\n\n2. Ajuste SINIEF 41/2026. Publicado e vigente em 10/12/2026; o limite inferior a R$ 200 mil para DANFE Simplificado Tipo 2 tem efeito imediato. O novo cancelamento por substituição em contingência produzirá efeitos em 05/05/2027. Ação: validar parametrização do Tipo 2 e preparar vínculo entre NF-e original e substituta em contingência, observando prazo estadual eventualmente menor que 168 horas. Relevância: Oncoexo MÉDIO; LE Logística BAIXO, pois a aplicabilidade depende do uso desse fluxo de NF-e.\n\n3. Convênio ICMS 142/2026. Publicado em 09/12/2026, pendente de ratificação nacional para eficácia. Inclui o Convênio ICMS 81/2008 (Farmácia Popular) e o Convênio ICMS 27/1990 (drawback suspensão) nas condicionantes do Convênio ICMS 132/2026, com efeitos previstos desde 24/11/2026 após ratificação. Não altera genericamente ICMS-ST de medicamentos. Ação: identificar operações efetivamente enquadradas, confirmar ratificação e incorporação pela UF antes de mudar o ERP. Relevância: Oncoexo MÉDIO; LE Logística BAIXO.\n\n4. Lei 15.573/2026. Publicada em 07/12/2026 e vigente em 05/06/2027. Determina que a gestão do SUS controle, por sistema integrado e em tempo real, o consumo e o estoque de medicamentos e produtos para saúde. Não cria obrigação geral direta para todas as distribuidoras privadas, mas pode gerar exigências contratuais e de integração para fornecedores do SUS. Ação: mapear contratos públicos e acompanhar atos técnicos de implementação. Relevância: Oncoexo MÉDIO; LE Logística BAIXO.\n\nNão foi identificada, no período, nova alteração nacional material em CFOP, CEST, MVA ou ICMS-ST geral de medicamentos. A atualização da Agenda Regulatória da Anvisa pela Portaria 1.351/2026 é planejamento regulatório e não criou obrigação operacional nova de distribuição nesta semana.\n\nAplicabilidade à Med Fest depende de confirmação da operação/estabelecimento.",
+      "origem": "Execução do agendamento",
+      "completude": "Relatório completo recuperado",
+      "observacoes": "Relatório original de monitoramento; consultar a legislação vigente na fonte oficial.",
+      "uf": [
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-12-10-nfe-nfce-danfe-cbs-icms",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-12-10",

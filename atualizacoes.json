@@ -42,7 +42,8 @@
       ],
       "observacoes": "Risco de rejeição imediata em XML abrangidos. A revisão técnica da NF-e/NFC-e tem os efeitos e datas descritos no histórico oficial. O arquivo do Portal Nacional não abriu na consulta. A publicação e o cronograma foram confirmados na SVRS e no MOC.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MUITO ALTO",
@@ -191,7 +192,8 @@
       ],
       "observacoes": "Risco de DANFE inadequado quando o fluxo de substituição da NFC-e é utilizado. O link aponta para a página específica do DOU. O acesso direto ao DOU falhou e a conferência foi feita também em reprodução indexada do ato.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -236,7 +238,8 @@
       ],
       "observacoes": "Vigência do ato em 10/12. Efeitos do procedimento em 05/05/2027. As 168 horas deste caso correm da autorização da NF-e. O link aponta para a página específica do DOU. O acesso direto ao DOU falhou e a conferência foi feita também em reprodução indexada do ato.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -335,7 +338,8 @@
       ],
       "observacoes": "A pesquisa de atos declaratórios não confirmou ratificação. O enquadramento em comércio eletrônico, por si só, é distinto das condições dos dois convênios. O link direto ao DOU não abriu.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -1794,7 +1798,8 @@
       ],
       "observacoes": "A lei fixa vacância de 180 dias e dirige o controle à gestão do SUS.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
