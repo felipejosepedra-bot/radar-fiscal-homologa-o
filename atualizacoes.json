@@ -1,6 +1,98 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-resolucao-senado-61-2026-cbs-referencia-redutor-2027",
+      "titulo": "Nacional — CBS de 2027: Senado promulga referência de 10,5% e redutor de 39,7% nas compras públicas",
+      "resumo": "A Resolução do Senado 61/2026 fixa a referência da CBS e o redutor para as contratações públicas abrangidas no exercício de 2027. A transição reduz em 0,1 ponto percentual a alíquota aplicável nas operações do regime geral sujeitas à alíquota integral.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Reforma Tributária",
+        "Compras públicas",
+        "Formação de preço"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Resolução promulgada e publicada",
+      "norma": "Resolução do Senado nº 61/2026, arts. 1º a 3º, e LC nº 214/2025, arts. 347, 349 e 472",
+      "antes": "O PRS 76/2026 havia sido aprovado pelo Plenário em 09/12. A fixação dos percentuais ainda aguardava promulgação e publicação.",
+      "depois": "A referência para 2027 é 10,5%. Com a redução transitória de 0,1 ponto percentual, a alíquota integral no regime geral é de 10,4% nas operações sujeitas a essa regra. Nas operações abrangidas contratadas pela administração pública direta, autarquias e fundações públicas, inclusive suas importações, aplica-se o redutor de 39,7% sobre a alíquota pertinente, observadas as exceções legais.",
+      "providencias": "Homologar a atualização do ERP para vigência em 01/01/2027. Testar cenários de operação integral, redução ou alíquota zero quando aplicável e contratações públicas enquadradas. Revisar preços, propostas e contratos com base na natureza de cada operação.",
+      "fontes": [
+        {
+          "titulo": "Senado Federal — autógrafo promulgado da Resolução nº 61/2026",
+          "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7f4d3873-8d5d-4886-9fa6-c94f650ae982?disposition=inline&rendition_principal=S"
+        },
+        {
+          "titulo": "Planalto — Lei Complementar nº 214/2025, texto consolidado",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+        }
+      ],
+      "observacoes": "Promulgada em 10/12/2026 e publicada no DOU de 11/12/2026, Seção 1, p. 4. Vigência formal na publicação. Percentuais fixados para o exercício de 2027. Registro da resolução final, posterior à aprovação do projeto já registrada.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-ato-tecnico-conjunto-15-2026-danfse-nt008-v103",
+      "titulo": "Nacional — DANFSe: versão 1.03 inclui campos do Simples e modelo para novos fatos geradores",
+      "resumo": "Receita Federal e CGIBS aprovaram a revisão do leiaute do DANFSe padrão e o modelo de DANFSe Especial para os novos fatos geradores da NFS-e. A análise de aderência cabe aos estabelecimentos que emitem esses documentos e aos seus fornecedores de software.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-12-11",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "Documentos fiscais",
+        "Reforma Tributária",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Aprovação de nota técnica",
+      "norma": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15/2026 e Nota Técnica SE/CGNFS-e nº 008, versão 1.03",
+      "antes": "A versão 1.02 tratava do leiaute anterior do DANFSe padrão, com ajustes de caracteres e do tratamento de campos de PIS/Cofins.",
+      "depois": "A versão 1.03 revisa o DANFSe padrão com campos próprios do Simples Nacional e especifica o DANFSe Especial para novos fatos geradores. O ato aprova as especificações técnicas do documento auxiliar.",
+      "providencias": "Confirmar quais estabelecimentos emitem NFS-e, identificar o componente responsável pela geração do documento auxiliar e validar os modelos padrão e especial conforme o enquadramento. Empresas de transporte devem avaliar os serviços que documentam via NFS-e.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Técnico Conjunto nº 15/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf"
+        },
+        {
+          "titulo": "Portal Nacional da NFS-e — NT 008 v1.03 e histórico de versões",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf#page=5"
+        }
+      ],
+      "observacoes": "A NT é datada de 02/12/2026. O ato é de 09/12 e foi publicado em 11/12. A vigência do ato é distinta do cronograma técnico por funcionalidade. Aplicabilidade condicionada à emissão de NFS-e.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-nt-2025-002-rtc-v161-validacoes",
       "titulo": "Nacional — NF-e e NFC-e: versão 1.61 altera 11 validações da Reforma Tributária",
       "resumo": "A NT 2025.002-RTC v1.61 tem aplicação técnica imediata e altera o conjunto de validações da v1.60. O cronograma das três etapas anteriores permanece em 14/12/2026, 22/03/2027 e 26/04/2027.",

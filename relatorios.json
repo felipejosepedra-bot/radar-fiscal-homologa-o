@@ -19,6 +19,27 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-11-cbs-2027-danfse",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-11",
+      "titulo": "11/12/2026 — CBS de 2027 e revisão do DANFSe",
+      "resumo": "A resolução final da CBS de 2027 fixa a referência de 10,5% e o redutor de 39,7% nas contratações públicas abrangidas. Receita Federal e CGIBS aprovaram a versão 1.03 do DANFSe.",
+      "conteudo": "## CBS de 2027 | Resolução do Senado nº 61/2026\n\nPublicada e vigente em 11/12/2026. Fixa percentuais para o exercício de 2027. O projeto aprovado em 09/12 foi sucedido pela resolução promulgada. A alíquota de referência é de 10,5%. A redução transitória de 0,1 ponto percentual do art. 347 da LC 214/2025 resulta em 10,4% para as operações do regime geral sujeitas à alíquota integral. O redutor de 39,7% incide sobre a alíquota pertinente nas contratações abrangidas da administração direta, autarquias e fundações públicas, inclusive suas importações, observadas as exceções do art. 472.\n\n- **Oncoexo — ALTO.** Revisar tributação por item, preços e propostas para órgãos públicos.\n- **Med Fest — ALTO.** Testar atualização da CBS por item nos canais de venda e devolução aplicáveis.\n- **LE Logística — ALTO.** Revisar regras de CBS dos serviços de transporte, faturamento e contratos públicos elegíveis.\n\nHomologar a atualização das regras fiscais e a emissão antes de 01/01/2027. [Resolução promulgada](https://legis.senado.gov.br/sdleg-getter/documento/download/7f4d3873-8d5d-4886-9fa6-c94f650ae982?disposition=inline&rendition_principal=S) · [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm).\n\n## DANFSe | Ato Técnico Conjunto nº 15/2026 e NT 008 v1.03\n\nO ato publicado e vigente em 11/12 aprova a revisão do DANFSe padrão, com campos próprios do Simples, e especifica o DANFSe Especial para novos fatos geradores. A aprovação técnica e a implantação de cada funcionalidade seguem os respectivos marcos. Conferir quem emite NFS-e e validar a representação gráfica aplicável.\n\n- **Oncoexo — BAIXO.** Conferência se houver NFS-e emitida em fluxos de serviços.\n- **Med Fest — BAIXO.** Conferência se houver emissão de NFS-e.\n- **LE Logística — MÉDIO.** Conferir leiaute dos serviços documentados por NFS-e, conforme a atividade e o estabelecimento. O ato trata do DANFSe.\n\n[Ato Técnico Conjunto](https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf) · [Nota Técnica](https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf#page=5).\n\n## ATENÇÃO PARAÍBA\n\nPrazo já registrado de 14/12/2026 para a vedação à referência a NFC-e em NF-e de saída, com exceção da NF-e complementar. [Decreto PB nº 48.857/2026](https://sefaz.pb.gov.br/legislacao/397-decretos-estaduais/icms/icms-2026/17965-decreto-n-48-857-de-28-de-setembro-de-2026).\n\nCobertura parcial. A janela principal inclui 10 e 11/12, com recuperação de períodos por fonte. Permanecem lacunas nos diários estaduais e em atos correlatos.",
+      "origem": "Execução do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Dois atos materiais validados. Triagem nas 27 UFs e fontes nacionais, com lacunas de leitura integral de diários oficiais. Registros baseados em fontes públicas.",
+      "uf": [
+        "Federal",
+        "PB"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "radar-tributario-medicamentos-2026-12-11",
       "radar": "Radar Tributário de Medicamentos",
       "data": "2026-12-11",
