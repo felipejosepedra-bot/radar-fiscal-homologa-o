@@ -19,6 +19,28 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-14-ibs-cbs-efd-go",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-14",
+      "titulo": "14/12/2026 — Documentos fiscais de IBS/CBS, créditos de PIS/Cofins, EFD e ICMS em Goiás",
+      "resumo": "RFB e CGIBS detalham emissão e eventos de documentos fiscais da reforma. A Receita regulamenta a utilização de saldos de PIS/Cofins. O SPED publica o Guia 3.2.5, e Goiás incorpora regras de NF-e, CT-e e MDF-e.",
+      "conteudo": "## Nacional\n- **IN RFB 2.355/2026 — PUC.** A matriz poderá pedir por trimestre a utilização de saldos elegíveis de PIS/Cofins existentes em 31/12/2026 após a transmissão da EFD-Contribuições de dezembro. A compensação ocorre na apuração assistida da CBS após deferimento.\n- **Guia EFD ICMS/IPI 3.2.5.** Disponibilizado em 11/12 às 16h02. Atualiza C100, C190, E310 e orientações da transição. Validar escrituração de ICMS, DIFAL e FCP conforme os cenários aplicáveis.\n- **Ato Conjunto RFB/CGIBS 12/2026.** Publicado em 14/12. Detalha as regras de emissão e eventos de 18 documentos fiscais. Para NF-e, verificar devoluções e aceite em reduções. Em CT-e, conferir substituição, prazos de 45/60 dias, subcontratação, redespacho e evento de crédito presumido do TAC. Prazos de cancelamento dos dispositivos enumerados no art. 208 produzem efeitos em 01/01/2028.\n\n## Goiás\nDecreto 11.022/2026, publicado em 11/12. O CT-e Simplificado com valor menor usa substituto e os dispositivos de MDF-e/CIOT e manifestação produzem efeitos desde 01/06/2026. Em 01/01/2027 entram em efeitos os procedimentos de NF-e para pagamento antecipado com entrega futura, perdas, redução de valores e retorno por recusa ou insucesso.\n\n## ATENÇÃO PARAÍBA\nEm 14/12 entra em efeitos a vedação de referência a NFC-e em NF-e de saída, ressalvada NF-e complementar, conforme Decreto PB 48.857/2026. Prazo anteriormente registrado.\n\n## Impacto por empresa\n- **Oncoexo — ALTO.** Homologar devolução, nota de crédito, escrituração fiscal e conciliação de saldos elegíveis. Validar os fluxos de GO quando aplicáveis.\n- **Med Fest — ALTO.** Revisar devolução a consumidor final, nota de crédito e DIFAL/FCP nos registros aplicáveis.\n- **LE Logística — ALTO.** Testar contingência e substituição no CT-e, MDF-e/CIOT, insucesso de entrega e crédito presumido do TAC elegível.\n\n## Fontes oficiais\n- [Receita Federal — procedimento e manual do PUC](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs)\n- [SPED — Guia Prático EFD ICMS/IPI v3.2.5](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/manuais-e-documentos-tecnicos/guia-pratico-efd-versao-3-2-5.pdf)\n- [CONFAZ — Ato COTEPE/ICMS 125/2026](https://www.confaz.fazenda.gov.br/legislacao/atos/2026/ato-cotepe-icms-125-26)\n- [CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial](https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf)\n- [Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65)\n- [DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026](https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15)\n- [Secretaria da Economia de Goiás — índice dos decretos de dezembro](https://goias.gov.br/economia/decretos-de-dezembro-de-2026/)\n\nCobertura parcial. Triagem nas 27 UFs e em fontes federais para a janela posterior à verificação de sexta-feira, com recuperação dirigida de lacunas. Permanecem pendentes edições cuja leitura integral não foi possível.",
+      "origem": "Execução do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Pesquisa nas fontes públicas entre 11 e 14/12, incluindo buscas para o fim de semana e recuperação de normas de fontes com lacunas. A validação por edição foi parcial.",
+      "uf": [
+        "Federal",
+        "GO",
+        "PB"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-12-11-cbs-2027-danfse",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-12-11",

@@ -1,6 +1,630 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-in-rfb-2355-2026-puc-pis-cofins-cbs",
+      "titulo": "Nacional — CBS: Receita regulamenta o uso de créditos de PIS/Cofins pelo PUC",
+      "resumo": "A IN RFB 2.355/2026 define como usar saldos válidos da não cumulatividade de PIS/Cofins existentes em 31/12/2026 para compensar débitos próprios da CBS.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-12-11",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "PIS/Cofins",
+        "EFD-Contribuições"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Regulamentação da transição",
+      "norma": "IN RFB 2.355/2026, que altera a IN RFB 2.055/2021, arts. 56-A a 56-F",
+      "antes": "A LC 214/2025, art. 378, preservava os créditos elegíveis. Faltava o procedimento detalhado para aproveitamento na CBS.",
+      "depois": "A matriz apresenta o PUC por trimestre no PER/DCOMP após transmitir a EFD-Contribuições de dezembro de 2026. A apuração assistida usa o crédito após deferimento. Os saldos devem estar válidos, registrados e disponíveis.",
+      "providencias": "Conciliar os saldos por pessoa jurídica, trimestre e contribuição. Conferir a EFD-Contribuições de dezembro e deduzir utilizações anteriores. Segregar a parcela destinada à CBS daquela eventualmente elegível a ressarcimento.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — procedimento e manual do PUC",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+        }
+      ],
+      "observacoes": "Vigência na publicação em 11/12. A utilização depende da existência de saldo elegível e do deferimento. A apresentação do PUC não suspende a exigibilidade do débito.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-guia-efd-icms-ipi-325-escrituracao-rtc",
+      "titulo": "Nacional — EFD ICMS/IPI: Guia 3.2.5 atualiza C100, C190 e E310",
+      "resumo": "O SPED publicou a versão 3.2.5, que formaliza a orientação sobre a escrituração durante a transição de IBS e CBS e atualiza preenchimento ou validação em três registros.",
+      "publicacao": "2026-12-11",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "EFD ICMS/IPI",
+        "ICMS",
+        "DIFAL",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Publicação de guia técnico",
+      "norma": "Guia Prático EFD ICMS/IPI 3.2.5, Capítulo I, Seção 10, C100, C190 e E310; Ato COTEPE/ICMS 125/2026",
+      "antes": "A versão 3.2.4 precedia a formalização no guia da orientação da Reforma Tributária divulgada no portal.",
+      "depois": "O Guia explicita que as informações próprias de IBS/CBS não são recepcionadas na EFD ICMS/IPI. Altera orientações dos campos 12 do C100 e 05 do C190 e validações do campo 03 do C100 e dos campos 04, 12, 14 e 22 do E310.",
+      "providencias": "Comparar a geração da EFD fiscal com a versão 3.2.5. Testar totalizações e E310 nas operações sujeitas a DIFAL ou FCP e conferir resultado no validador aplicável.",
+      "fontes": [
+        {
+          "titulo": "SPED — Guia Prático EFD ICMS/IPI v3.2.5",
+          "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/manuais-e-documentos-tecnicos/guia-pratico-efd-versao-3-2-5.pdf"
+        },
+        {
+          "titulo": "CONFAZ — Ato COTEPE/ICMS 125/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos/2026/ato-cotepe-icms-125-26"
+        }
+      ],
+      "observacoes": "Versão disponibilizada no portal em 11/12 às 16h02. A orientação da escrituração se distingue da regra estadual sobre a composição da base do ICMS.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-ato-12-2026-nfe-cbs-ibs-devolucao",
+      "titulo": "Nacional — NF-e de devolução: emitente define se o ajuste de IBS/CBS usa nota de crédito ou de débito",
+      "resumo": "O Ato Conjunto nº 12 disciplina a devolução de operação conforme o adquirente emita ou não NF-e.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "IBS",
+        "CBS",
+        "Devolução"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Regulamentação de documentos fiscais",
+      "norma": "Ato Conjunto RFB/CGIBS 12/2026, arts. 6º, 7º e 9º",
+      "antes": "Os regulamentos de IBS/CBS previam o documento fiscal eletrônico e a documentação técnica já previa finalidades de crédito e débito.",
+      "depois": "Se o adquirente não emite NF-e, o fornecedor emite NF-e de crédito correspondente à operação devolvida. Se o adquirente é emitente de NF-e, ele emite NF-e de débito para registrar a devolução.",
+      "providencias": "Conferir com o fornecedor do ERP os cenários B2B e B2C, incluindo a identificação do emitente e a referência à operação original. Aplicar o cronograma técnico próprio ao fluxo de emissão.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+        },
+        {
+          "titulo": "Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65"
+        }
+      ],
+      "observacoes": "O ato define o procedimento de IBS/CBS. Cruzar com regras do ICMS e com a disponibilização técnica.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-ato-12-2026-nfe-reducao-valores-aceite",
+      "titulo": "Nacional — NF-e: redução pós-fornecimento usa nota de crédito e pode exigir aceite do adquirente",
+      "resumo": "O Ato Conjunto nº 12 disciplina a redução de valores ou quantidades após o fornecimento e condiciona a apropriação do fornecedor ao aceite nas operações que gerem crédito para o adquirente.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "IBS",
+        "CBS",
+        "Nota de crédito"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Regulamentação de documentos fiscais",
+      "norma": "Ato Conjunto RFB/CGIBS 12/2026, art. 10 e art. 12, II, k",
+      "antes": "O leiaute da NF-e já previa nota de crédito. A disciplina da redução e do aceite estava distribuída entre regulamentos e documentação técnica.",
+      "depois": "O fornecedor emite nota de crédito nas hipóteses do art. 10. Quando a redução do IBS/CBS recair sobre operação que gerou crédito ao adquirente, sua apropriação pelo fornecedor depende do evento de aceite pelo adquirente.",
+      "providencias": "Testar destaque a maior e divergência de quantidade. Registrar a chave da NF-e original e rastrear o aceite antes de apropriar o crédito nos casos abrangidos.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+        },
+        {
+          "titulo": "Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65"
+        }
+      ],
+      "observacoes": "Validar o cronograma da NT aplicável ao evento e às regras de autorização.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-ato-12-2026-cte-substituicao-prazos",
+      "titulo": "Nacional — CT-e substituto: ato fixa fluxo de 45 dias para o tomador e 60 para o transportador",
+      "resumo": "Nas hipóteses de redução de valor ou troca de tomador abrangidas, o adquirente registra o desacordo em até 45 dias e o transportador emite o substituto em até 60 dias da autorização do CT-e original.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CT-e",
+        "IBS",
+        "CBS",
+        "Substituição"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Regulamentação de documentos fiscais",
+      "norma": "Ato Conjunto RFB/CGIBS 12/2026, arts. 54 a 58 e 61",
+      "antes": "A substituição já possuía disciplina no sistema do CT-e e nas normas do ICMS. Os regulamentos da reforma recepcionaram o documento.",
+      "depois": "O ato trata do fluxo de substituição para IBS/CBS, com uma única substituição por documento e vedação ao cancelamento do substituto. O art. 58, § 2º, veda complemento relativo ao CT-e Simplificado.",
+      "providencias": "Testar no sistema de transporte a referência ao CT-e original, a trava de duplicidade e os prazos por motivo. Orientar quem contrata frete sobre o evento de desacordo.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+        },
+        {
+          "titulo": "Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65"
+        }
+      ],
+      "observacoes": "Os 45 e 60 dias contam da autorização do CT-e original e dizem respeito às hipóteses dos arts. 54, I e II, e 55. Conferir as condições adicionais de troca de tomador no art. 56.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-ato-12-2026-cte-evento-credito-presumido-tac",
+      "titulo": "Nacional — CT-e: ato disciplina o evento de crédito presumido na contratação de TAC",
+      "resumo": "O Ato Conjunto nº 12 inclui entre os eventos do adquirente a solicitação de apropriação de crédito presumido por contratação de transportador autônomo de carga não contribuinte ou MEI.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CT-e",
+        "Transporte",
+        "Crédito presumido",
+        "IBS",
+        "CBS"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Regulamentação de evento fiscal",
+      "norma": "Ato Conjunto RFB/CGIBS 12/2026, art. 61, II, c",
+      "antes": "O regime de crédito presumido para aquisição de serviço de TAC já estava previsto nos regulamentos de IBS/CBS. O evento era tratado na documentação técnica do CT-e.",
+      "depois": "O ato identifica o evento de solicitação de apropriação como registro do adquirente para contratação de TAC não contribuinte ou inscrito como MEI. A emissão do evento se vincula ao CT-e, conforme o leiaute aplicável.",
+      "providencias": "Identificar contratações abrangidas, confirmar o enquadramento do prestador e testar no TMS o vínculo do evento com o CT-e e o controle da apropriação, conforme nota técnica e operação.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+        },
+        {
+          "titulo": "Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65"
+        }
+      ],
+      "observacoes": "A aplicabilidade depende de contratação elegível para crédito presumido. A vigência do ato e a disponibilização técnica do evento são marcos distintos.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-ato-12-2026-cancelamento-dfe-2028",
+      "titulo": "Nacional — cancelamento de DF-e: novos prazos de IBS/CBS passam a valer em 2028",
+      "resumo": "O art. 208 do Ato Conjunto nº 12 posterga para 01/01/2028 os prazos de cancelamento indicados em nove dispositivos, incluindo NF-e, NFC-e e CT-e.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2028-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "CT-e",
+        "Calendário de obrigatoriedades"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Regra de efeitos futuros",
+      "norma": "Ato Conjunto RFB/CGIBS 12/2026, arts. 12, I, a, 21, I, 61, I, a, e 208",
+      "antes": "Os prazos de cancelamento eram tratados nas regras específicas de cada documento. O novo ato tem vigência geral na publicação.",
+      "depois": "Para IBS/CBS, os dispositivos indicados passam a produzir efeitos em 2028. Entre eles estão 24 horas para a NF-e com as condições do art. 12, 30 minutos para a NFC-e e 168 horas para CT-e antes do início da prestação.",
+      "providencias": "Registrar a data separadamente no calendário de adequações. Testar posteriormente a regra do documento e a compatibilidade com as validações do autorizador.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 12/2026, texto oficial",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+        },
+        {
+          "titulo": "Imprensa Nacional — DOU de 14/12/2026, início do Ato Conjunto nº 12",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=65"
+        }
+      ],
+      "observacoes": "Marco de 2028 somente para os dispositivos enumerados no art. 208. Observar antes disso os prazos vigentes aplicáveis a cada documento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-cte-simplificado-valor-menor",
+      "titulo": "GO — CT-e Simplificado: valor a menor exige substituição",
+      "resumo": "Goiás incorpora a correção por CT-e substituto quando o valor foi informado a menor, sem o evento de desacordo previsto para o fluxo geral.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-06-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "CT-e Simplificado",
+        "ICMS",
+        "Transporte"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos retroativos",
+      "norma": "Decreto GO 11.022/2026, arts. 1º e 11, VIII, a, 2; RCTE, art. 213-L, §§ 12 e 13",
+      "antes": "O RCTE não detalhava essa correção do CT-e Simplificado nos §§ 12 e 13.",
+      "depois": "Adota-se exclusivamente o CT-e substituto, com comprovação do erro, sem descaracterizar a prestação. Fica dispensado o evento indicado na norma.",
+      "providencias": "Bloquear CT-e complementar nesse cenário e revisar correções emitidas desde 01/06 nos fretes sujeitos ao RCTE de Goiás.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência formal em 11/12, com efeitos em 01/06/2026. Aplicabilidade conforme a prestação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-mdfe-ciot-uf-descarregamento",
+      "titulo": "GO — MDF-e: regulamento explicita CIOT e um manifesto por UF de descarga",
+      "resumo": "Goiás adota a exigência de CIOT no transporte rodoviário de cargas por conta de terceiros e remunerado e explicita a emissão de MDF-e por UF de descarregamento.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-06-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "MDF-e",
+        "CIOT",
+        "Transporte"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos retroativos",
+      "norma": "Decreto GO 11.022/2026, arts. 1º e 11, VIII, a, 3 e 4; RCTE, arts. 248-B, § 2º, e 248-R",
+      "antes": "O decreto altera a redação das regras do MDF-e e incorpora a disciplina do Ajuste SINIEF 3/2026.",
+      "depois": "O CIOT deve ser informado nas prestações rodoviárias abrangidas, conforme validações do MOC. Os documentos da carga são agrupados em manifesto distinto para cada UF de descarregamento.",
+      "providencias": "Revisar o TMS e testar carga com múltiplas UFs, além da validação do CIOT nos fretes remunerados abrangidos.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos desde 01/06. As regras devem ser aplicadas conforme as características da prestação e do manifesto.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-nfe-entrega-futura-pagamento",
+      "titulo": "GO — entrega futura: pagamento antecipado passa a usar NF-e de débito",
+      "resumo": "Goiás internaliza o uso de NF-e de débito para venda com entrega futura e pagamento antecipado total ou parcial, com referência na nota de venda emitida na saída.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "NF-e",
+        "ICMS",
+        "Entrega futura"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos futuros",
+      "norma": "Decreto GO 11.022/2026, arts. 3º e 11, X; Anexo XII, arts. 298, I, e 299",
+      "antes": "A disciplina local ainda não tinha o fluxo do Capítulo LIV para antecipações previsto no Ajuste SINIEF 49/2025.",
+      "depois": "Emite-se nota de débito tipo 06, com CFOP 5.922 ou 6.922 e sem destaque do ICMS nessa nota. Na saída efetiva, a NF-e normal referencia a antecipação e destaca ICMS quando devido.",
+      "providencias": "Homologar a integração entre financeiro e faturamento nos cenários de adiantamento total ou parcial sujeitos ao RCTE goiano.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos em 01/01/2027.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-nfe-perda-estoque-estorno",
+      "titulo": "GO — perdas de estoque: NF-e de débito documenta baixa e estorno de ICMS",
+      "resumo": "Extravio, perecimento, deterioração, furto ou roubo passam a seguir o fluxo goiano de NF-e de baixa de estoque e estorno do crédito apropriado.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "ICMS",
+        "NF-e",
+        "Estoque"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos futuros",
+      "norma": "Decreto GO 11.022/2026, arts. 3º e 11, X; Anexo XII, arts. 298, II, e 300",
+      "antes": "O dever de estorno já constava da disciplina do ICMS. O Capítulo LIV introduz o fluxo documental específico para a baixa.",
+      "depois": "A NF-e de saída usa nota de débito tipo 07 e CFOP 5.927, identifica o próprio emitente como destinatário e justifica a baixa. O crédito apropriado é estornado conforme a legislação.",
+      "providencias": "Homologar as rotinas de baixa, estoque e EFD no ERP antes de janeiro. Vincular motivo e documentação do evento ao estorno aplicável.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos em 01/01/2027. Aplicabilidade depende da operação sujeita ao RCTE.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-nfe-nota-credito-reducao",
+      "titulo": "GO — NF-e: redução de valor ou quantidade usa nota de crédito de entrada",
+      "resumo": "Quando a NF-e de saída não puder ser cancelada, Goiás disciplina a redução dos valores ou quantidades por nota de crédito emitida pelo remetente.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "NF-e",
+        "ICMS",
+        "Nota de crédito"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos futuros",
+      "norma": "Decreto GO 11.022/2026, arts. 3º e 11, X; Anexo XII, arts. 298, III, e 301",
+      "antes": "A regra local de correção não trazia esse procedimento específico do Capítulo LIV.",
+      "depois": "A nota de crédito de entrada usa tipo 04, referencia a saída original e documenta apenas os valores ou quantidades a deduzir, com CFOP conforme a regra do art. 301.",
+      "providencias": "Testar no ERP o cálculo dos valores a deduzir e validar a chave, o CFOP e a justificativa da correção.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos em 01/01/2027.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-nfe-retorno-recusa-insucesso",
+      "titulo": "GO — recusa de entrega: nota de crédito referencia a NF-e ou os itens e o transporte registra insucesso",
+      "resumo": "Goiás disciplina o retorno por recusa total ou parcial ou por destinatário não localizado, com referência ao documento ou aos itens e evento de insucesso pelo responsável pelo transporte.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "NF-e",
+        "CT-e",
+        "Recusa de entrega"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos futuros",
+      "norma": "Decreto GO 11.022/2026, arts. 3º e 11, X; Anexo XII, arts. 298, IV, e 302",
+      "antes": "O RCTE ainda não tinha, no Capítulo LIV, o procedimento do Ajuste SINIEF 49/2025 para cada tipo de retorno.",
+      "depois": "O remetente emite NF-e de entrada como nota de crédito. Na recusa parcial indica os itens. O destinatário e o responsável pelo transporte registram os eventos pertinentes, conforme o caso.",
+      "providencias": "Homologar as três hipóteses e a integração do ERP com o transportador. Confirmar em qual documento será registrado o insucesso e preservar a relação com os itens devolvidos.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos em 01/01/2027. Aplicável aos fluxos abrangidos pelo RCTE de Goiás.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "go-decreto-11022-2026-nfe-manifestacao-90-dias",
+      "titulo": "GO — manifestação da NF-e: prazo de 90 dias e confirmação presumida",
+      "resumo": "Goiás incorpora a regra de que, decorridos 90 dias da autorização sem os eventos previstos, a operação é considerada ocorrida com os efeitos da confirmação.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-06-01",
+      "uf": [
+        "GO"
+      ],
+      "tema": [
+        "NF-e",
+        "ICMS",
+        "Manifestação do destinatário"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização com efeitos retroativos",
+      "norma": "Decreto GO 11.022/2026, arts. 1º e 11, VIII, a, 1; RCTE, art. 167-Q, § 7º, caput e VI",
+      "antes": "O regulamento anterior tinha disciplina de manifestação do destinatário. O decreto atualiza o prazo e o efeito da inércia no § 7º.",
+      "depois": "O destinatário registra confirmação, desconhecimento ou operação não realizada em até 90 dias da autorização. A falta dos eventos no prazo presume a ocorrência da operação.",
+      "providencias": "Parametrizar alertas para notas pendentes de manifestação e priorizar documentos desconhecidos ou operações não realizadas.",
+      "fontes": [
+        {
+          "titulo": "DOE de Goiás nº 24.924, suplemento de 11/12 — Decreto 11.022/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7482#page=15"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — índice dos decretos de dezembro",
+          "url": "https://goias.gov.br/economia/decretos-de-dezembro-de-2026/"
+        }
+      ],
+      "observacoes": "Vigência em 11/12 e efeitos em 01/06/2026. Aplicabilidade condicionada à operação e ao estabelecimento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-resolucao-senado-61-2026-cbs-referencia-redutor-2027",
       "titulo": "Nacional — CBS de 2027: Senado promulga referência de 10,5% e redutor de 39,7% nas compras públicas",
       "resumo": "A Resolução do Senado 61/2026 fixa a referência da CBS e o redutor para as contratações públicas abrangidas no exercício de 2027. A transição reduz em 0,1 ponto percentual a alíquota aplicável nas operações do regime geral sujeitas à alíquota integral.",
