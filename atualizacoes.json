@@ -1,6 +1,135 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-anvisa-re-4863-2026-oxigenio-medicinal-drava",
+      "titulo": "Nacional — oxigênio medicinal: três lotes com válvulas Drava são recolhidos",
+      "resumo": "A Anvisa comunicou recolhimento voluntário e suspendeu comercialização, distribuição e uso dos cilindros de oxigênio medicinal equipados com válvulas Drava dos lotes 25/42, 25/44 e 25/49.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Desvio de qualidade",
+        "Recolhimento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Medida sanitária preventiva — norma publicada",
+      "norma": "Resolução-RE Anvisa nº 4.863, de 11/12/2026, item 1 do Anexo",
+      "antes": "Não havia suspensão específica publicada para os cilindros equipados com as válvulas dos três lotes.",
+      "depois": "Ficam suspensos comercialização, distribuição e uso, com recolhimento voluntário, dos lotes 25/42, 25/44 e 25/49 em razão de desvio de qualidade nas válvulas.",
+      "providencias": "Pesquisar produto, marca da válvula e lote em estoque e trânsito; bloquear expedição; segregar e seguir as instruções de recolhimento da White Martins. A LE Logística deve interromper entrega se transportar unidade atingida.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — recolhimento de oxigênio medicinal",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1"
+        },
+        {
+          "titulo": "Anvisa/DOU — Resolução-RE nº 4.863/2026",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1/2026_12_14_assinado_do1-204.pdf/@@display-file/file"
+        }
+      ],
+      "observacoes": "A medida é restrita aos cilindros equipados com válvulas Drava dos lotes indicados.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-anvisa-re-4863-2026-letybo-lotes-falsificados",
+      "titulo": "Nacional — Letybo 200 UI: Anvisa proíbe dois lotes falsificados",
+      "resumo": "A Anvisa determinou apreensão e proibiu comercialização, distribuição e uso dos lotes HGB25045 e HGA25094 de Letybo 200 UI, identificados como falsificados.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Falsificação",
+        "Recolhimento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Medida sanitária preventiva — norma publicada",
+      "norma": "Resolução-RE Anvisa nº 4.863, de 11/12/2026, item 2 do Anexo",
+      "antes": "Os lotes indicados poderiam circular sem bloqueio específico publicado pela Anvisa, embora apresentassem divergências em relação ao produto original.",
+      "depois": "Ficam determinadas a apreensão e a proibição de comercialização, distribuição e uso dos lotes HGB25045 e HGA25094.",
+      "providencias": "Bloquear imediatamente os dois lotes em todos os estoques da Oncoexo; verificar compras, vendas, transferências e devoluções por filial; segregar unidades e acionar qualidade e fornecedores conforme o procedimento sanitário.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — alerta sobre Letybo falsificado",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1"
+        },
+        {
+          "titulo": "Anvisa/DOU — Resoluções-RE publicadas em 14/12/2026",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1/2026_12_14_assinado_do1-204.pdf/@@display-file/file"
+        }
+      ],
+      "observacoes": "A medida alcança somente os lotes indicados. A aplicabilidade a cada filial depende da existência física ou histórica do lote.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-rfb-cbs-ambiente-beta-encerrado-2026-12-14",
+      "titulo": "Nacional — CBS: ambiente Beta é encerrado e testes continuam na Produção Restrita",
+      "resumo": "A Receita Federal encerrou em 14/12/2026 a visualização do Ambiente de Produção Beta para limpar e reconstruir as bases da operação oficial de 2027. O ambiente de Produção Restrita, simulador, APIs e recursos de pagamento permanecem disponíveis.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Reforma Tributária",
+        "Ambiente de testes",
+        "Sistemas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Orientação operacional oficial — sem força normativa autônoma",
+      "norma": "Comunicado da Receita Federal publicado em 11/12/2026, com encerramento operacional em 14/12/2026",
+      "antes": "O Ambiente Beta permitia visualizar a evolução dos documentos e declarações transmitidos durante a preparação da CBS.",
+      "depois": "A visualização e atualização do Beta ficam encerradas até a virada de ano. A Produção Restrita continua aberta; documentos fiscais e DeRE ainda povoam a base Beta, mas as empresas não veem as atualizações.",
+      "providencias": "Direcionar homologações para a Produção Restrita, preservar evidências dos testes e não interpretar a ausência de atualização visual do Beta como falha de transmissão.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — encerramento do Ambiente Beta da CBS",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+        }
+      ],
+      "observacoes": "Trata-se de comunicado operacional, não de alteração de alíquota, incidência ou vigência legal da CBS.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-in-rfb-2355-2026-puc-pis-cofins-cbs",
       "titulo": "Nacional — CBS: Receita regulamenta o uso de créditos de PIS/Cofins pelo PUC",
       "resumo": "A IN RFB 2.355/2026 define como usar saldos válidos da não cumulatividade de PIS/Cofins existentes em 31/12/2026 para compensar débitos próprios da CBS.",
@@ -32,7 +161,8 @@
       ],
       "observacoes": "Vigência na publicação em 11/12. A utilização depende da existência de saldo elegível e do deferimento. A apresentação do PUC não suspende a exigibilidade do débito.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -78,7 +208,8 @@
       ],
       "observacoes": "Versão disponibilizada no portal em 11/12 às 16h02. A orientação da escrituração se distingue da regra estadual sobre a composição da base do ICMS.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -123,7 +254,8 @@
       ],
       "observacoes": "O ato define o procedimento de IBS/CBS. Cruzar com regras do ICMS e com a disponibilização técnica.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -168,7 +300,8 @@
       ],
       "observacoes": "Validar o cronograma da NT aplicável ao evento e às regras de autorização.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -214,7 +347,8 @@
       ],
       "observacoes": "Os 45 e 60 dias contam da autorização do CT-e original e dizem respeito às hipóteses dos arts. 54, I e II, e 55. Conferir as condições adicionais de troca de tomador no art. 56.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -261,7 +395,8 @@
       ],
       "observacoes": "A aplicabilidade depende de contratação elegível para crédito presumido. A vigência do ato e a disponibilização técnica do evento são marcos distintos.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -307,7 +442,8 @@
       ],
       "observacoes": "Marco de 2028 somente para os dispositivos enumerados no art. 208. Observar antes disso os prazos vigentes aplicáveis a cada documento.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
