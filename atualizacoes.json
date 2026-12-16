@@ -1,6 +1,191 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-ato-conjunto-rfb-cgibs-15-2026-recolhimento-estimado-saldo",
+      "titulo": "Nacional — IBS e CBS: pagamento estimado e novos vencimentos do saldo de 2027",
+      "resumo": "O ato institui recolhimento estimado e estende o prazo do saldo definitivo para competências específicas de janeiro a outubro de 2027. O IBS de janeiro a março tem vencimento próprio, no último dia útil de abril.",
+      "publicacao": "2026-12-15",
+      "vigencia": "2026-12-16",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "IBS/CBS",
+        "Apuração e pagamento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Regulamentação transitória",
+      "norma": "Ato Conjunto RFB/CGIBS nº 15/2026, arts. 1º a 4º e 6º a 8º",
+      "antes": "A regra geral do art. 45 do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026 prevê pagamento até o último dia útil do mês subsequente à apuração.",
+      "depois": "IBS de janeiro a março: saldo definitivo no último dia útil de abril, fora do recolhimento estimado do art. 4º. CBS de janeiro a maio e IBS de abril e maio: saldo definitivo até o último dia útil do segundo mês subsequente. Para ambos, de junho a outubro, o saldo definitivo vence no dia 15 do segundo mês subsequente, antecipado se cair em dia sem expediente aplicável. Nas competências do art. 3º, o saldo positivo estimado é pago no último dia útil do mês seguinte, observadas as hipóteses de dispensa do § 8º.",
+      "providencias": "Até o primeiro fechamento de 2027, separar estimação, acerto definitivo e pagamentos já efetuados. Testar conciliação de NF-e, CT-e e créditos no sistema fiscal e no financeiro. Acompanhar a disponibilização da apuração assistida do estimado, de uso obrigatório se oferecida.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal e CGIBS — íntegra do Ato Conjunto nº 15/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf"
+        },
+        {
+          "titulo": "Receita Federal — calendário e alcance do regime transitório",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+        },
+        {
+          "titulo": "CGIBS — registro da disponibilização do ato em 16/12/2026",
+          "url": "https://www.cgibs.gov.br/atos-conjuntos"
+        }
+      ],
+      "observacoes": "DOU de 15/12 em edição extra e disponibilização no CGIBS em 16/12. Aplica-se somente a janeiro–outubro de 2027 e exclui os débitos incidentes na importação de bens materiais. A obrigação de emitir documentos fiscais segue calendário próprio.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-ato-conjunto-rfb-cgibs-15-2026-compensacao-entre-competencias",
+      "titulo": "Nacional — IBS e CBS: crédito do mês pode abater débito anterior ainda a vencer",
+      "resumo": "Durante o regime transitório de 2027, o crédito apropriado pode compensar débito de competência anterior ainda não vencido, dentro do mesmo tributo.",
+      "publicacao": "2026-12-15",
+      "vigencia": "2026-12-16",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "IBS/CBS",
+        "Créditos tributários"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Regulamentação transitória",
+      "norma": "Ato Conjunto RFB/CGIBS nº 15/2026, art. 5º, combinado com arts. 1º, 7º e 8º",
+      "antes": "O art. 44 dos regulamentos disciplina a apuração com créditos apropriados no período e saldos a recuperar de períodos anteriores.",
+      "depois": "Crédito apropriado de janeiro a outubro de 2027 pode compensar débito anterior ainda a vencer do mesmo tributo. IBS e CBS devem ser controlados individualmente.",
+      "providencias": "Conciliar crédito, débito e vencimento por tributo e competência, manter memória de cálculo e testar a trava de reaproveitamento de crédito no sistema fiscal antes da primeira compensação.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal e CGIBS — íntegra do Ato Conjunto nº 15/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf"
+        },
+        {
+          "titulo": "Receita Federal — calendário e alcance do regime transitório",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+        },
+        {
+          "titulo": "CGIBS — registro da disponibilização do ato em 16/12/2026",
+          "url": "https://www.cgibs.gov.br/atos-conjuntos"
+        }
+      ],
+      "observacoes": "Dispositivo do mesmo ato que alterou o calendário de recolhimento. A aplicação depende da existência de crédito elegível e de débito anterior ainda não vencido.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "sc-portaria-sef-424-2026-gia-st-dcip-restituicao",
+      "titulo": "SC — GIA-ST: restituições por DCIP ganham campos próprios para ICMS-ST e DIFAL",
+      "resumo": "O manual catarinense passa a segregar créditos autorizados por pagamento indevido nos campos 215 e 665 e ajusta a correspondência com a EFD.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-12-11",
+      "uf": [
+        "SC"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "DIFAL",
+        "GIA-ST",
+        "EFD ICMS/IPI"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração de obrigação acessória",
+      "norma": "Portaria SEF/SC nº 424/2026, arts. 1º e 2º e Anexo. Portaria SEF/SC nº 222/2010, Manual da GIA-ST",
+      "antes": "O manual anterior concentrava a escrituração nos campos genéricos de outros créditos, sem a discriminação específica das autorizações de restituição por pagamento indevido.",
+      "depois": "Os DCIP de restituição de pagamento indevido são segregados em 215 (ICMS-ST) e 665 (DIFAL), com identificação de autorização do SAT e dedução dos valores equivalentes nos campos 220 e 670. A conciliação abrange E210 e E310.",
+      "providencias": "Antes da próxima entrega aplicável, conferir a obrigação em SC, as autorizações DCIP e o mapeamento do sistema fiscal para GIA-ST e EFD. Validar que o crédito aparece uma única vez.",
+      "fontes": [
+        {
+          "titulo": "SEF/SC — texto oficial da Portaria nº 424/2026",
+          "url": "https://legislacao.sef.sc.gov.br/html/portarias/2026/port_26_424.htm"
+        }
+      ],
+      "observacoes": "Aplicável a contribuintes obrigados à GIA-ST em SC que possuam os créditos autorizados correspondentes. A portaria é vigente desde a publicação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ro-lei-6597-2026-refaz-icms-adesao-29-dezembro",
+      "titulo": "RO — Refaz ICMS: adesão com pagamento até 29 de dezembro",
+      "resumo": "A nova redação do art. 3º da Lei nº 6.150/2025 permite adesão com pagamento da parcela única ou inicial até 29/12/2026.",
+      "publicacao": "2026-12-15",
+      "vigencia": "2026-12-15",
+      "uf": [
+        "RO"
+      ],
+      "tema": [
+        "ICMS",
+        "Regularização tributária",
+        "Parcelamento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Prorrogação",
+      "norma": "Lei RO nº 6.597/2026, arts. 1º e 2º, que altera o caput do art. 3º da Lei nº 6.150/2025",
+      "antes": "O prazo da redação anterior identificada, dada pela Lei nº 6.483/2026, era 31/07/2026.",
+      "depois": "A adesão é efetivada pelo pagamento da parcela única ou inicial até 29/12/2026, observados o § 3º do art. 3º e o expediente bancário. O programa abrange débitos elegíveis relativos a fatos geradores até 31/12/2024.",
+      "providencias": "Consultar a Agência Virtual, identificar débitos elegíveis, simular condições e, se houver decisão de adesão, emitir e pagar o DARE no prazo. Ajustar o controle de parcelamentos. A medida dispensa alteração de alíquota no ERP.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial de Rondônia — Lei nº 6.597/2026",
+          "url": "https://diof.ro.gov.br/data/uploads/2026/12/DOE-15-12-2026.pdf#page=3"
+        },
+        {
+          "titulo": "SEFIN/RO — condições e prazo de adesão",
+          "url": "https://sefin.ro.gov.br/conteudo.jsp?idConteudo=4965"
+        },
+        {
+          "titulo": "SEFIN/RO — Lei nº 6.483/2026, redação anterior verificada",
+          "url": "https://www.sefin.ro.gov.br/portalsefin/anexos/L26-6483---Prorroga-o-prazo-para-formalizacao-da-adesao-ao-Programa-de-Recuperacao-de-Creditos-de-ICMS.pdf"
+        }
+      ],
+      "observacoes": "Aplicabilidade condicionada à existência de débitos elegíveis. Se não houver expediente bancário no vencimento, observar o dia útil anterior com expediente.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-anvisa-re-4884-2026-recolhimento-componentes-consist",
       "titulo": "Nacional — implantes odontológicos Consist: Anvisa determina recolhimento de lotes",
       "resumo": "A Anvisa determinou o recolhimento dos componentes para implantes odontológicos Consist de lotes a partir de 19/05/2026 e suspendeu fabricação, comercialização e distribuição.",
@@ -15,16 +200,13 @@
         "Recolhimento"
       ],
       "impacto": [
-        "Oncoexo",
-        "Med Fest",
-        "LE Logística",
         "Geral"
       ],
       "tipo": "Medida sanitária preventiva",
       "norma": "Resolução-RE Anvisa nº 4.884/2026, arts. 1º e 2º e Anexo",
       "antes": "Os lotes ainda não estavam sujeitos a esta medida específica. A RDC Anvisa nº 665/2022 já disciplinava as boas práticas de fabricação.",
       "depois": "O ato determina recolhimento e suspensão de fabricação, comercialização e distribuição dos componentes identificados no anexo, abrangendo lotes a partir de 19/05/2026.",
-      "providencias": "Cruzar marca e fabricante no cadastro. Se houver lote afetado, bloquear expedição, segregar o estoque, interromper a entrega e seguir as instruções de recolhimento do fabricante.",
+      "providencias": "Se houver lote afetado, bloquear expedição, segregar o estoque, interromper a entrega e seguir as instruções de recolhimento do fabricante.",
       "fontes": [
         {
           "titulo": "AnvisaLegis — texto da Resolução-RE nº 4.884",
@@ -35,14 +217,14 @@
           "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-componentes-para-implantes-odontologicos"
         }
       ],
-      "observacoes": "O comunicado usa a grafia comercial Consit. A incidência operacional depende da presença do produto no estoque, catálogo ou trânsito. A verificação de lotes é imediata.",
+      "observacoes": "O comunicado usa a grafia comercial Consit. Sem vínculo identificado com a distribuição de medicamentos oncológicos ou com as demais operações monitoradas. A medida exige ação imediata de quem comercializa, armazena ou transporta os lotes atingidos.",
       "radares": [
         "Fiscal Estadual"
       ],
       "relevancia": {
-        "Oncoexo": "MUITO ALTO",
-        "Med Fest": "MÉDIO",
-        "LE Logística": "ALTO"
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
       }
     },
     {
