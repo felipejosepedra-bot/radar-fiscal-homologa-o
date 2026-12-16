@@ -1,6 +1,472 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-anvisa-re-4884-2026-recolhimento-componentes-consist",
+      "titulo": "Nacional — implantes odontológicos Consist: Anvisa determina recolhimento de lotes",
+      "resumo": "A Anvisa determinou o recolhimento dos componentes para implantes odontológicos Consist de lotes a partir de 19/05/2026 e suspendeu fabricação, comercialização e distribuição.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Anvisa",
+        "Dispositivos médicos",
+        "Recolhimento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Medida sanitária preventiva",
+      "norma": "Resolução-RE Anvisa nº 4.884/2026, arts. 1º e 2º e Anexo",
+      "antes": "Os lotes ainda não estavam sujeitos a esta medida específica. A RDC Anvisa nº 665/2022 já disciplinava as boas práticas de fabricação.",
+      "depois": "O ato determina recolhimento e suspensão de fabricação, comercialização e distribuição dos componentes identificados no anexo, abrangendo lotes a partir de 19/05/2026.",
+      "providencias": "Cruzar marca e fabricante no cadastro. Se houver lote afetado, bloquear expedição, segregar o estoque, interromper a entrega e seguir as instruções de recolhimento do fabricante.",
+      "fontes": [
+        {
+          "titulo": "AnvisaLegis — texto da Resolução-RE nº 4.884",
+          "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=1696&cod_modulo=134&desItem=&desItemFim=&numeroAto=00004884&orgao=RE%2FGGFIS%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RES&valorAno=2026"
+        },
+        {
+          "titulo": "Anvisa — comunicado específico",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-componentes-para-implantes-odontologicos"
+        }
+      ],
+      "observacoes": "O comunicado usa a grafia comercial Consit. A incidência operacional depende da presença do produto no estoque, catálogo ou trânsito. A verificação de lotes é imediata.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "ms-lei-6666-2026-icms-aliquota-geral-19",
+      "titulo": "MS — ICMS: alíquota geral sobe de 17% para 19% em março de 2027",
+      "resumo": "A Lei nº 6.666/2026 eleva a alíquota geral aplicável às operações abrangidas e às prestações internas de transporte a partir de 11/03/2027.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-03-11",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "ICMS",
+        "Alíquota interna",
+        "DIFAL",
+        "Transporte"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Majoração com efeitos futuros",
+      "norma": "Lei MS nº 6.666/2026, arts. 1º e 4º, I; Lei nº 1.810/1997, art. 41, III",
+      "antes": "A alíquota geral é de 17% até 10/03/2027 para as hipóteses do art. 41, III.",
+      "depois": "A alíquota passa a 19% para as hipóteses do art. 41, III, inclusive prestações internas de transporte. Conferir regras específicas de produto ou operação.",
+      "providencias": "Homologar no ERP cenários de ICMS normal, ICMS-ST e DIFAL em que se usa a alíquota geral de MS. Para transportadoras, testar as prestações internas alcançadas. Programar a vigência para 11/03/2027.",
+      "fontes": [
+        {
+          "titulo": "DOE-MS de 11/12/2026 — Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=5"
+        },
+        {
+          "titulo": "DOE-MS — art. 4º da Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=9"
+        },
+        {
+          "titulo": "Código Tributário de MS consolidado",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/1b758e65922af3e904256b220050342a/037448c46af3acaf04256d410048094b"
+        }
+      ],
+      "observacoes": "A alíquota interestadual segue a disciplina própria. O impacto depende da modalidade de operação ou prestação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "ms-lei-6666-2026-antecipacao-interestadual-revenda",
+      "titulo": "MS — ICMS antecipado: lei detalha cálculo, exclusões e crédito na revenda",
+      "resumo": "O novo art. 84-A disciplina a antecipação sem encerramento para entradas interestaduais destinadas à comercialização ou industrialização em MS. A aplicação por mercadoria e os prazos dependem da regulamentação.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2026-12-11",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "ICMS",
+        "Antecipação tributária",
+        "Crédito"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração legal com regulamentação operacional",
+      "norma": "Lei MS nº 6.666/2026, arts. 1º e 4º, II; Lei nº 1.810/1997, arts. 84 e 84-A",
+      "antes": "O art. 84 previa cobrança antecipada. A lei acrescentou o art. 84-A com disciplina própria para esta modalidade.",
+      "depois": "A lei atribui responsabilidade ao destinatário local, usa diferença entre alíquotas sobre base sem MVA, prevê hipóteses de exclusão e assegura apropriação do crédito segundo o regulamento. Também alcança transferências nas condições legais.",
+      "providencias": "Mapear os fluxos de entrada no estado e verificar os atos que definam mercadorias, apuração e prazos. Separar ST, isenção e demais exclusões. Planejar parametrização de base e crédito após validar a incidência.",
+      "fontes": [
+        {
+          "titulo": "DOE-MS de 11/12/2026 — Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=5"
+        },
+        {
+          "titulo": "DOE-MS — art. 4º da Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=9"
+        },
+        {
+          "titulo": "Código Tributário de MS consolidado",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/1b758e65922af3e904256b220050342a/037448c46af3acaf04256d410048094b"
+        }
+      ],
+      "observacoes": "O art. 84-A disciplina circulação de mercadorias. O efeito operacional depende da operação, da mercadoria e do regulamento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ms-lei-6666-2026-multas-punitivas-icms",
+      "titulo": "MS — ICMS: multas de hipóteses específicas passam de 100% para 75%",
+      "resumo": "A Lei nº 6.666/2026 modifica penalidades para inadimplemento e outras infrações. Dispositivos com agravamento preveem 100% por dolo e 150% por reincidência nas hipóteses previstas.",
+      "publicacao": "2026-12-11",
+      "vigencia": "2027-03-11",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "ICMS",
+        "Multas tributárias",
+        "Fiscalização"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Alteração de penalidades com efeitos futuros",
+      "norma": "Lei MS nº 6.666/2026, arts. 1º e 4º, I; Lei nº 1.810/1997, arts. 117 e 117-B",
+      "antes": "Diversas hipóteses, como erro de alíquota ou falta de pagamento de ICMS-ST, estavam sujeitas a multa de 100% do imposto devido.",
+      "depois": "Nas hipóteses nominadas a multa passa a 75%. O § 19 do art. 117 especifica agravamentos por dolo ou reincidência.",
+      "providencias": "Revisar a matriz de contingências e os autos abrangidos. Para processos anteriores, validar com o jurídico o tipo infracional, a situação processual e eventual retroatividade benigna.",
+      "fontes": [
+        {
+          "titulo": "DOE-MS de 11/12/2026 — Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=5"
+        },
+        {
+          "titulo": "DOE-MS — art. 4º da Lei nº 6.666",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=9"
+        },
+        {
+          "titulo": "Código Tributário de MS consolidado",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/1b758e65922af3e904256b220050342a/037448c46af3acaf04256d410048094b"
+        }
+      ],
+      "observacoes": "O exame de penalidades depende do inciso, do tipo infracional e das circunstâncias do caso. Sem mudança esperada no cálculo corrente dos documentos fiscais.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pa-tarf-2026-icms-antecipacao-tema-456",
+      "titulo": "PA — ICMS antecipado: TARF afasta cobranças individuais com base no Tema 456",
+      "resumo": "A 1ª Câmara do TARF aplicou o Tema 456 do STF em recursos sobre antecipação na entrada e acolheu recursos contra autos amparados na redação examinada da Lei nº 5.530/1989.",
+      "publicacao": "2026-12-14",
+      "vigencia": "",
+      "uf": [
+        "PA"
+      ],
+      "tema": [
+        "ICMS",
+        "Antecipação tributária",
+        "Jurisprudência administrativa"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Decisões administrativas individuais",
+      "norma": "TARF/PA, Acórdãos nº 10421, 10422, 10423 e 10431, 1ª CPJ; Lei nº 5.530/1989, art. 2º, § 3º; STF Tema 456",
+      "antes": "Os lançamentos questionados cobravam ICMS antecipado com base na redação examinada da lei estadual.",
+      "depois": "A Câmara entendeu que essa redação era insuficiente para sustentar a antecipação nos casos julgados e acolheu os recursos, com decisão unânime nos acórdãos destacados.",
+      "providencias": "Comparar o fundamento e a competência de autos similares com o jurídico, identificar a redação aplicável e preservar os prazos processuais. Manter a parametrização corrente até análise específica.",
+      "fontes": [
+        {
+          "titulo": "DOE-PA de 14/12/2026 — acórdãos do TARF",
+          "url": "https://www.ioepa.com.br/arquivos/2026/2026.12.14.DOE.pdf#page=1"
+        },
+        {
+          "titulo": "STF — Tema 456, RE 598.677",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2669747&numeroProcesso=598677&numeroTema=456"
+        }
+      ],
+      "observacoes": "Julgamentos de 09 e 16/11/2026 publicados em 14/12. Efeitos restritos aos processos julgados. Incidência legal atual exige exame próprio.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "rn-decreto-36083-2026-refis-icms-18-dezembro",
+      "titulo": "RN — Refis de ICM e ICMS: adesão prorrogada até 18 de dezembro",
+      "resumo": "O Decreto nº 36.083/2026 altera o § 1º do art. 4º do Decreto nº 35.715/2026 e prorroga a adesão ao Refis estadual.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-04",
+      "uf": [
+        "RN"
+      ],
+      "tema": [
+        "ICMS",
+        "Refis",
+        "Parcelamento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Prorrogação recuperada do histórico legislativo",
+      "norma": "Decreto RN nº 36.083/2026, arts. 1º e 2º; Decreto nº 35.715/2026, art. 4º, § 1º",
+      "antes": "O prazo anterior terminava em 30/11/2026.",
+      "depois": "Adesão até 18/12/2026, com efeitos da prorrogação desde 01/12/2026.",
+      "providencias": "Conferir na UVT a existência de débitos elegíveis por CNPJ, simular condições e formalizar a adesão até 18/12/2026 quando aplicável.",
+      "fontes": [
+        {
+          "titulo": "DOE-RN nº 16.290, p. 1 — edição oficial",
+          "url": "https://webdisk.diariooficial.rn.gov.br/Jornal/12026-12-04.pdf"
+        },
+        {
+          "titulo": "DOE-RN nº 16.290, p. 1 — cópia da edição assinada",
+          "url": "https://www.escavador.com/diarios/26290805/DOERN/P/2026-12-04"
+        },
+        {
+          "titulo": "SEFAZ-RN — condições do programa e portal UVT",
+          "url": "https://www.sefaz.rn.gov.br/materia/sefaz-amplia-regras-para-o-refis-2026/"
+        }
+      ],
+      "observacoes": "O PDF na origem ficou indisponível para leitura. A íntegra foi verificada na reprodução da edição assinada. A notícia da SEFAZ descreve as condições anteriores à prorrogação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "df-decreto-legislativo-2737-2026-beneficios-icms-compras-saude",
+      "titulo": "DF — ICMS: homologação até 2028 abrange compras públicas e produtos de saúde",
+      "resumo": "O DF homologou a prorrogação de benefícios específicos, incluindo convênios de compras públicas, equipamentos médico-hospitalares e preservativos.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "DF"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "Compras públicas",
+        "Produtos para saúde"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Homologação distrital",
+      "norma": "Decreto Legislativo DF nº 2.737/2026, arts. 1º a 3º; Convênio ICMS nº 131/2026",
+      "antes": "A prorrogação havia sido aprovada no CONFAZ e ratificada em 19/11/2026. Faltava esta homologação distrital dos dispositivos enumerados.",
+      "depois": "A homologação dos convênios listados no art. 1º vai até 31/12/2028, com efeitos desde 19/11/2026. O art. 2º também homologa a alteração do Convênio nº 22/2023.",
+      "providencias": "Cruzar convênio, produto, destinatário e dispositivo aplicável no RICMS/DF. Conferir o prazo dos benefícios efetivamente usados antes de mudar a parametrização.",
+      "fontes": [
+        {
+          "titulo": "Receita do DF — Decreto Legislativo nº 2.737/2026",
+          "url": "https://www.receita.fazenda.df.gov.br/aplicacoes/UltimasNormasPublicadas/TelaSaidaDocumento.cfm?txtAno=2026&txtNumero=2737&txtParte=.&txtTipo=12"
+        }
+      ],
+      "observacoes": "A homologação abrange a lista expressa do decreto. A incidência das isenções permanece condicionada aos requisitos específicos.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "df-portaria-635-2026-despesas-retencao-carga",
+      "titulo": "DF — retenção de carga: portaria transfere competência sobre despesas de fiscalização",
+      "resumo": "A Portaria nº 635/2026 transfere à Subsecretaria de Fiscalização Tributária a disciplina dos valores de retenção e apreensão e do cálculo do depósito.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "DF"
+      ],
+      "tema": [
+        "Fiscalização",
+        "Mercadoria em trânsito",
+        "Transporte"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Alteração de procedimento",
+      "norma": "Portaria SEEC/DF nº 635/2026, arts. 1º e 2º; Portaria nº 394/2026, arts. 2º, § 1º, 3º e 5º, parágrafos únicos",
+      "antes": "A Portaria nº 394/2026 atribuía os atos de cálculo à Coordenação de Fiscalização de Mercadorias em Trânsito e já previa valor fixo para a retenção inicial.",
+      "depois": "A atribuição passa à Subsecretaria de Fiscalização Tributária. A despesa inicial continua fixa, conforme ato da área competente.",
+      "providencias": "Atualizar contatos e procedimento de liberação de cargas. Em ocorrência no DF, conferir o ato de valores aplicável e o demonstrativo da cobrança.",
+      "fontes": [
+        {
+          "titulo": "DODF de 14/12/2026, p. 9 — Portaria nº 635",
+          "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=432efaeb-5aba-3d6d-b631-9047b4769a72#page=9"
+        },
+        {
+          "titulo": "DODF — redação anterior, Portaria nº 394",
+          "url": "https://sinj.df.gov.br/sinj/Diario/079952b3-c7c1-3f91-a492-fb4cfc2d2339/visualizar-pdf%205.pdf#page=8"
+        }
+      ],
+      "observacoes": "Revisão de procedimento para quem possui carga em trânsito no DF. A portaria não especifica novo valor.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-ato-declaratorio-confaz-32-2026-ratificacao-condicionantes-icms",
+      "titulo": "Nacional — condicionantes de ICMS: CONFAZ ratifica convênios 142 e 157",
+      "resumo": "A ratificação põe em vigor os Convênios nº 142/2026 e nº 157/2026, sobre condicionantes referentes a tributos federais em benefícios de ICMS.",
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CONFAZ",
+        "ICMS",
+        "Benefícios fiscais",
+        "Medicamentos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional",
+      "norma": "Ato Declaratório CONFAZ nº 32/2026; Convênios ICMS nº 142/2026, cláusula segunda, e nº 157/2026, cláusulas primeira a terceira",
+      "antes": "O painel já registrava os dois convênios, que dependiam da publicação da ratificação para entrar em vigor.",
+      "depois": "A ratificação foi publicada em 14/12. O Convênio nº 142 tem efeitos desde 24/11/2026 nas hipóteses previstas. O nº 157 prorroga o regime do nº 28/2026 até 31/12/2028, com efeitos indicados desde 01/01/2026.",
+      "providencias": "Mapear quais benefícios efetivamente usados têm condicionantes federais e verificar a disciplina da UF. Revisar operações pretéritas elegíveis e validar eventual ajuste no ERP.",
+      "fontes": [
+        {
+          "titulo": "DOU de 14/12/2026, Seção 1, p. 65 — Ato Declaratório nº 32",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+        },
+        {
+          "titulo": "CONFAZ — Convênio ICMS nº 142/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/convenio-icms-142-26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio ICMS nº 157/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/convenio-icms-157-26"
+        }
+      ],
+      "observacoes": "O novo registro é a ratificação, ato distinto dos convênios já cadastrados. Os Convênios nº 155 e nº 160/2026 não constam na lista deste ato.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-ato-conjunto-13-2026-ipca-dfe-ajuste",
+      "titulo": "Nacional — IBS e CBS: ato define correção pelo IPCA e prazo dos documentos de ajuste",
+      "resumo": "A RFB e o CGIBS definiram como atualizar parâmetros específicos pelo IPCA e como corrigir documentos emitidos com índice provisório, quando houver diferença após a divulgação oficial.",
+      "publicacao": "2026-12-15",
+      "vigencia": "2026-12-15",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS",
+        "Documentos fiscais eletrônicos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Regulamentação complementar",
+      "norma": "Ato Conjunto RFB/CGIBS nº 13/2026, arts. 1º a 5º; Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026",
+      "antes": "Os regulamentos previam atualização de parâmetros específicos. O ato detalha as janelas de referência, divulgação e correção em caso de atraso do índice.",
+      "depois": "Se for aplicado índice mensal provisório e a divulgação oficial produzir diferença, emite-se DF-e de débito ou de crédito vinculado à chave original, em até 30 dias após a divulgação do IBGE.",
+      "providencias": "Mapear operações que de fato utilizem os parâmetros listados no art. 1º. Para operação atingida, testar vínculo ao documento original e controle do prazo de ajuste no emissor.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto nº 13/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+        },
+        {
+          "titulo": "DOU de 15/12/2026, Seção 1, p. 85",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=515&pagina=85"
+        }
+      ],
+      "observacoes": "Ato restrito aos parâmetros listados, entre eles a UPF e limites de regimes específicos. Sem mudança nas alíquotas de vendas usuais ou de fretes.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-anvisa-re-4863-2026-oxigenio-medicinal-drava",
       "titulo": "Nacional — oxigênio medicinal: três lotes com válvulas Drava são recolhidos",
       "resumo": "A Anvisa comunicou recolhimento voluntário e suspendeu comercialização, distribuição e uso dos cilindros de oxigênio medicinal equipados com válvulas Drava dos lotes 25/42, 25/44 e 25/49.",
