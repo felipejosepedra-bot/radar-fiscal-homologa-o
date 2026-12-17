@@ -3906,8 +3906,8 @@
     },
     {
       "id": "nt-calendario-valor-liquido-cte",
-      "titulo": "Valor líquido no CT-e e CT-e OS",
-      "resumo": "Produção em 14/12, salvo regras com datas específicas.",
+      "titulo": "Brasil — CT-e: versão 1.02 veda globalizado e cria estorno de crédito presumido",
+      "resumo": "A versão 1.02 altera validações do valor a receber e compras governamentais, veda CT-e globalizado e introduz estorno do crédito presumido. Produção prevista em 14/12/2026, ressalvadas regras específicas.",
       "publicacao": "2026-12-01",
       "vigencia": "2026-12-14",
       "uf": [
@@ -3925,9 +3925,9 @@
       ],
       "tipo": "Cronograma técnico",
       "norma": "NT CT-e 2026.004 v1.02; Ato Técnico Conjunto 13/2026",
-      "antes": "Implantação prevista para 16/11.",
-      "depois": "Produção em 14/12, salvo regras com datas específicas.",
-      "providencias": "Conferir schema, composição do valor do frete, contingência e integração com emissor.",
+      "antes": "Versão 1.01 sem a nova vedação técnica e sem evento específico de estorno.",
+      "depois": "Versão 1.02 altera validações, veda CT-e globalizado e cria evento de estorno da apropriação de crédito presumido.",
+      "providencias": "Conferir imediatamente schema, rejeições, emissão globalizada, valor a receber e eventos de crédito quando houver contratação elegível de TAC.",
       "fontes": [
         {
           "titulo": "Ato Técnico Conjunto 13/2026",
@@ -3940,11 +3940,16 @@
         {
           "titulo": "Portal oficial do DF-e",
           "url": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg%3D"
+        },
+        {
+          "titulo": "NT CT-e 2026.004 v1.02 — texto oficial",
+          "url": "https://www.cte.fazenda.gov.br/PORTAL/exibirArquivo.aspx?conteudo=FFpcPHMUmas%3D"
         }
       ],
       "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
       "radares": [
-        "Notas Técnicas e Calendário"
+        "Notas Técnicas e Calendário",
+        "LE Logística"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",

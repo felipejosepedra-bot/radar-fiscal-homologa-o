@@ -19,6 +19,25 @@
   },
   "relatorios": [
     {
+      "id": "radar-le-logistica-norte-nordeste-2026-12-17-0755",
+      "radar": "Radar LE Logística Norte/Nordeste",
+      "data": "2026-12-17",
+      "titulo": "17/12/2026 — CT-e: vedação do globalizado e estorno do crédito presumido",
+      "resumo": "NT CT-e 2026.004 v1.02, publicada no Portal Nacional em 03/12, prevê produção em 14/12/2026 e altera validações, veda CT-e globalizado e cria evento de estorno de crédito presumido.",
+      "conteudo": "Período recuperado: 27/11 a 17/12/2026. Abrangência nacional. A versão 1.02 acrescenta à versão 1.01 a vedação do CT-e globalizado, o estorno da apropriação do crédito presumido, ajustes no valor a receber e nas compras governamentais. Marco de produção previsto: 14/12/2026, ressalvadas regras específicas. LE Logística: MUITO ALTO quando houver emissão afetada, pelo risco de rejeição; validar imediatamente emissor, XML e contratação elegível de TAC. Oncoexo: ALTO, condicionado à recepção e integração de CT-e e eventual contratação elegível de TAC. Med Fest: aplicabilidade depende de confirmação da operação/estabelecimento. Fonte oficial: https://www.cte.fazenda.gov.br/PORTAL/exibirArquivo.aspx?conteudo=FFpcPHMUmas%3D . Não foi possível concluir conferência individual de todos os Diários Oficiais estaduais nem confirmar implantação efetiva em produção. A agenda regulatória ANTT não constitui nova obrigação.",
+      "origem": "Execução do agendamento",
+      "completude": "Relatório completo recuperado",
+      "observacoes": "Relatório original de monitoramento; consultar a legislação vigente na fonte oficial.",
+      "uf": [
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MUITO ALTO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-12-16-ibs-cbs-gia-st-refaz",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-12-16",
