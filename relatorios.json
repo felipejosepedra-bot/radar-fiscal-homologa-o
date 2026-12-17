@@ -19,6 +19,27 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-17-restituicao-icms-st-es",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-17",
+      "titulo": "Radar Fiscal Estadual — 17/12/2026 — Restituição consolidada de ICMS-ST no ES e prazo do Refis na PB",
+      "resumo": "Recuperação do ato que consolida a restituição de ICMS-ST no Espírito Santo por estabelecimento. Na Paraíba, adesão ao Refis até 18/12 e quitação em cota única até 23/12, conforme ato já conhecido.",
+      "conteudo": "ES — restituição de ICMS-ST passa a exigir pedido consolidado por estabelecimento\nDecreto ES nº 6.537-R/2026, arts. 1º a 3º. RICMS/ES, Decreto nº 1.090-R/2002, art. 176, § 3º, na hipótese do art. 171, V. Publicação e vigência em 07/12/2026.\nAntes. Na redação dada pelo Decreto nº 6.278-R/2025, o pedido era individual por produto e abrangia os períodos ainda elegíveis. A apuração e os documentos fiscais já seguiam a Seção II-A do RICMS/ES.\nDepois. O pedido é por estabelecimento e depende de saldo restituível na apuração conjunta de todas as mercadorias sujeitas à ST e de todos os períodos elegíveis. A SEFAZ reúne os pedidos pendentes por estabelecimento e conserva a data do protocolo mais antigo.\nProvidências. Antes do próximo pedido ou da revisão de processo pendente, confirmar a condição de contribuinte substituído e a existência de saídas internas ao consumidor final abrangidas. Conciliar a EFD e os documentos fiscais por item, produto e período e apurar o saldo consolidado. Conferir o processo reunido e o protocolo original.\nRelevância. Oncoexo MÉDIO para conferir estabelecimentos e operações elegíveis. Med Fest MÉDIO condicionado a saídas internas a consumidor final em estabelecimento capixaba alcançado. LE Logística BAIXO por ausência de impacto direto no ICMS da prestação de transporte.\nDiretório de fontes. https://ioes.dio.es.gov.br/portal/edicoes/download/11710#page=7 https://sefaz.es.gov.br/Media/Receita%20Estadual/Manual%20de%20Escritura%C3%A7%C3%A3o%20-%20Restitui%C3%A7%C3%A3o%20e%20Complementa%C3%A7%C3%A3o%20do%20ICMS%20ST%20-%20Publica%C3%A7%C3%A3o%20Final.pdf#page=3\n\nParaíba. A SEFAZ reafirmou em 17/12 os prazos do programa da Medida Provisória nº 367/2026. A adesão termina em 18/12 e a quitação, exclusivamente à vista, em 23/12. Conferir a elegibilidade e os efeitos sobre discussões administrativas ou judiciais antes da opção. Prazo apresentado como acompanhamento de ato já citado no arquivo histórico.\nFonte primária. https://sefaz.pb.gov.br/legislacao/37-medidas-provisorias/18045-medida-provisoria-n-367-de-14-de-outubro-de-2026",
+      "origem": "Execução do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Triagem nas 27 UFs e fontes nacionais com foco em 16–17/12. Recuperação da edição capixaba de 07/12. Permanecem lacunas em edições oficiais estaduais e atos correlatos.",
+      "uf": [
+        "ES",
+        "PB"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "radar-le-logistica-norte-nordeste-2026-12-17-0755",
       "radar": "Radar LE Logística Norte/Nordeste",
       "data": "2026-12-17",

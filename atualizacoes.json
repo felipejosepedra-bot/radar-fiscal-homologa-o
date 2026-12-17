@@ -1,6 +1,50 @@
 {
   "atualizacoes": [
     {
+      "id": "es-decreto-6537-r-2026-restituicao-icms-st-por-estabelecimento",
+      "titulo": "ES — restituição de ICMS-ST passa a exigir pedido consolidado por estabelecimento",
+      "resumo": "O Decreto nº 6.537-R/2026 exige apurar a restituição pela diferença entre o preço ao consumidor e a base presumida considerando todos os produtos e períodos elegíveis do estabelecimento. Pedidos pendentes serão reunidos de ofício.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "ES"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Restituição",
+        "EFD ICMS/IPI"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Alteração de procedimento vigente",
+      "norma": "Decreto ES nº 6.537-R/2026, arts. 1º a 3º. RICMS/ES, Decreto nº 1.090-R/2002, art. 176, § 3º, na hipótese do art. 171, V.",
+      "antes": "Na redação dada pelo Decreto nº 6.278-R/2025, o pedido era individual por produto e abrangia os períodos ainda elegíveis. A apuração e os documentos fiscais já seguiam a Seção II-A do RICMS/ES.",
+      "depois": "O pedido é por estabelecimento e depende de saldo restituível na apuração conjunta de todas as mercadorias sujeitas à ST e de todos os períodos elegíveis. A SEFAZ reúne os pedidos pendentes por estabelecimento e conserva a data do protocolo mais antigo.",
+      "providencias": "Antes do próximo pedido ou da revisão de processo pendente, confirmar a condição de contribuinte substituído e a existência de saídas internas ao consumidor final abrangidas. Conciliar a EFD e os documentos fiscais por item, produto e período e apurar o saldo consolidado. Conferir o processo reunido e o protocolo original.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial do Espírito Santo de 07/12/2026 — Decreto nº 6.537-R, protocolo 1918242",
+          "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11710#page=7"
+        },
+        {
+          "titulo": "SEFAZ/ES — manual oficial de escrituração de complemento e restituição do ICMS-ST",
+          "url": "https://sefaz.es.gov.br/Media/Receita%20Estadual/Manual%20de%20Escritura%C3%A7%C3%A3o%20-%20Restitui%C3%A7%C3%A3o%20e%20Complementa%C3%A7%C3%A3o%20do%20ICMS%20ST%20-%20Publica%C3%A7%C3%A3o%20Final.pdf#page=3"
+        }
+      ],
+      "observacoes": "Ato recuperado de edição anterior. A revisão é documental e de apuração para estabelecimentos alcançados. O novo procedimento envolve operações internas com mercadorias sujeitas à ST e venda a consumidor final.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-ato-conjunto-rfb-cgibs-15-2026-recolhimento-estimado-saldo",
       "titulo": "Nacional — IBS e CBS: pagamento estimado e novos vencimentos do saldo de 2027",
       "resumo": "O ato institui recolhimento estimado e estende o prazo do saldo definitivo para competências específicas de janeiro a outubro de 2027. O IBS de janeiro a março tem vencimento próprio, no último dia útil de abril.",
