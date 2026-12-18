@@ -1,6 +1,146 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-portaria-mf-cgibs-16-2026-credito-presumido-tac",
+      "titulo": "Nacional — frete de autônomo: definidos os percentuais de crédito presumido de IBS e CBS para 2027",
+      "resumo": "A contratação de transportador autônomo pessoa física não contribuinte ou MEI tem percentuais de referência de 4,48% de CBS e 0,054% de IBS para o cálculo do crédito presumido em 2027. O percentual segue a data de aquisição do frete.",
+      "publicacao": "2026-12-17",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "Transporte",
+        "IBS",
+        "CBS",
+        "Crédito presumido"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Regulamentação com efeitos em 01/01/2027",
+      "norma": "Portaria Conjunta MF/CGIBS nº 16/2026, arts. 1º a 5º; LC nº 214/2025, art. 169; Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, art. 253",
+      "antes": "A lei complementar e os regulamentos já previam o crédito, seus requisitos e a fórmula. A definição anual dos coeficientes para 2027 dependia de ato conjunto.",
+      "depois": "Os coeficientes são 0,0448 para CBS e 0,00054 para IBS. Aplicar CP = (valor da operação × C)/(1 + C) para cada tributo, à taxa da data da aquisição. O adquirente no regime regular apropria o crédito conforme a confirmação dos pagamentos, atendidos os requisitos documentais.",
+      "providencias": "Mapear contratações diretas elegíveis, conferir o enquadramento do prestador e testar no ERP ou TMS o documento da aquisição, o cálculo e a conciliação com os pagamentos antes de 01/01/2027.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — arquivo oficial da Portaria Conjunta nº 16/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip"
+        },
+        {
+          "titulo": "CGIBS — índice com a data de disponibilização do ato",
+          "url": "https://www.cgibs.gov.br/portarias-conjuntas"
+        },
+        {
+          "titulo": "Planalto — Decreto nº 12.955/2026, arts. 250 a 253",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"
+        }
+      ],
+      "observacoes": "O índice da Receita Federal indica publicação no DOU em 17/12. O CGIBS disponibilizou em 18/12. O art. 5º exige as duas publicações. Efeitos em 01/01/2027. A relevância empresarial depende da contratação direta elegível.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pe-portaria-sf-231-2026-perc-manifestacao-compensacao-icms",
+      "titulo": "PE — PERC 2026: manifestação supre a solicitação para compensações de ICMS já analisadas",
+      "resumo": "A manifestação pela compensação cumpre a condição do art. 15 da LC nº 575/2026 para os créditos tributários já analisados pela SEFAZ, enquadrados na hipótese do art. 14, § 1º, I, e exibidos no simulador do PERC 2026.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "PE"
+      ],
+      "tema": [
+        "ICMS",
+        "PERC 2026",
+        "Compensação"
+      ],
+      "impacto": [
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Regulamentação procedimental vigente",
+      "norma": "Portaria SF/PE nº 231/2026, arts. 1º e 2º; LC PE nº 575/2026, arts. 14 e 15, com a redação da LC nº 577/2026",
+      "antes": "A lei previa solicitação à SEFAZ até 15/12/2026, indicando o crédito tributário e dando ciência da extinção do direito ao crédito fiscal utilizado depois do deferimento.",
+      "depois": "Para créditos já analisados pela SEFAZ em tratativas comprovadas, enquadrados e exibidos no simulador, a manifestação pela compensação satisfaz o caput do art. 15. O alcance é restrito aos casos descritos na Portaria.",
+      "providencias": "Conferir o simulador da SEFAZ/PE. Para casos enquadrados, registrar a manifestação e guardar o comprovante, conciliando crédito e saldo. Observar 28/12/2026 para quitação à vista do remanescente nessa modalidade, se aplicável.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial de Pernambuco de 18/12/2026, p. 7 — Portaria SF nº 231",
+          "url": "https://diariooficial.cepe.com.br/1/arquivos/resumoDiario/2026-12-18/2026-12-18.pdf#page=7"
+        },
+        {
+          "titulo": "SEFAZ/PE — LC 575/2026 consolidada",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/legislacao/Leis_Complementares_Estadual/2026/LCE575_2026.htm"
+        },
+        {
+          "titulo": "SEFAZ/PE — PERC 2026",
+          "url": "https://www.sefaz.pe.gov.br/Servicos/ICMS/PERC/paginas/perc2026.aspx"
+        }
+      ],
+      "observacoes": "Procedimento do PERC. A aplicabilidade depende de conferência de caso no simulador. Sem mudança nas regras de ICMS para vendas pela internet.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "mg-res-sef-6096-2026-icms-st-pta-automatizado",
+      "titulo": "MG — ICMS-ST: autorização de prazo até o dia 9 passa a ser automatizada",
+      "resumo": "Minas Gerais incluiu no regime especial automatizado a autorização para contribuintes mineiros elegíveis pagarem o ICMS-ST até o dia 9 do mês seguinte à entrada. A autorização deve ser solicitada no SIARE.",
+      "publicacao": "2026-12-16",
+      "vigencia": "2026-12-16",
+      "uf": [
+        "MG"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Regime especial",
+        "Prazo de pagamento"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Alteração procedimental de regime especial",
+      "norma": "Resolução SEF/MG nº 6.096/2026, art. 2º; Resolução nº 5.424/2020, art. 2º; Decreto nº 48.589/2023, Anexo VII, Parte 1, art. 24, § 2º",
+      "antes": "A dilação de prazo já era prevista no regulamento, mas sua concessão não estava na lista de regimes especiais automatizados. Sem concessão, aplica-se o prazo legal da operação.",
+      "depois": "O regime especial passou a ser concedido por e-PTA-RE Automatizado, mediante solicitação via SIARE. O contribuinte precisa estar estabelecido em Minas Gerais e cumprir os requisitos da legislação.",
+      "providencias": "Confirmar estabelecimento e inscrição mineiros, responsabilidade pela ST e mercadorias abrangidas. Antes de alterar vencimentos no ERP, registrar a concessão e seu alcance.",
+      "fontes": [
+        {
+          "titulo": "SEF/MG — íntegra da Resolução nº 6.096/2026",
+          "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/resolucoes/2026/rr6096_2026.html"
+        },
+        {
+          "titulo": "SEF/MG — procedimento e prazo de pagamento",
+          "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.17_ICMS_ST/"
+        }
+      ],
+      "observacoes": "A mudança é procedimental. A aplicabilidade depende do estabelecimento destinatário e da autorização.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-cmed-sammed-destinacao-regime-tributario-2026",
       "titulo": "Nacional — medicamentos: SAMMED passa a exigir destinação e prepara preços de IBS/CBS",
       "resumo": "A SCMED tornou obrigatório, nas novas petições, o campo de destinação terapêutica e incluiu o campo de regime tributário, que será preenchido pela própria CMED com base na futura lista oficial de medicamentos com redução de 100%.",
