@@ -1,6 +1,47 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-cmed-sammed-destinacao-regime-tributario-2026",
+      "titulo": "Nacional — medicamentos: SAMMED passa a exigir destinação e prepara preços de IBS/CBS",
+      "resumo": "A SCMED tornou obrigatório, nas novas petições, o campo de destinação terapêutica e incluiu o campo de regime tributário, que será preenchido pela própria CMED com base na futura lista oficial de medicamentos com redução de 100%.",
+      "publicacao": "2026-12-16",
+      "vigencia": "2026-12-15",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "CMED",
+        "SAMMED",
+        "IBS",
+        "CBS",
+        "Preço regulado"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Orientação operacional oficial — resolução final de preços ainda pendente",
+      "norma": "Orientação SCMED/CMED publicada em 16/12/2026; LC nº 214/2025, arts. 133 e 146, com redação da LC nº 227/2026",
+      "antes": "O SAMMED não exigia o novo campo de destinação da apresentação nem apresentava o regime tributário de IBS/CBS. O preço pleiteado continuava estruturado no PF 0%.",
+      "depois": "Desde 15/12/2026, novas petições exigem a destinação compatível com a indicação aprovada em bula. O regime tributário será preenchido pela SCMED: redução de 100% apenas para apresentações constantes da lista oficial; as demais ficam na redução de 60%. Até 31/12/2026, o preço pleiteado continua sendo PF 0%; a partir de 01/01/2027, passa a PF sem impostos.",
+      "providencias": "Não enquadrar apresentação na redução de 100% apenas pela indicação terapêutica. Mapear produtos por registro/apresentação, aguardar a lista oficial e a resolução final da CMED, preparar o cadastro de PF sem impostos e revisar PF, PMC e PMVG quando a lista definitiva for publicada.",
+      "fontes": [
+        {
+          "titulo": "SCMED/Anvisa — orientações sobre a transição do SAMMED",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/copy_of_disponiveis-materiais-da-3deg-audiencia-publica-sobre-a-reforma-tributaria"
+        }
+      ],
+      "observacoes": "A própria SCMED informa que a resolução final de formação de preços ainda está em análise. As prévias de preços são informativas e não substituem a lista válida a partir de 01/01/2027.",
+      "radares": [
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "es-decreto-6537-r-2026-restituicao-icms-st-por-estabelecimento",
       "titulo": "ES — restituição de ICMS-ST passa a exigir pedido consolidado por estabelecimento",
       "resumo": "O Decreto nº 6.537-R/2026 exige apurar a restituição pela diferença entre o preço ao consumidor e a base presumida considerando todos os produtos e períodos elegíveis do estabelecimento. Pedidos pendentes serão reunidos de ofício.",
@@ -84,7 +125,8 @@
       ],
       "observacoes": "DOU de 15/12 em edição extra e disponibilização no CGIBS em 16/12. Aplica-se somente a janeiro–outubro de 2027 e exclui os débitos incidentes na importação de bens materiais. A obrigação de emitir documentos fiscais segue calendário próprio.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -132,7 +174,8 @@
       ],
       "observacoes": "Dispositivo do mesmo ato que alterou o calendário de recolhimento. A aplicação depende da existência de crédito elegível e de débito anterior ainda não vencido.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",

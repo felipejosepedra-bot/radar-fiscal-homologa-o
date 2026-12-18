@@ -19,6 +19,25 @@
   },
   "relatorios": [
     {
+      "id": "radar-tributario-medicamentos-2026-12-18",
+      "radar": "Radar Tributário de Medicamentos",
+      "data": "2026-12-18",
+      "titulo": "Radar Tributário de Medicamentos — SAMMED e pagamento transitório de IBS/CBS — 18/12/2026",
+      "resumo": "Foram confirmadas duas novidades materiais: novos campos e orientações de transição de preços no SAMMED/CMED e regime transitório de pagamento de IBS/CBS para janeiro a outubro de 2027. A lista oficial de medicamentos com redução de 100% ainda não foi publicada.",
+      "conteudo": "Período: 12 a 18/12/2026.\n\n1. SAMMED/CMED — novos campos e transição dos preços. Orientação oficial publicada em 16/12, com obrigatoriedade do campo Destinação desde 15/12 para novas petições. O campo Regime tributário será preenchido pela SCMED a partir da lista oficial de redução de 100%, ainda não publicada. Até 31/12, o preço pleiteado continua PF 0%; em 01/01/2027 passa a PF sem impostos. Para redução de 60%, a orientação indica CBS de 4,16% e IBS de 0,04% em 2027. Ação: mapear apresentações, não aplicar alíquota zero sem lista oficial e preparar cadastros de PF/PMC/PMVG. Relevância: Oncoexo ALTO; LE Logística BAIXO.\n\n2. Ato Conjunto RFB/CGIBS 15/2026 — regime transitório de pagamento. Publicado em 15/12 e vigente na publicação. Para períodos de janeiro a outubro de 2027, exige valor estimado até o último dia útil do mês seguinte e posterga o saldo definitivo conforme o período. Créditos apropriados em um mês podem compensar débito anterior do mesmo tributo ainda não vencido. Não altera alíquotas nem a tributação diferenciada dos medicamentos. Ação: criar calendário de caixa/apuração, conciliar débitos, créditos e pagamentos e testar a apuração assistida. Relevância: Oncoexo ALTO; LE Logística ALTO.\n\nNão foi identificada nova mudança material em ICMS-ST, CEST, MVA ou CFOP de medicamentos no período. A lista oficial de medicamentos com redução de 100% de IBS/CBS e a resolução final de preços da CMED permanecem pendentes. Aplicabilidade à Med Fest depende de confirmação da operação/estabelecimento.",
+      "origem": "Execução do agendamento",
+      "completude": "Relatório completo recuperado",
+      "observacoes": "Relatório original de monitoramento; consultar a legislação vigente na fonte oficial.",
+      "uf": [
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-12-17-restituicao-icms-st-es",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-12-17",
