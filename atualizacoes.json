@@ -1,6 +1,282 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-atc-17-2026-split-payment-manuais-v120",
+      "titulo": "Nacional — split payment: integração e OpenAPI passam à versão 1.2.0",
+      "resumo": "Receita Federal e CGIBS aprovaram novas versões da documentação da Plataforma Pública de Split Payment para IBS e CBS. O ato atualiza a especificação de integração e não fixa data de uso obrigatório pelos contribuintes.",
+      "publicacao": "2026-12-21",
+      "vigencia": "2026-12-21",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "Split payment",
+        "IBS",
+        "CBS"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Aprovação de documentação técnica",
+      "norma": "Ato Técnico Conjunto RFB/SUARA/CGIBS/Diretoria-Executiva nº 17/2026, arts. 1º a 3º; Ato Técnico Conjunto nº 5/2026",
+      "antes": "O Ato Técnico Conjunto nº 5/2026 aprovava as versões 1.1.1 do Manual de Integração e do documento OpenAPI.",
+      "depois": "O Ato nº 17 aprovou o Manual de Integração e o documento OpenAPI na versão 1.2.0, Guia Introdutório 1.0.0 e Manuais de Operações, Segurança e Tempos 1.1.0. Revisões do terceiro componente da versão servem apenas para correções materiais ou de redação e formato.",
+      "providencias": "Conferir com prestadores de pagamento e fornecedores de ERP a compatibilidade de suas integrações e preparar testes de vínculo entre documento fiscal e pagamento e de conciliação. Aguardar eventual cronograma específico de homologação, produção e obrigatoriedade.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — íntegra do Ato Técnico Conjunto nº 17/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf"
+        },
+        {
+          "titulo": "CGIBS — versão anterior aprovada pelo Ato Técnico Conjunto nº 5/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf"
+        }
+      ],
+      "observacoes": "A vigência em 21/12/2026 refere-se à aprovação da documentação. A aplicabilidade operacional depende da integração e do cronograma que os órgãos vierem a divulgar.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pb-decreto-49326-2026-icms-oncologicos-condicionantes-2027",
+      "titulo": "PB — medicamentos oncológicos: ICMS usa as condicionantes federais de 31/12 na transição para 2027",
+      "resumo": "A Paraíba internalizou o Convênio ICMS 132/2026 para os atos listados no Decreto nº 49.326/2026, entre eles os Convênios 162/1994 e 58/2020. A partir de 1º de janeiro de 2027, o benefício depende de a operação atender à condicionante federal correspondente em 31/12/2026.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos oncológicos",
+        "Isenção",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização de convênio e regra de transição",
+      "norma": "Decreto PB nº 49.326/2026, arts. 1º a 4º e Anexo Único; Convênio ICMS 132/2026; RICMS/PB, art. 5º, LIII e § 39, e Anexo 115",
+      "antes": "Os benefícios estaduais já previam requisitos federais e condições específicas por operação. O Convênio ICMS 132/2026 estabeleceu a regra nacional de transição.",
+      "depois": "Para os convênios do Anexo Único, o atendimento de desoneração ou redução de PIS/Pasep, Cofins ou IPI é aferido pela situação correspondente da operação em 31/12/2026, inclusive hipótese válida do Convênio 28/2026. O Decreto convalida os procedimentos baseados nele de 24/11 até a publicação.",
+      "providencias": "Conferir por apresentação, NCM e operação o enquadramento estadual, a evidência da condicionante em 31/12 e as demais condições do benefício. Revisar regras de ICMS, cBenef quando exigido e a geração de NF-e para 01/01/2027. Conservar evidências para auditoria.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ/PB — Decreto nº 49.326/2026",
+          "url": "https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18294-decreto-no-49-326-de-17-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ/PB — RICMS, texto de referência anterior",
+          "url": "https://sefaz.pb.gov.br/attachments/article/1472/RICMS%20SEM%20HIST%C3%93RICO%20-%20ATUALIZADO%20EM%2028.10.2026.pdf"
+        }
+      ],
+      "observacoes": "Vigência formal em 18/12/2026. A regra do art. 2º produz efeitos em 01/01/2027. A inclusão no Anexo Único não estende o benefício a produtos ou operações fora do enquadramento estadual.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49325-2026-isencoes-medicamentos-compras-publicas-2027",
+      "titulo": "PB — medicamentos e compras públicas: isenções de ICMS prorrogadas até dezembro de 2027",
+      "resumo": "O Decreto nº 49.325/2026 prorrogou benefícios do RICMS/PB, inclusive as hipóteses dos Convênios 140/2001 e 87/2002. Quando o benefício exige condicionante federal, a regra para 2027 considera a situação em 31/12/2026.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção",
+        "Medicamentos",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação estadual e regra de transição",
+      "norma": "Decreto PB nº 49.325/2026, arts. 1º, 3º, 4º e 5º; RICMS/PB, art. 6º, XXVI e XXVIII; Convênio ICMS 133/2026",
+      "antes": "As isenções dos incisos XXVI e XXVIII estavam previstas até 31/12/2026. O inciso XXVIII é restrito a fármacos e medicamentos listados destinados aos órgãos e entidades indicados.",
+      "depois": "As duas isenções foram prorrogadas até 31/12/2027. Desde 01/01/2027, deve ser comprovado o atendimento das condicionantes federais exigíveis com referência a 31/12/2026, inclusive quando satisfeitas pelo Convênio ICMS 28/2026.",
+      "providencias": "Atualizar a validade das regras no ERP apenas para operações enquadradas. Testar NF-e de saída elegível, lista estadual, destinação pública quando exigida e evidência da condicionante federal. Verificar separadamente a incorporação estadual de alterações de itens dos convênios.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ/PB — Decreto nº 49.325/2026",
+          "url": "https://sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18293-decreto-no-49-325-de-17-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ/PB — RICMS, texto de referência anterior",
+          "url": "https://sefaz.pb.gov.br/attachments/article/1472/RICMS%20SEM%20HIST%C3%93RICO%20-%20ATUALIZADO%20EM%2028.10.2026.pdf"
+        }
+      ],
+      "observacoes": "Vigência formal em 18/12/2026. Prorrogação preserva as demais condições de produto, destinatário e operação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49367-2026-refis-icms-adesao-22-dezembro",
+      "titulo": "PB — REFIS do ICMS: adesão prorrogada até 22 de dezembro",
+      "resumo": "A Paraíba prorrogou de 18 para 22/12/2026 a adesão ao REFIS do ICMS para débitos elegíveis vencidos até 30/06/2026. O pagamento em cota única vence em 23/12/2026.",
+      "publicacao": "2026-12-19",
+      "vigencia": "2026-12-19",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "REFIS",
+        "Regularização fiscal"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de prazo vigente",
+      "norma": "Decreto PB nº 49.367/2026, arts. 1º e 2º; MP nº 367/2026, arts. 3º e 4º; Convênio ICMS 92/2026",
+      "antes": "A adesão terminava em 18/12/2026. A quitação em cota única já tinha como limite 23/12/2026.",
+      "depois": "A opção e a formalização podem ocorrer até 22/12/2026, para débitos elegíveis inclusive inscritos em dívida ativa e ajuizados. A quitação integral continua prevista até 23/12/2026.",
+      "providencias": "Conferir se existem débitos elegíveis, simular, avaliar os efeitos da adesão sobre contestações e formalizar até 22/12. Se optar, emitir e quitar a guia dentro do prazo.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ/PB — Decreto nº 49.367/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18297-decreto-no-49-367-de-18-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ/PB — confirmação dos prazos de adesão e pagamento",
+          "url": "https://portal.sefaz.pb.gov.br/announcements/18296-prazo-de-adesao-ao-refis-do-icms-2026-e-prorrogado-ate-22-de-dezembro"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — MP nº 367/2026, arts. 3º e 4º",
+          "url": "https://auniao.pb.gov.br/servicos/doe/2026/outubro/diario-oficial-15-10-2026-portal.pdf#page=1"
+        }
+      ],
+      "observacoes": "Aplicabilidade depende de débitos elegíveis na Paraíba. Procedimento de regularização fiscal sem alteração na tributação das operações correntes.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pb-decreto-49324-2026-isencao-icms-frete-intermunicipal-2028",
+      "titulo": "PB — transporte intermunicipal: benefício de ICMS para fretes elegíveis prorrogado até 2028",
+      "resumo": "O Decreto nº 49.324/2026 prorrogou a isenção de ICMS do frete intermunicipal de carga destinado a contribuinte, nas hipóteses de início ou término no Porto de Cabedelo ou em indústria estabelecida na Paraíba com atividade industrial como CNAE principal.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Transporte",
+        "Benefício fiscal",
+        "CT-e"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de benefício estadual",
+      "norma": "Decreto PB nº 49.324/2026, art. 1º, I, e art. 3º; RICMS/PB, art. 6º, L; Convênio ICMS 131/2026",
+      "antes": "A isenção do inciso L estava limitada a 31/12/2026.",
+      "depois": "A isenção foi prorrogada até 31/12/2028 nas mesmas hipóteses de frete intermunicipal. A incidência deve ser aferida por prestação.",
+      "providencias": "Validar UF e municípios de início e término, identificação do tomador contribuinte e condições do porto ou da indústria. Estender a vigência da regra no TMS apenas para a hipótese comprovada e testar CT-e e EFD Bloco D.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ/PB — Decreto nº 49.324/2026",
+          "url": "https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18292-decreto-no-49-324-de-17-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ/PB — RICMS, texto de referência anterior",
+          "url": "https://sefaz.pb.gov.br/attachments/article/1472/RICMS%20SEM%20HIST%C3%93RICO%20-%20ATUALIZADO%20EM%2028.10.2026.pdf"
+        }
+      ],
+      "observacoes": "O decreto entrou em vigor em 18/12. O novo prazo preserva a continuidade do benefício a partir de 01/01/2027. A aplicação não é automática para todo frete da Paraíba ou interestadual.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-stf-adis-8053-8071-inicio-ibs-cbs-janeiro-2027",
+      "titulo": "Nacional — IBS e CBS: STF mantém início em janeiro e proposta de março aguarda homologação",
+      "resumo": "O Plenário do STF manteve o indeferimento das cautelares nas ADIs 8.053 e 8.071. Fazenda, AGU e CGIBS anunciaram proposta de acordo para 1º de março, sujeita a homologação. O marco vigente permanece 01/01/2027.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS",
+        "Jurisprudência"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Decisão cautelar e proposta de acordo pendente",
+      "norma": "STF, ADIs 8.053 e 8.071, referendo de cautelares em 18/12/2026; nota conjunta da Fazenda, AGU e CGIBS de 19/12/2026",
+      "antes": "Vigorava o cronograma de 01/01/2027. As cautelares que pretendiam adiar a cobrança tinham sido indeferidas pelo relator.",
+      "depois": "O Plenário referendou o indeferimento. A proposta divulgada em 19/12 estenderia o período de testes até março, se homologada. Até a checagem de 21/12 a homologação não foi localizada.",
+      "providencias": "Manter a virada para 01/01/2027, com testes de cadastro, documentos fiscais e apuração. Monitorar as duas ADIs. Só reprogramar mediante decisão publicada e atos operacionais aplicáveis.",
+      "fontes": [
+        {
+          "titulo": "STF — confirmação da decisão do Plenário",
+          "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
+        },
+        {
+          "titulo": "STF — andamento da ADI 8.071",
+          "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512"
+        },
+        {
+          "titulo": "CGIBS — nota conjunta sobre a proposta de acordo",
+          "url": "https://cgibs.gov.br/mni"
+        }
+      ],
+      "observacoes": "O campo de vigência indica o marco operacional mantido de 01/01/2027. A possibilidade de março ainda não gera obrigação ou prorrogação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "federal-portaria-mf-cgibs-16-2026-credito-presumido-tac",
       "titulo": "Nacional — frete de autônomo: definidos os percentuais de crédito presumido de IBS e CBS para 2027",
       "resumo": "A contratação de transportador autônomo pessoa física não contribuinte ou MEI tem percentuais de referência de 4,48% de CBS e 0,054% de IBS para o cálculo do crédito presumido em 2027. O percentual segue a data de aquisição do frete.",
