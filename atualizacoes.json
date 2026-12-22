@@ -1,6 +1,50 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-cte-cmed-2-2026-agrupamento-formas-farmaceuticas",
+      "titulo": "Nacional — preços de medicamentos: CMED redefine o agrupamento de formas farmacêuticas",
+      "resumo": "A CMED substituiu o Comunicado nº 8/2014 por critérios normativos para agrupar formas farmacêuticas na análise de preço de produtos novos e novas apresentações, com anexos de formas agrupáveis e não agrupáveis.",
+      "publicacao": "2026-12-22",
+      "vigencia": "2027-02-20",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "CMED",
+        "Preço regulado",
+        "Novas apresentações"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Resolução publicada — efeitos futuros",
+      "norma": "Resolução CTE-CMED nº 2, de 17/12/2026, arts. 1º a 5º e Anexos I e II; Lei nº 10.742/2003; Decreto nº 4.766/2003",
+      "antes": "O agrupamento usado na análise de preços de produtos novos e novas apresentações era disciplinado pelo Comunicado CMED nº 8/2014.",
+      "depois": "Formas com mesma indicação terapêutica, via de administração e liberação podem ser agrupadas conforme a forma física no momento da administração. O Anexo I relaciona grupos; o Anexo II lista formas não agrupáveis. Casos não listados admitem parecer técnico e há exceção mediante evidência científica. O Comunicado nº 8/2014 é revogado.",
+      "providencias": "Na Oncoexo, identificar lançamentos e novas apresentações relevantes, revisar o impacto em tabelas de fornecedor e controles de preço regulado a partir da vigência; não alterar automaticamente PF/PMC de apresentações existentes. Para a LE Logística, apenas acompanhar reflexos cadastrais se administrar dados comerciais de clientes.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da União de 22/12/2026 — Resolução CTE-CMED nº 2/2026, início",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=22%2F12%2F2026&jornal=515&pagina=1"
+        },
+        {
+          "titulo": "Diário Oficial da União de 22/12/2026 — Resolução CTE-CMED nº 2/2026, continuação e anexos",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=22%2F12%2F2026&jornal=515&pagina=2"
+        }
+      ],
+      "observacoes": "A norma afeta a metodologia de definição de preço para produtos novos e novas apresentações; não é a lista de medicamentos com alíquota zero de IBS/CBS nem altera automaticamente preços vigentes.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-atc-17-2026-split-payment-manuais-v120",
       "titulo": "Nacional — split payment: integração e OpenAPI passam à versão 1.2.0",
       "resumo": "Receita Federal e CGIBS aprovaram novas versões da documentação da Plataforma Pública de Split Payment para IBS e CBS. O ato atualiza a especificação de integração e não fixa data de uso obrigatório pelos contribuintes.",
@@ -38,7 +82,8 @@
       ],
       "observacoes": "A vigência em 21/12/2026 refere-se à aprovação da documentação. A aplicabilidade operacional depende da integração e do cronograma que os órgãos vierem a divulgar.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -82,7 +127,8 @@
       ],
       "observacoes": "Vigência formal em 18/12/2026. A regra do art. 2º produz efeitos em 01/01/2027. A inclusão no Anexo Único não estende o benefício a produtos ou operações fora do enquadramento estadual.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -126,7 +172,8 @@
       ],
       "observacoes": "Vigência formal em 18/12/2026. Prorrogação preserva as demais condições de produto, destinatário e operação.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -228,10 +275,10 @@
     },
     {
       "id": "federal-stf-adis-8053-8071-inicio-ibs-cbs-janeiro-2027",
-      "titulo": "Nacional — IBS e CBS: STF mantém início em janeiro e proposta de março aguarda homologação",
-      "resumo": "O Plenário do STF manteve o indeferimento das cautelares nas ADIs 8.053 e 8.071. Fazenda, AGU e CGIBS anunciaram proposta de acordo para 1º de março, sujeita a homologação. O marco vigente permanece 01/01/2027.",
-      "publicacao": "2026-12-18",
-      "vigencia": "2027-01-01",
+      "titulo": "Nacional — IBS/CBS: acordo homologado adia a cobrança plena para 1º de março de 2027",
+      "resumo": "Em 21/12/2026, o relator das ADIs 8.053 e 8.071 homologou acordo para manter janeiro e fevereiro como período de testes e iniciar plenamente IBS, CBS e Imposto Seletivo em 1º/03/2027. Pedido de destaque interrompeu o referendo virtual, mas a decisão homologatória permanece eficaz até nova deliberação.",
+      "publicacao": "2026-12-21",
+      "vigencia": "2027-03-01",
       "uf": [
         "Federal"
       ],
@@ -247,28 +294,29 @@
         "LE Logística",
         "Geral"
       ],
-      "tipo": "Decisão cautelar e proposta de acordo pendente",
-      "norma": "STF, ADIs 8.053 e 8.071, referendo de cautelares em 18/12/2026; nota conjunta da Fazenda, AGU e CGIBS de 19/12/2026",
-      "antes": "Vigorava o cronograma de 01/01/2027. As cautelares que pretendiam adiar a cobrança tinham sido indeferidas pelo relator.",
-      "depois": "O Plenário referendou o indeferimento. A proposta divulgada em 19/12 estenderia o período de testes até março, se homologada. Até a checagem de 21/12 a homologação não foi localizada.",
-      "providencias": "Manter a virada para 01/01/2027, com testes de cadastro, documentos fiscais e apuração. Monitorar as duas ADIs. Só reprogramar mediante decisão publicada e atos operacionais aplicáveis.",
+      "tipo": "Decisão judicial homologatória de acordo — eficácia imediata, sujeita a referendo",
+      "norma": "STF, ADI 8.053, decisão monocrática de 21/12/2026 que homologou acordo; ADI 8.071; LC 214/2025",
+      "antes": "Após o referendo das cautelares em 18/12, o marco operacional permanecia 01/01/2027, embora Fazenda, AGU e CGIBS tivessem proposto o adiamento.",
+      "depois": "A decisão homologou o acordo: janeiro e fevereiro permanecem como testes; a cobrança plena de IBS, CBS e Imposto Seletivo passa a 01/03/2027. PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027. O destaque levou o referendo ao plenário físico, sem afastar a eficácia atual da homologação.",
+      "providencias": "Replanejar a virada produtiva para 01/03/2027 sem interromper testes de janeiro e fevereiro; manter cadastros e documentos aptos ao ambiente de teste; validar coexistência dos tributos atuais até 28/02. Monitorar nova sessão do STF e atos operacionais da RFB/CGIBS antes de alterar regras definitivas.",
       "fontes": [
         {
-          "titulo": "STF — confirmação da decisão do Plenário",
-          "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
+          "titulo": "STF — andamento oficial da ADI 8.053 e homologação do acordo",
+          "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308"
         },
         {
-          "titulo": "STF — andamento da ADI 8.071",
+          "titulo": "STF — andamento oficial da ADI 8.071",
           "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512"
         },
         {
-          "titulo": "CGIBS — nota conjunta sobre a proposta de acordo",
+          "titulo": "CGIBS — termos da proposta de acordo",
           "url": "https://cgibs.gov.br/mni"
         }
       ],
-      "observacoes": "O campo de vigência indica o marco operacional mantido de 01/01/2027. A possibilidade de março ainda não gera obrigação ou prorrogação.",
+      "observacoes": "A homologação está eficaz, mas o pedido de destaque retirou o referendo do plenário virtual. A data de 01/03/2027 deve ser monitorada até a deliberação colegiada e os atos técnicos subsequentes.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",

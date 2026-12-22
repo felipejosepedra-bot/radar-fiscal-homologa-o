@@ -19,6 +19,26 @@
   },
   "relatorios": [
     {
+      "id": "relatorio-fiscal-farmaceutico-2026-12-22",
+      "radar": "Relatório Fiscal Farmacêutico",
+      "data": "2026-12-22",
+      "titulo": "Relatório Fiscal Farmacêutico — IBS/CBS, CMED e ICMS de medicamentos na PB — 22/12/2026",
+      "resumo": "A semana trouxe homologação judicial do adiamento da cobrança plena de IBS/CBS para março de 2027, atualização técnica do split payment, nova resolução da CMED sobre formas farmacêuticas e regras para benefícios de ICMS de medicamentos na Paraíba.",
+      "conteudo": "Período analisado: 16 a 22/12/2026.\n\n1. CFOP e Ajustes SINIEF: não foi localizada alteração material nova no período em CFOP ou Ajustes SINIEF aplicável à operação farmacêutica.\n\n2. Reforma Tributária: (a) o STF homologou, em 21/12, acordo nas ADIs 8.053 e 8.071 para manter janeiro e fevereiro como testes e iniciar plenamente IBS/CBS/Imposto Seletivo em 01/03/2027; a homologação segue eficaz apesar do destaque para julgamento físico. Ação: replanejar a produção sem suspender testes e monitorar a decisão colegiada. (b) o Ato Técnico Conjunto 17/2026 atualizou os manuais e a OpenAPI do split payment, sem estabelecer nova obrigatoriedade. Ação: validar compatibilidade técnica com ERP e prestadores.\n\n3. Medicamentos: a Resolução CTE-CMED 2/2026, publicada em 22/12, redefine o agrupamento de formas farmacêuticas para análise de preços de produtos novos e novas apresentações e revoga o Comunicado 8/2014 após 60 dias. Ação: mapear lançamentos e reflexos em tabelas de fornecedores; não alterar automaticamente PF/PMC atuais.\n\n4. Distribuição e logística fiscal: os Decretos PB 49.325 e 49.326/2026 prorrogaram benefícios e internalizaram regras de transição para isenções de ICMS, inclusive medicamentos e oncológicos, com efeitos em 01/01/2027 e referência às condicionantes federais de 31/12/2026. Ação: conferir produto, NCM, destinatário, operação, cBenef e evidências por estabelecimento efetivamente alcançado.\n\nOncoexo: impactos ALTO nos marcos de IBS/CBS e nas regras de ICMS da filial PB, se houver operações enquadradas. LE Logística: ALTO no replanejamento sistêmico da reforma; efeitos de ICMS/CMED condicionados à operação. Med Fest: aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "origem": "Execução do agendamento",
+      "completude": "Relatório completo recuperado",
+      "observacoes": "Relatório original de monitoramento; consultar a legislação vigente na fonte oficial.",
+      "uf": [
+        "Federal",
+        "PB"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "radar-fiscal-estadual-2026-12-21",
       "radar": "Radar Fiscal Estadual",
       "data": "2026-12-21",
