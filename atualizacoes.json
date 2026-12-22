@@ -1,6 +1,316 @@
 {
   "atualizacoes": [
     {
+      "id": "df-edital-pgdf-seec-10-2026-transacao-icms-divida-ativa",
+      "titulo": "DF — dívida ativa de ICMS: edital abre nova transação por adesão",
+      "resumo": "O Edital PGDF/SEEC nº 10/2026 abre três meses para a negociação de débitos elegíveis de ICMS inscritos em dívida ativa, com saldo consolidado superior a R$ 40.883,42 por devedor. Descontos são condicionados à recuperabilidade e à modalidade de pagamento.",
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "DF"
+      ],
+      "tema": [
+        "ICMS",
+        "Dívida ativa",
+        "Transação tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Edital vigente de transação por adesão",
+      "norma": "Edital de Transação PGDF/SEEC nº 10/2026, itens 1 a 4. Lei Distrital nº 7.684/2025 e Decreto nº 47.337/2025",
+      "antes": "A Lei nº 7.684/2025 e o Decreto nº 47.337/2025 já disciplinavam a transação. A adesão para o conjunto de débitos deste edital dependia de abertura de nova janela.",
+      "depois": "O edital permite adesão até 18/03/2027 e exige elegibilidade no sistema. Há descontos condicionados sobre acréscimos, com referências de até 70% nas hipóteses das tabelas. O parcelamento exige entrada mínima em dinheiro de 5% do valor homologado.",
+      "providencias": "Consultar elegibilidade e classe do crédito no PGConcília. Simular por devedor. Havendo discussão administrativa ou judicial, avaliar a renúncia relativa aos créditos incluídos antes de aderir.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial do DF nº 234, de 18/12/2026 — Edital de Transação nº 10/2026, p. 231 e seguintes",
+          "url": "https://www.agenciabrasilia.df.gov.br/documents/d/guest/18-12-dodf-234-18-12-2026-integra-pdf#page=1"
+        },
+        {
+          "titulo": "Agência Brasília — prazo e regras da transação de ICMS",
+          "url": "https://agenciabrasilia.df.gov.br/w/gdf-abre-negociacao-de-dividas-com-descontos-de-ate-70-e-parcelamento-em-ate-145-vezes"
+        }
+      ],
+      "observacoes": "A inscrição de débitos vencidos pode ser solicitada até sete dias antes do término da vigência. Aplicação individual depende de elegibilidade comprovada e condições do edital.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "CE"
+      ],
+      "tipo": "Lei estadual vigente",
+      "fontes": [
+        {
+          "titulo": "Assembleia Legislativa do Ceará — texto oficial da Lei nº 20.065/2026",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/20065.htm"
+        },
+        {
+          "titulo": "Assembleia Legislativa do Ceará — Lei nº 18.665/2023",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm"
+        }
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "id": "ce-lei-20065-2026-difal-declarado-e-contratos-publicos",
+      "titulo": "CE — DIFAL: destaque em documento fiscal passa a constituir declaração do imposto",
+      "resumo": "O DIFAL destacado por contribuinte de outra UF, nas operações ou prestações para consumidor final não contribuinte no Ceará, passa a ser expressamente considerado declarado. A lei também prevê compensação do DIFAL não pago em contratos com a administração estadual, conforme a legislação de execução.",
+      "tema": [
+        "ICMS",
+        "DIFAL",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "norma": "Lei CE nº 20.065/2026, art. 2º, III e V. Lei nº 18.665/2023, arts. 2º, § 3º, 76-A e 105, §§ 1º e 2º",
+      "antes": "O art. 105 constituía o crédito a partir de declaração entregue como obrigação acessória, sem a previsão específica sobre destaque do DIFAL por emitente de outra UF. A lei não trazia o art. 76-A.",
+      "depois": "O destaque na operação ou prestação abrangida integra a declaração para constituição e eventual inscrição em dívida ativa. Nas contratações diretas ou licitações da administração estadual, o débito do contrato pode ser compensado com valor a pagar ao fornecedor, conforme a legislação.",
+      "providencias": "Conciliar XML, apuração e comprovantes do DIFAL ao CE por estabelecimento e competência. Cruzar contratos estaduais com a documentação de recolhimento. Revisar relatórios do ERP e controles de cobrança nas operações elegíveis.",
+      "observacoes": "A lei altera o tratamento do débito declarado e sua cobrança. Aplicabilidade concreta depende da destinação a não contribuinte no Ceará e, no art. 76-A, do vínculo com contrato estadual.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "CE"
+      ],
+      "tipo": "Lei estadual vigente",
+      "fontes": [
+        {
+          "titulo": "Assembleia Legislativa do Ceará — texto oficial da Lei nº 20.065/2026",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/20065.htm"
+        },
+        {
+          "titulo": "Assembleia Legislativa do Ceará — Lei nº 18.665/2023",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm"
+        }
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "id": "ce-lei-20065-2026-multas-transito-cancelamento-dfe",
+      "titulo": "CE — transporte: lei recalcula multas por trânsito irregular e cancelamento de documento fiscal",
+      "resumo": "A Lei nº 20.065/2026 redefine as penalidades por trânsito de mercadoria, falta de documentação e cancelamento de documento que acobertou uma operação ou prestação efetiva. Nas hipóteses do art. 4º, multas anteriores podem ser revistas segundo os novos patamares.",
+      "tema": [
+        "Transporte",
+        "CT-e",
+        "MDF-e",
+        "ICMS"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Oncoexo",
+        "Med Fest"
+      ],
+      "norma": "Lei CE nº 20.065/2026, art. 2º, XII, e arts. 4º e 5º. Lei nº 18.665/2023, art. 177, II a IV",
+      "antes": "O art. 177, III, k, previa 30% do valor da operação ou prestação pelo cancelamento do documento usado em operação efetiva. As alíneas h, i e j traziam multa de 20% do valor da operação para as hipóteses anteriores.",
+      "depois": "O cancelamento irregular passa a 75% do imposto devido ou 15% do valor da operação/prestação nas hipóteses indicadas sem imposto a exigir. A lei diferencia a falta de selo ou registro de trânsito e amplia as situações cadastrais da alínea h. O art. 4º prevê revisão sem restituição ou compensação de valores já pagos.",
+      "providencias": "Conferir CGF de destinatários contribuintes, documentação de trânsito e vinculação NF-e/CT-e/MDF-e em operações abrangidas. Bloquear cancelamento de documento usado em prestação efetiva e avaliar autos e parcelamentos ainda sujeitos a ajuste.",
+      "observacoes": "Percentuais variam conforme a infração e a existência de imposto a exigir. Aplicar apenas às operações e rotas alcançadas pela legislação cearense.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "CE"
+      ],
+      "tipo": "Lei estadual vigente",
+      "fontes": [
+        {
+          "titulo": "Assembleia Legislativa do Ceará — texto oficial da Lei nº 20.065/2026",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/20065.htm"
+        },
+        {
+          "titulo": "Assembleia Legislativa do Ceará — Lei nº 18.665/2023",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm"
+        }
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "id": "ce-lei-20065-2026-apuracao-assistida-icms-efd",
+      "titulo": "CE — EFD ICMS/IPI: lei autoriza apuração assistida com validação tácita",
+      "resumo": "A SEFAZ-CE poderá pré-preencher a apuração de ICMS e os registros da EFD. A lei prevê validação, retificação e transmissão expressa ou tácita, com presunção relativa de veracidade para dados que não sejam retificados no prazo.",
+      "tema": [
+        "ICMS",
+        "EFD ICMS/IPI",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "norma": "Lei CE nº 20.065/2026, art. 2º, VI e VII. Lei nº 18.665/2023, arts. 105, 105-A e 107, §§ 1º-A a 1º-D",
+      "antes": "A Lei nº 18.665/2023 não continha o art. 105-A com a previsão de sistema estadual de apuração assistida e transmissão tácita.",
+      "depois": "O sistema pode usar obrigações acessórias, cruzamentos e indicadores para consolidar os registros. A EFD transmitida na sistemática produz os efeitos do art. 105, inclusive por via tácita. A lei também prevê integração cadastral do CGF com CNPJ e cadastro do IBS.",
+      "providencias": "Acompanhar a operacionalização da SEFAZ-CE. Para estabelecimentos e prestadores alcançados, conciliar ERP, XML e EFD antes do prazo de retificação, inclusive Bloco D quando aplicável.",
+      "observacoes": "Vigência legislativa desde 18/12/2026. Início operacional, público alcançado e prazos dependem da disciplina aplicável ao sistema.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "CE"
+      ],
+      "tipo": "Lei estadual vigente",
+      "fontes": [
+        {
+          "titulo": "Assembleia Legislativa do Ceará — texto oficial da Lei nº 20.065/2026",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/20065.htm"
+        },
+        {
+          "titulo": "Assembleia Legislativa do Ceará — Lei nº 18.665/2023",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm"
+        }
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "id": "ce-lei-20065-2026-cadine-creditos-icms-estorno",
+      "titulo": "CE — créditos de ICMS: manutenção após decisão definitiva pode gerar inscrição no CADINE",
+      "resumo": "A permanência de crédito de ICMS indevido na escrituração após decisão administrativa condenatória irreformável passa a ser hipótese expressa de CADINE. A lei também diferencia as multas conforme o crédito tenha ou não reduzido o imposto.",
+      "tema": [
+        "ICMS",
+        "Créditos e estornos",
+        "CADINE"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "norma": "Lei CE nº 20.065/2026, arts. 1º e 2º, XII. Lei nº 12.411/1995, art. 2º, § 1º, VIII. Lei nº 18.665/2023, art. 177, II",
+      "antes": "A Lei nº 12.411/1995 não previa a hipótese específica do inciso VIII. O art. 177 da Lei do ICMS tratava as infrações na redação anterior.",
+      "depois": "A inscrição pode decorrer da manutenção do crédito após o encerramento desfavorável na esfera administrativa. A multa por crédito indevido ou não estornado é de 75% sobre a parte usada para reduzir imposto e 60% sobre a parte sem redução de recolhimento, nas hipóteses do art. 177.",
+      "providencias": "Vincular decisões administrativas definitivas aos registros e estornos de ICMS, documentar a correção da EFD e revisar os processos abrangidos pelo art. 4º.",
+      "observacoes": "A hipótese de CADINE exige autuação por crédito indevido e manutenção do registro após a decisão condenatória tornar-se irreformável.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "uf": [
+        "CE"
+      ],
+      "tipo": "Lei estadual vigente",
+      "fontes": [
+        {
+          "titulo": "Assembleia Legislativa do Ceará — texto oficial da Lei nº 20.065/2026",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/20065.htm"
+        },
+        {
+          "titulo": "Assembleia Legislativa do Ceará — Lei nº 18.665/2023",
+          "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm"
+        }
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "id": "ce-lei-20065-2026-transicao-icms-ibs-saldos-e-beneficios",
+      "titulo": "CE — transição do ICMS: lei fixa redução gradual e disciplina saldos credores de 2032",
+      "resumo": "A lei cearense incorpora a redução gradual do ICMS de 2029 a 2032 e disciplina a homologação dos saldos credores remanescentes no fim de 2032. Também prevê inclusão do Imposto Seletivo na base do ICMS quando aplicável e respeitadas as anterioridades.",
+      "tema": [
+        "Reforma Tributária",
+        "ICMS",
+        "IBS",
+        "Benefícios fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "norma": "Lei CE nº 20.065/2026, art. 2º, I, II e disposições de transição, e art. 5º. Lei nº 18.665/2023, arts. 44, § 1º, III, 65, § 4º, e 194-C e seguintes",
+      "antes": "A Lei do ICMS do Ceará não continha o cronograma estadual detalhado, o novo procedimento dos saldos credores nem o inciso III do § 1º do art. 44.",
+      "depois": "Alíquotas em 9/10, 8/10, 7/10 e 6/10 daquelas vigentes em 31/12/2028, respectivamente de 2029 a 2032. Benefícios seguem as condições da norma e as regras do CONFAZ, sem repetir reduções já absorvidas. A lei define prazos de homologação e regra própria para créditos de ativo imobilizado a partir de 2029.",
+      "providencias": "Planejar vigências no ERP e em contratos, manter memória de saldos de ICMS e separar o Imposto Seletivo dos campos de IBS/CBS. Revisar apenas produtos e operações efetivamente tributados pelo Seletivo.",
+      "observacoes": "A transição de alíquotas começa em 01/01/2029. A inclusão do Imposto Seletivo observa anterioridades anual e nonagesimal e depende de sua incidência no item. O ato não inclui IBS/CBS na base do ICMS por esse dispositivo.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-ato-conjunto-rfb-cgibs-19-2026-ibs-cbs-taxas-importacao",
+      "titulo": "Nacional — importação: ato define taxas na base de IBS e CBS e lançamento na Duimp ou DIR",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 19/2026 especifica as taxas que integram a base de IBS/CBS quando incidentes até a liberação do bem. Até a automação do sistema aduaneiro, o importador deve informar os valores no campo próprio da Duimp ou DIR.",
+      "publicacao": "2026-12-21",
+      "vigencia": "2026-12-22",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS",
+        "Importação"
+      ],
+      "impacto": [
+        "Geral",
+        "Oncoexo"
+      ],
+      "tipo": "Regulamentação federal e nacional",
+      "norma": "Ato Conjunto RFB/CGIBS nº 19/2026, arts. 1º a 4º. LC nº 214/2025, art. 69, IX. Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, art. 80, XIII e §§ pertinentes",
+      "antes": "Os regulamentos estabeleciam a inclusão de outros tributos e encargos de importação nas hipóteses aplicáveis e previam especificação por ato conjunto.",
+      "depois": "A norma lista as taxas específicas, remete ao rateio legal quando não individualizáveis e determina apropriação integral na primeira importação abrangida quando a licença cobrir mais de uma declaração.",
+      "providencias": "Nas importações abrangidas, conciliar licença, item, taxa e declaração aduaneira. Conferir a integração com o ERP antes do desembaraço e distinguir os testes da cobrança plena.",
+      "fontes": [
+        {
+          "titulo": "DOU de 21/12/2026, edição extra — Ato Conjunto RFB/CGIBS nº 19/2026",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=21%2F12%2F2026&jornal=600&pagina=1"
+        },
+        {
+          "titulo": "Comitê Gestor do IBS — íntegra do Ato Conjunto nº 19/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf#page=2"
+        }
+      ],
+      "observacoes": "DOU extra de 21/12, disponibilizado pelo CGIBS em 22/12, conforme a condição de vigência nos dois canais do art. 4º. Efeito financeiro conforme o calendário aplicável. Atividade de transporte doméstico e compra local não geram por si a obrigação do importador.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "federal-cte-cmed-2-2026-agrupamento-formas-farmaceuticas",
       "titulo": "Nacional — preços de medicamentos: CMED redefine o agrupamento de formas farmacêuticas",
       "resumo": "A CMED substituiu o Comunicado nº 8/2014 por critérios normativos para agrupar formas farmacêuticas na análise de preço de produtos novos e novas apresentações, com anexos de formas agrupáveis e não agrupáveis.",
