@@ -1,6 +1,251 @@
 {
   "atualizacoes": [
     {
+      "id": "pb-decreto-49385-2026-icms-dezembro-duas-parcelas",
+      "titulo": "PB — ICMS de dezembro: opção de duas parcelas para varejo e transporte rodoviário de cargas",
+      "resumo": "O ICMS normal de dezembro de 2026 (código 1101) pode ser pago em duas parcelas por contribuintes elegíveis. A opção exige antecipação da EFD e requerimento.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2026-12-23",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Transporte",
+        "EFD ICMS/IPI"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Decreto estadual vigente com opção de parcelamento",
+      "norma": "Decreto PB nº 49.385/2026",
+      "antes": "Aplicavam-se os prazos ordinários do RICMS ao ICMS normal da competência.",
+      "depois": "Para varejistas e transportadores rodoviários de cargas inscritos no CCICMS/PB, conforme escopo do ato e CNAE 4930-2/02 para transporte: EFD até 11/01/2027, requerimento e pelo menos 50% até 15/01/2027, saldo até 19/02/2027. Excluídos ICMS-ST, ICMS Fronteira e contribuintes detentores de regime especial.",
+      "providencias": "Validar cadastro, CNAE, regime e código de receita antes de optar. Se elegível e houver opção, fechar a EFD antecipadamente, protocolar o pedido e programar os dois pagamentos. Conferir Bloco D para transportador.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.385/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18304-decreto-no-49-385-de-22-de-dezembro-de-2026"
+        }
+      ],
+      "observacoes": "O descumprimento dos prazos acarreta pagamento com acréscimos legais. Cadastro e enquadramento devem ser conferidos por estabelecimento.",
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "pb-decreto-49384-2026-condicionantes-federais-icms-prorrogacao",
+      "titulo": "PB — benefícios de ICMS: regra de condicionantes federais prorrogada até 2028",
+      "resumo": "O estado prorrogou até 31/12/2028 a regra para condições de desoneração ou redução de tributos federais exigidas em convênios de ICMS, na hipótese específica do art. 4º da LC 224/2025.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2026-12-23",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "Medicamentos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação estadual de benefício fiscal",
+      "norma": "Decreto PB nº 49.384/2026, que altera o Decreto nº 48.147/2026",
+      "antes": "O Decreto nº 48.147/2026 previa efeitos de 01/01/2026 a 31/12/2026.",
+      "depois": "O termo final passa a 31/12/2028, mantido o início em 01/01/2026 e limitado ao descumprimento de condicionante federal que decorra do art. 4º da LC 224/2025.",
+      "providencias": "Identificar convênio e SKU elegíveis, documentar a causa da alteração federal e conciliar com as regras específicas dos Decretos PB nº 49.325 e nº 49.326/2026. Revisar a data final no ERP somente para parametrizações comprovadamente abrangidas.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.384/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18303-decreto-no-49-384-de-22-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 48.147/2026",
+          "url": "https://portal.sefaz.pb.gov.br/links-uteis/17596-decreto-n-48-147-de-06-de-maio-de-2026"
+        }
+      ],
+      "observacoes": "O art. 2º do Decreto nº 48.147/2026 exclui restituição ou compensação de valores já pagos com base no ato. Os demais requisitos de cada benefício seguem aplicáveis.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "pb-decreto-49387-2026-correcao-nfe-entrega-convalidacao",
+      "titulo": "PB — NF-e na entrega: correção em 168 horas e convalidação desde 10 de dezembro",
+      "resumo": "A Paraíba incorporou a redação do Ajuste SINIEF 42/2026 e convalidou os procedimentos enquadrados praticados desde 10/12/2026. A janela estadual de 168 horas contadas da entrega foi mantida.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2026-12-23",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "NF-e",
+        "Documentos fiscais eletrônicos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual de Ajuste SINIEF e convalidação",
+      "norma": "Decreto PB nº 49.387/2026, que altera o art. 1º, caput, do Decreto nº 45.356/2024",
+      "antes": "A redação local anterior já previa 168 horas e mencionava o remetente no caput. O art. 2º distribuía a emissão da devolução simbólica conforme o destinatário.",
+      "depois": "O caput passa a usar redação impessoal e mantém a janela e as condições. A correção alternativa cabe se nota complementar, nota de crédito Redução de valores e CC-e forem incabíveis, sem circulação decorrente da correção. O decreto convalida de 10/12 até a publicação.",
+      "providencias": "Validar o fluxo de correção, a emissão prevista no art. 2º, o registro do momento da entrega e a documentação dos casos convalidados. Conferir o procedimento no ERP e a comunicação com a transportadora.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.387/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18306-decreto-no-49-387-de-22-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 45.356/2024",
+          "url": "https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/361-icms-2024/15235-decreto-n-45-356-de-12-de-agosto-de-2024"
+        }
+      ],
+      "observacoes": "A convalidação alcança apenas procedimentos enquadrados. O decreto trata de NF-e e não altera CT-e ou MDF-e.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "pb-decreto-49389-2026-farmacos-laboratorios-publicos",
+      "titulo": "PB — medicamentos: benefício para itens de laboratórios públicos destinados à administração pública",
+      "resumo": "O RICMS-PB incorporou o Convênio 100/2026 e criou benefício de ICMS para saídas de fármacos e medicamentos listados, produzidos por laboratórios públicos oficiais, destinados a órgãos públicos e atendidas as condições tributárias.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual de Convênio ICMS com efeitos futuros",
+      "norma": "Decreto PB nº 49.389/2026. Art. 6º, LVII e § 61 e Anexos 122 e 123 do RICMS-PB",
+      "antes": "O RICMS-PB não continha a hipótese específica com os anexos do Convênio ICMS 100/2026.",
+      "depois": "De 01/01/2027 a 31/12/2028, o benefício exige produto, apresentação e produtor listados, além de destinatário público, tratamento de II e IPI e redução de IBS e CBS nos regimes diferenciados. O Anexo 123 inclui talidomida 100 mg, NCM 3004.90.49.",
+      "providencias": "Cruzar produto, apresentação, fabricante público, destinatário e todos os requisitos tributários antes de parametrizar a operação ou usar o tratamento em proposta comercial.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.389/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18307-decreto-no-49-389-de-22-de-dezembro-de-2026"
+        }
+      ],
+      "observacoes": "A presença de um princípio ativo no anexo não confirma a elegibilidade de um SKU ou de uma venda específica.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "pe-lei-19485-2026-prodepe-segunda-renovacao",
+      "titulo": "PE — PRODEPE: segunda renovação de incentivo com redução de 10% no percentual",
+      "resumo": "A Lei nº 19.485/2026 autorizou, a critério do Executivo, uma segunda prorrogação ou renovação de incentivos de ICMS do PRODEPE, inclusive para centrais de distribuição, com redução de 10% sobre o percentual e observância dos limites legais de fruição.",
+      "publicacao": "2026-12-22",
+      "vigencia": "2026-12-22",
+      "uf": [
+        "PE"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "PRODEPE"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Lei estadual vigente de incentivo fiscal",
+      "norma": "Lei PE nº 19.485/2026, que altera a Lei nº 11.675/1999, arts. 5º, 7º, 9º e 10",
+      "antes": "A disciplina previa uma primeira extensão ou renovação do incentivo.",
+      "depois": "Admite-se uma segunda extensão ou renovação, sujeita a requerimento, regularidade e decisão do Executivo. O percentual sofre redução de 10% e aplica-se o termo final legal conforme o enquadramento.",
+      "providencias": "Confirmar decreto concessivo, modalidade e prazo de protocolo para a empresa beneficiária. Projetar o percentual reduzido e atualizar a apuração somente após o ato concessivo aplicável.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PE — Lei nº 19.485/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/legislacao/Leis_Tributarias/2026/Lei19485_2026.htm"
+        }
+      ],
+      "observacoes": "O ato modifica o PRODEPE. O regime de vendas por telemarketing ou internet permanece disciplinado por legislação própria.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
+      "id": "ms-resolucao-sefaz-3536-2026-calendario-icms-trimestre-1-2027",
+      "titulo": "MS — ICMS: calendário de pagamento do primeiro trimestre de 2027",
+      "resumo": "A SEFAZ-MS aprovou vencimentos por modalidade e código para as competências de janeiro a março de 2027, incluindo ICMS normal, ICMS-ST e DIFAL.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2026-12-23",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "ICMS",
+        "DIFAL",
+        "ICMS-ST",
+        "Calendário fiscal"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Resolução estadual vigente de calendário fiscal",
+      "norma": "Resolução SEFAZ-MS nº 3.536/2026 e Anexo Único",
+      "antes": "O calendário anterior era do quarto trimestre de 2026.",
+      "depois": "ICMS normal mensal: 12/02, 12/03 e 16/04/2027. DIFCON mensal de remetente ou prestador inscrito: 15/02, 15/03 e 15/04/2027. Outras modalidades e códigos seguem as datas específicas do Anexo Único.",
+      "providencias": "Confrontar a inscrição e o código de tributo de cada operação ou prestação, atualizar a agenda fiscal e configurar a geração de guias com o vencimento aplicável.",
+      "fontes": [
+        {
+          "titulo": "DOE-MS nº 12.370 — Resolução SEFAZ nº 3.536/2026, págs. 4–5",
+          "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/23/DO12370_23_12_2026.pdf#page=4"
+        }
+      ],
+      "observacoes": "Aplicação condicionada à existência de operações ou prestações com obrigação de pagamento a MS. As datas variam por modalidade e regime.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      },
+      "radares": [
+        "Fiscal Estadual"
+      ]
+    },
+    {
       "id": "df-edital-pgdf-seec-10-2026-transacao-icms-divida-ativa",
       "titulo": "DF — dívida ativa de ICMS: edital abre nova transação por adesão",
       "resumo": "O Edital PGDF/SEEC nº 10/2026 abre três meses para a negociação de débitos elegíveis de ICMS inscritos em dívida ativa, com saldo consolidado superior a R$ 40.883,42 por devedor. Descontos são condicionados à recuperabilidade e à modalidade de pagamento.",
