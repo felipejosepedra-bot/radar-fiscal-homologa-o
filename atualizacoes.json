@@ -1,6 +1,345 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-rfb-cgibs-comunicado-20261223-dfe-aliquotas-teste",
+      "titulo": "Nacional — IBS e CBS: documentos fiscais passam a usar alíquotas de 2027 nos testes de janeiro",
+      "resumo": "A Receita e o CGIBS orientam destacar as alíquotas de 2027 a partir de 1º de janeiro, com os redutores aplicáveis. Até o fim de fevereiro, o destaque continua em caráter de teste.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "NF-e",
+        "CT-e",
+        "Documentos fiscais eletrônicos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Orientação oficial em cumprimento ao acordo homologado",
+      "norma": "Comunicado conjunto RFB/CGIBS de 23/12/2026, seção A",
+      "antes": "Em 2026, o destaque de teste utilizava os parâmetros de 2026. O acordo homologado já havia postergado a cobrança plena.",
+      "depois": "A partir de 01/01, a orientação é destacar CBS de 10,4% e IBS de 0,1% como parâmetros gerais, com os redutores cabíveis. A cobrança dos novos tributos começa em 01/03. O cronograma documental permanece conforme o enquadramento.",
+      "providencias": "Revisar datas, CST, cClassTrib, redutores e totalização sem repasse de valores de teste. Validar XML de NF-e e CT-e nos cenários aplicáveis.",
+      "fontes": [
+        {
+          "titulo": "CGIBS e Receita Federal — comunicado de 23/12",
+          "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+        },
+        {
+          "titulo": "Receita Federal — cronograma por documento",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+        }
+      ],
+      "observacoes": "A extensão formal do Programa de Conformidade e outros ajustes normativos foram anunciados no comunicado. A proteção indicada depende do cumprimento dos requisitos do programa.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-rfb-cgibs-comunicado-20261223-pis-cofins-escrituracao-creditos",
+      "titulo": "Nacional — PIS/Cofins: escrituração segue até fevereiro e Receita orienta sobre créditos na transição",
+      "resumo": "O comunicado esclarece que as escriturações e a incidência de PIS/Cofins continuam em janeiro e fevereiro de 2027. A Receita informou que ajustará a norma para a apropriação dos créditos apurados nesses meses na CBS.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "EFD-Contribuições",
+        "Créditos e estornos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Orientação oficial em cumprimento ao acordo homologado",
+      "norma": "Comunicado conjunto RFB/CGIBS de 23/12/2026 — escrituração e creditamento de PIS/Cofins",
+      "antes": "A transição originalmente prevista para janeiro orientava a programação do encerramento da apuração legada. A IN RFB nº 2.355/2026 foi editada com referência a saldos de 31/12/2026.",
+      "depois": "A apuração e a escrituração de PIS/Cofins seguem para as competências de janeiro e fevereiro, conforme o regime aplicável. O comunicado prevê aproveitamento na CBS de créditos elegíveis apurados nesses meses a partir de março e anuncia ajuste da IN.",
+      "providencias": "Manter a apuração legada em paralelo aos testes de IBS/CBS, separar saldos por competência e aguardar o ato que discipline o procedimento de apropriação. Preservar a escrituração de ICMS e ISS conforme a respectiva legislação.",
+      "fontes": [
+        {
+          "titulo": "CGIBS e Receita Federal — comunicado de 23/12",
+          "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+        }
+      ],
+      "observacoes": "A orientação sobre créditos não cria crédito para contribuintes ou operações que não tenham direito segundo o regime aplicável.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-cte-nt-2027-001-valor-final-prestacao",
+      "titulo": "Nacional — CT-e: leiaute ganha campos de valor final do frete com IBS e CBS",
+      "resumo": "A NT 2027.001 acrescenta campos de valor final da prestação e de valores líquidos e finais dos componentes. A partir de março, a totalização passa a considerar IBS e CBS conforme as regras da nota.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Transporte",
+        "CT-e",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Oncoexo",
+        "Med Fest"
+      ],
+      "tipo": "Nota técnica publicada com implantação futura",
+      "norma": "Nota Técnica CT-e 2027.001 v1.00 — Preço Final",
+      "antes": "O leiaute anterior trazia os valores da prestação e sua totalização sem os novos campos de valor final. Na transição, IBS e CBS destacados em teste ficam fora do valor a pagar.",
+      "depois": "A homologação prevista é 08/02/2027 e a produção, 01/03/2027. O valor da prestação sem os novos tributos e o total fiscal com os tributos têm funções distintas.",
+      "providencias": "Testar totalização, desconto, componentes do frete e integração do XML com faturamento, financeiro e recebimento. Reconciliar o total devido antes da produção.",
+      "fontes": [
+        {
+          "titulo": "SVRS — arquivo da Nota Técnica CT-e 2027.001 v1.00",
+          "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+        },
+        {
+          "titulo": "SVRS — NT 2027.001 e esquema do CT-e, na seção de notas técnicas",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Documentos"
+        }
+      ],
+      "observacoes": "O portal oficial lista a nota e o pacote. A aceitação técnica de alíquotas de 2026 e 2027 no período de teste não altera a orientação fiscal para o destaque.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-cte-nt-2027-001-complemento-chave-unica",
+      "titulo": "Nacional — CT-e complementar: emissão fica limitada a uma referência por documento",
+      "resumo": "A NT 2027.001 limita cada CT-e complementar a um documento de referência. O ajuste alcança emissores que hoje concentram mais de uma referência no mesmo complemento.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Transporte",
+        "CT-e",
+        "Documentos fiscais eletrônicos"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Nota técnica publicada com implantação futura",
+      "norma": "Nota Técnica CT-e 2027.001 v1.00 — CT-e complementar",
+      "antes": "O fluxo anterior admitia agrupar mais de um documento de referência no complemento.",
+      "depois": "Cada CT-e complementar passa a referenciar apenas um documento, nos cenários cobertos pela validação. Homologação prevista para 08/02/2027, com produção em 01/03/2027.",
+      "providencias": "Mapear complementos agrupados, emitir um por referência e testar cenários de rejeição, conciliação e importação de XML.",
+      "fontes": [
+        {
+          "titulo": "SVRS — arquivo da Nota Técnica CT-e 2027.001 v1.00",
+          "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+        },
+        {
+          "titulo": "SVRS — NT 2027.001, na seção de notas técnicas",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Documentos"
+        }
+      ],
+      "observacoes": "O limite recai sobre as referências de cada documento complementar.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-ato-conjunto-rfb-cgibs-27-2026-cronograma-locacoes-simples",
+      "titulo": "Nacional — documentos fiscais: locações e Simples fora do regime regular têm marco em março",
+      "resumo": "O Ato Conjunto nº 27/2026 altera o cronograma de 2027 para locações, determinados bens imateriais e condomínios e confirma a data dos documentos do Simples fora do regime regular de IBS/CBS.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "NFS-e",
+        "Simples Nacional"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Ato conjunto vigente com prazos futuros",
+      "norma": "Ato Conjunto RFB/CGIBS nº 27/2026, que altera o art. 1º, III, alíneas e a g, e § 1º do Ato nº 4/2026",
+      "antes": "O cronograma anterior previa janeiro para hipóteses agora reprogramadas. O ato revê a disciplina de emissão de documentos do Simples Nacional.",
+      "depois": "Em 01/03 começa a obrigação para as locações e demais hipóteses expressas e para os optantes do Simples que não escolheram o regime regular de IBS/CBS. A Receita mantém no calendário os demais marcos aplicáveis.",
+      "providencias": "Identificar locações e cessões abrangidas, diferenciar emissão própria e documentos recebidos e ajustar as rotinas de integração. Conferir o enquadramento dos fornecedores do Simples quando houver efeito documental.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — Ato Conjunto RFB/CGIBS nº 27/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+        },
+        {
+          "titulo": "Receita Federal — cronograma atualizado",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+        }
+      ],
+      "observacoes": "As locações e cessões ressalvadas no ato seguem a regra própria. A obrigação de emitir cabe ao fornecedor quando for esse o sujeito obrigado.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-it-2025-002-v180-medicamentos-cclasstrib-200032-dir",
+      "titulo": "Nacional — medicamentos: cClassTrib 200032 perde habilitação na declaração de remessa",
+      "resumo": "O Informe Técnico 2025.002 v1.80 desativa o indicador da DIR para o código 200032 de medicamentos registrados e manipulados abrangidos pelo art. 133 da LC 214/2025. A alteração é de compatibilidade documental.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-01-04",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Reforma Tributária",
+        "cClassTrib",
+        "Importação"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Informe técnico e atualização de tabela",
+      "norma": "Informe Técnico 2025.002 v1.80, seção 07.11",
+      "antes": "A versão anterior mantinha ativo o indicador do cClassTrib 200032 para a DIR.",
+      "depois": "A versão 1.80 desativa o indicador indDIR para 200032. O cronograma prevê homologação e produção até 04/01/2027.",
+      "providencias": "Cotejar a nova tabela na entrada de XML e nos fluxos de remessa internacional, quando houver. Conferir tipo de documento, CST e cClassTrib antes de alterar classificação ou parâmetros de produto.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional da NF-e — IT 2025.002 v1.80, alterações da versão",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=RdNyv0aHySw%3D#page=13"
+        }
+      ],
+      "observacoes": "A revisão do indicador da DIR não altera a redução legal do art. 133 nem equivale à publicação da lista de alíquota zero do art. 146.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49390-2026-credito-icms-simples-mes-operacao",
+      "titulo": "PB — crédito de ICMS em compras do Simples: cálculo passa a usar a faixa do mês da operação",
+      "resumo": "A Paraíba revisou o art. 5º do Decreto 28.576/2007. Nas notas com direito ao crédito, o fornecedor do Simples passa a usar o percentual efetivo da faixa de receita bruta no mercado interno do próprio mês da operação.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Créditos e estornos",
+        "Simples Nacional"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Decreto estadual vigente com efeitos futuros",
+      "norma": "Decreto PB nº 49.390/2026, arts. 1º, II e 3º, II",
+      "antes": "A regra anterior remetia à faixa de receita bruta do mês anterior à operação e explicitava tratamento da primeira faixa no início de atividade.",
+      "depois": "A redação usa a faixa do mês da operação, com remissão aos arts. 21 e 22 da Resolução CGSN 140/2018 e observância de redução estadual quando aplicável. Revoga o § 2º e o inciso IV do § 4º do art. 5º.",
+      "providencias": "Conferir o crédito informado na nota de fornecedor do Simples nas aquisições elegíveis e revisar o mês de referência da conferência do XML. Validar a documentação antes de apropriar crédito.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.390/2026",
+          "url": "https://portal.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18308-decreto-no-49-390-de-22-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 28.576/2007",
+          "url": "https://sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/144-icms-2007/1273-decreto-n-28-576-de-14-de-setembro-de-2007"
+        }
+      ],
+      "observacoes": "Aplicação ao adquirente depende do direito ao crédito previsto na LC 123/2006. Outras alterações do decreto tratam de procedimentos do regime e do MEI.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-cte-nt-2026-005-v102-validacoes-simples-marco",
+      "titulo": "Nacional — CT-e do Simples: validações específicas passam para 1º de março",
+      "resumo": "A NT 2026.005 v1.02 posterga a implantação em produção das regras específicas do Simples Nacional para 01/03/2027. O portal indica homologação já implantada.",
+      "publicacao": "2026-12-23",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Transporte",
+        "CT-e",
+        "Simples Nacional",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Nota técnica publicada com alteração de cronograma",
+      "norma": "Nota Técnica CT-e 2026.005 v1.02 — Simples Nacional",
+      "antes": "A versão anterior previa as validações específicas para dezembro de 2026.",
+      "depois": "A versão 1.02 desloca para 01/03/2027 as validações específicas dos grupos tributários do Simples. A mudança não é uma suspensão geral das validações do emitente.",
+      "providencias": "Em operações com transportadores do Simples, testar recepção e validação do XML conforme o regime. Emissor optante deve revisar os grupos tributários no seu sistema antes da produção.",
+      "fontes": [
+        {
+          "titulo": "SVRS — NT 2026.005 v1.02, na seção de notas técnicas",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Documentos"
+        }
+      ],
+      "observacoes": "Impacto no emissor condicionado a ser optante pelo Simples Nacional. Para transportadora em outro regime, revisar somente as integrações com prestadores abrangidos.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "pb-decreto-49385-2026-icms-dezembro-duas-parcelas",
       "titulo": "PB — ICMS de dezembro: opção de duas parcelas para varejo e transporte rodoviário de cargas",
       "resumo": "O ICMS normal de dezembro de 2026 (código 1101) pode ser pago em duas parcelas por contribuintes elegíveis. A opção exige antecipação da EFD e requerimento.",
