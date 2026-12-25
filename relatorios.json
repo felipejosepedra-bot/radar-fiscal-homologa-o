@@ -19,6 +19,27 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-25-cbs-compras-publicas-icms-go",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-25",
+      "titulo": "25/12/2026 — Tabela da CBS em compras públicas e isenções de ICMS em Goiás",
+      "resumo": "A tabela oficial da CBS orienta a emissão em compras públicas a partir de janeiro. Goiás prorrogou duas isenções para medicamentos e disciplinou as condicionantes relativas a tributos federais.",
+      "conteudo": "**CBS em compras públicas.** O IT DF-e 2026.005 v1.00, publicado em 24/12, disponibiliza a tabela para destaque documental a partir de 01/01/2027. O redutor de 39,7%, fixado anteriormente pelo Senado, incide sobre a alíquota pertinente, nas hipóteses do art. 472 da LC nº 214/2025. Validar a natureza do contratante, a tributação do item e a totalização antes da virada. [Catálogo oficial de documentos da SVRS](https://dfe-portal.svrs.rs.gov.br/Cff/Documentos).\n\n**ICMS em Goiás.** O Decreto nº 11.033/2026, publicado em 22/12, prorroga até 31/12/2027 as isenções dos Convênios 140/01 e 87/02 incorporadas aos incisos XXXV e XXXVII do art. 7º do Anexo IX. O art. 5º considera atendidas, a partir de 01/01/2027, as condições federais dos benefícios listados quando satisfeitas em 31/12/2026. Conferir produto, NCM, destinatário e documentação. [Edição oficial do DOE-GO](https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7501/#/p:1/e:7501).",
+      "origem": "Execução do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Triagem das 27 unidades federativas e de fontes nacionais na janela de 24 a 25/12/2026, com recuperação de atos anteriores. Houve lacunas na consulta integral a diários estaduais.",
+      "uf": [
+        "Federal",
+        "GO"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "radar-tributario-medicamentos-2026-12-25",
       "radar": "Radar Tributário de Medicamentos",
       "data": "2026-12-25",

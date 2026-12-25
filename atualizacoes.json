@@ -1,6 +1,146 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-it-2026-005-cbs-tabela-redutor-compras-governamentais",
+      "titulo": "Nacional — compras públicas: tabela de 39,7% orienta o destaque da CBS nos documentos fiscais",
+      "resumo": "O Informe Técnico 2026.005 v1.00 publica a tabela de redutor da CBS para as compras governamentais abrangidas, com uso documental a partir de 01/01/2027. O percentual de 39,7% incide sobre a alíquota aplicável à operação, observadas as exceções legais.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Reforma Tributária",
+        "Compras públicas",
+        "NF-e"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Informe técnico e publicação de tabela oficial",
+      "norma": "Informe Técnico DF-e 2026.005 v1.00, Resolução do Senado nº 61/2026 e art. 472 da LC nº 214/2025",
+      "antes": "A Resolução do Senado nº 61/2026 já fixava o redutor para 2027.",
+      "depois": "O Informe Técnico disponibiliza a tabela de referência para preencher os documentos fiscais a partir de janeiro. O redutor incide nos casos abrangidos e o destaque continua em teste até o fim de fevereiro, conforme o cronograma geral da transição.",
+      "providencias": "Revisar o enquadramento jurídico do adquirente, conferir as exceções do art. 472 e testar o destaque na NF-e ou no CT-e aplicável. Validar o tratamento tributário do item antes de aplicar o redutor.",
+      "fontes": [
+        {
+          "titulo": "SVRS — IT 2026.005 v1.00 e tabela, no catálogo oficial de documentos",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Cff/Documentos"
+        },
+        {
+          "titulo": "Senado Federal — Resolução nº 61/2026",
+          "url": "https://legis.senado.leg.br/norma/44612226/publicacao/44616287"
+        },
+        {
+          "titulo": "Planalto — LC nº 214/2025, art. 472",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"
+        }
+      ],
+      "observacoes": "O catálogo da SVRS lista o informe e a tabela. Para operação integral com CBS de 10,4%, o cálculo produz aproximadamente 6,27%. Em medicamentos com tratamento próprio, o resultado depende da alíquota aplicável à operação. O informe implementa no documento o percentual já fixado pela Resolução do Senado nº 61/2026.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "publicacao": "2026-12-22",
+      "uf": [
+        "GO"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "id": "go-decreto-11033-2026-isencao-medicamentos-convenios-140-87",
+      "titulo": "GO — medicamentos: isenções de ICMS dos Convênios 140/01 e 87/02 vão até dezembro de 2027",
+      "resumo": "Goiás prorrogou até 31/12/2027 os tratamentos dos incisos XXXV e XXXVII do art. 7º do Anexo IX do RCTE. A revisão também altera apresentações especificadas na lista estadual.",
+      "vigencia": "2026-12-22",
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Benefícios fiscais",
+        "Compras públicas"
+      ],
+      "tipo": "Prorrogação e alteração de lista estadual",
+      "norma": "Decreto GO nº 11.033/2026, arts. 1º, 2º e 7º, Anexo I, e art. 7º, XXXV e XXXVII, do Anexo IX do Decreto 4.852/1997",
+      "antes": "Os dispositivos tratavam de isenções condicionadas para listas específicas, com prazo anterior a 2027. As apresentações estavam sujeitas à redação anterior do RCTE.",
+      "depois": "A fruição das isenções dos dois incisos foi estendida até 31/12/2027. A revisão da tenecteplase e do item 31 de deferiprona produz efeitos a partir de 01/01/2027. O item 273 também foi revisado no Anexo I.",
+      "providencias": "Antes de renovar parâmetros, conferir UF, destinatário, princípio ativo, apresentação, NCM e requisitos do inciso aplicável. Atualizar o cadastro fiscal somente nas operações abrangidas.",
+      "fontes": [
+        {
+          "titulo": "DOE-GO nº 24.932 (Suplemento), edição de 22/12/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7501/#/p:1/e:7501"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — comunicado oficial sobre a publicação do Decreto nº 11.033/2026",
+          "url": "https://goias.gov.br/economia/goias-prorroga-beneficios-fiscais-por-mais-dois-anos-3/"
+        }
+      ],
+      "observacoes": "O link do Diário Oficial abre o suplemento, sem âncora direta para o decreto. O vínculo com operações e apresentações específicas precisa ser validado."
+    },
+    {
+      "publicacao": "2026-12-22",
+      "uf": [
+        "GO"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      },
+      "id": "go-decreto-11033-2026-icms-condicionantes-tributos-federais",
+      "titulo": "GO — benefícios de ICMS: comprovação em 31/12 preserva condicionantes federais em 2027",
+      "resumo": "O art. 5º do Decreto 11.033/2026 considera atendidas condições de desoneração ou redução de PIS/Pasep, Cofins e IPI dos benefícios do Anexo II quando a operação ou prestação as cumpria em 31/12/2026.",
+      "vigencia": "2027-01-01",
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Benefícios fiscais",
+        "Reforma Tributária"
+      ],
+      "tipo": "Regra estadual de transição para benefícios fiscais",
+      "norma": "Decreto GO nº 11.033/2026, art. 5º e Anexo II, com referência ao art. 1º do Decreto GO nº 10.929/2026",
+      "antes": "O Decreto nº 10.929/2026 disciplinava condições federais específicas para fatos de 2026.",
+      "depois": "A partir de janeiro, para os benefícios listados, vale a situação verificada em 31/12/2026. A regra inclui os casos em que a condição era considerada atendida pelo Decreto nº 10.929/2026.",
+      "providencias": "Guardar a evidência de enquadramento da operação em 31/12. Conferir o inciso e o convênio no Anexo II antes de manter a parametrização de ICMS.",
+      "fontes": [
+        {
+          "titulo": "DOE-GO nº 24.932 (Suplemento), edição de 22/12/2026",
+          "url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7501/#/p:1/e:7501"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — comunicado oficial sobre a publicação do Decreto nº 11.033/2026",
+          "url": "https://goias.gov.br/economia/goias-prorroga-beneficios-fiscais-por-mais-dois-anos-3/"
+        },
+        {
+          "titulo": "Secretaria da Economia de Goiás — Decreto nº 10.929/2026",
+          "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Decretos/D_10929.htm"
+        }
+      ],
+      "observacoes": "O link do Diário Oficial abre o suplemento, sem âncora direta para o art. 5º. O Anexo II inclui os Convênios 140/01 e 87/02. O ato tem alcance estadual e requisitos por operação."
+    },
+    {
       "id": "federal-rfb-cgibs-comunicado-20261223-dfe-aliquotas-teste",
       "titulo": "Nacional — IBS e CBS: documentos fiscais passam a usar alíquotas de 2027 nos testes de janeiro",
       "resumo": "A Receita e o CGIBS orientam destacar as alíquotas de 2027 a partir de 1º de janeiro, com os redutores aplicáveis. Até o fim de fevereiro, o destaque continua em caráter de teste.",
