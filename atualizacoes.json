@@ -37,7 +37,8 @@
       ],
       "observacoes": "A extensão formal do Programa de Conformidade e outros ajustes normativos foram anunciados no comunicado. A proteção indicada depende do cumprimento dos requisitos do programa.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -77,7 +78,8 @@
       ],
       "observacoes": "A orientação sobre créditos não cria crédito para contribuintes ou operações que não tenham direito segundo o regime aplicável.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -418,7 +420,8 @@
         "LE Logística": "BAIXO"
       },
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ]
     },
     {
@@ -500,7 +503,8 @@
         "LE Logística": "BAIXO"
       },
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ]
     },
     {
