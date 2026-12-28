@@ -1,6 +1,412 @@
 {
   "atualizacoes": [
     {
+      "id": "pb-decreto-49420-2026-cest-medicamentos",
+      "titulo": "PB — medicamentos: CEST passa a seguir o tipo do produto no Anexo XIV",
+      "resumo": "A Paraíba substituiu a tabela farmacêutica de CEST do Anexo XIV e passou a agrupar os principais medicamentos de uso humano pelo tipo, sem a subdivisão anterior por lista positiva, negativa ou neutra.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Medicamentos",
+        "CEST"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto PB nº 49.420/2026, arts. 1º e 2º; Decreto 38.928/2018, Anexo XIV; Convênio ICMS 166/2026",
+      "antes": "O anexo anterior subdividia os CEST dos medicamentos por listas positiva, negativa e neutra.",
+      "depois": "Para NCM 3003/3004, a nova tabela indica CEST 13.001.00 para referência, 13.002.00 para genérico, 13.003.00 para similar e 13.004.00 para os demais tipos de uso humano.",
+      "providencias": "Revisar o cadastro por descrição e NCM, conferir a regra da operação e validar XML de compra e venda. Separar revenda, uso final, DIFAL e isenção.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.420/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18315-decreto-no-49-420-de-23-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto 38.928/2018, regra geral e Anexo XIV",
+          "url": "https://sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/240-icms-2018/13004-decreto-n-38-928-de-21-de-dezembro-de-2018"
+        }
+      ],
+      "observacoes": "Publicação em 24/12 e efeitos em 01/01/2027. A mudança de CEST identifica a mercadoria. O tratamento de PIS/Cofins e a incidência de ST exigem verificação própria.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49421-2026-mva-medicamentos",
+      "titulo": "PB — ICMS-ST de medicamentos: tabela passa a indicar MVA interna de 35,95%",
+      "resumo": "O Anexo 05 do RICMS da Paraíba passa a indicar MVA de 35,95% na operação interna e novas margens ajustadas para as linhas farmacêuticas indicadas.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Medicamentos",
+        "MVA"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Alteração de tabela estadual com efeitos futuros",
+      "norma": "Decreto PB nº 49.421/2026, arts. 1º e 2º; Decreto 18.930/1997, Anexo 05",
+      "antes": "A tabela anterior fixava margens diferentes por lista. Para medicamento de referência, eram 38,24% na lista positiva, 33,05% na negativa e 41,34% na neutra em operações internas.",
+      "depois": "Nas linhas reescritas, o Anexo 05 informa MVA interna de 35,95%, MVA ajustada de 63,14%, 58,04% e 49,55% nas interestaduais de 4%, 7% e 12%, respectivamente, e alíquota de 20%.",
+      "providencias": "Revisar a parametrização da ST apenas nas operações abrangidas. Conferir base aplicável, benefício, responsabilidade, condição do destinatário e eventual DIFAL antes de calcular.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.421/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18316-decreto-no-49-421-de-23-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        },
+        {
+          "titulo": "SEFAZ-PB — Anexo 05 do RICMS, tabela anterior",
+          "url": "https://www.sefaz.pb.gov.br/attachments/article/1519/ANEXO%20%2005%20%20NR%20A%20PARTIR%20DE%2001.01.2024%20-%20NOVA%20ATUALIZA%C3%87%C3%83O.pdf"
+        }
+      ],
+      "observacoes": "Os percentuais são os da tabela do decreto. A operação, a base legal e as regras específicas do segmento determinam sua aplicação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49416-2026-isencoes-listas-medicamentos",
+      "titulo": "PB — isenções de medicamentos: novas apresentações de tenecteplase, deferiprona e omalizumabe",
+      "resumo": "A Paraíba internalizou as mudanças dos Convênios 135/2026 e 136/2026 na lista de isenções de ICMS, com vigências diferentes por apresentação.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Isenções"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos escalonados",
+      "norma": "Decreto PB nº 49.416/2026, arts. 1º a 3º; RICMS/PB, art. 6º, XXVI, p, e Anexo 105, itens 31 e 273",
+      "antes": "Na redação anterior, tenecteplase constava em 40 e 50 mg, deferiprona em 500 mg, e omalizumabe em frasco-ampola de 150 mg.",
+      "depois": "Desde 01/01/2027, tenecteplase tem 25, 40 e 50 mg, NCM 3004.90.19, e o item 31 inclui deferiprona 1.000 mg de liberação modificada. Desde 01/01/2028, o item 273 passa a listar omalizumabe em seringas preenchidas de 75 e 150 mg.",
+      "providencias": "Conferir o catálogo e a operação coberta antes de alterar o cadastro. Separar as datas e verificar requisitos da isenção, inclusive destinatário quando exigido.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.416/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18311-decreto-no-49-416-de-23-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        }
+      ],
+      "observacoes": "Relevância condicionada a produto e operação elegíveis. Os itens 31 e 273 integram o Anexo 105 vinculado ao inciso XXVIII.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49419-2026-icms-condicionantes-suspensao",
+      "titulo": "PB — ICMS: regra de condicionantes federais inclui suspensão, drawback e Farmácia Popular",
+      "resumo": "O Decreto 49.419 amplia a regra das condicionantes de PIS/Pasep, Cofins e IPI para suspensão e acrescenta os Convênios 27/1990 e 81/2008 ao Anexo Único.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2026-11-24",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "ICMS",
+        "Benefícios fiscais",
+        "Medicamentos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos retroativos",
+      "norma": "Decreto PB nº 49.419/2026, arts. 1º e 2º; Decreto 49.326/2026, art. 2º-A e Anexo Único, itens 38 e 39; Convênio ICMS 142/2026",
+      "antes": "Os arts. 1º e 2º do Decreto 49.326 tratavam da desoneração ou redução de carga e o rol anterior não continha os itens 38 e 39.",
+      "depois": "A regra alcança as condicionantes de suspensão nos convênios do Anexo Único. O rol passa a incluir drawback integrado suspensão e Farmácia Popular. O modificador retroage a 24/11/2026. Para fruição desde 01/01/2027, observar a condição correspondente em 31/12/2026.",
+      "providencias": "Identificar operações enquadradas e preservar a evidência da condição federal. Revisar parametrização somente quando houver operação elegível.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.419/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18314-decreto-no-49-419-de-23-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        },
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.326/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18294-decreto-no-49-326-de-17-de-dezembro-de-2026"
+        }
+      ],
+      "observacoes": "Efeito operacional condicionado a hipóteses previstas nos convênios e à validação da operação.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "pb-decreto-49417-2026-danfe-tipo2-limite",
+      "titulo": "PB — DANFE Simplificado Tipo 2: limite inferior a R$ 200 mil",
+      "resumo": "A Paraíba passou a aplicar limite inferior a R$ 200 mil ao DANFE Simplificado Tipo 2 quando o contribuinte opta pela NF-e em operação prevista para NFC-e.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "DANFE"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com convalidação",
+      "norma": "Decreto PB nº 49.417/2026, art. 1º, I, e arts. 3º e 4º; RICMS/PB, art. 166-H, § 5º-D; Ajuste SINIEF 41/2026",
+      "antes": "O dispositivo estadual previa o DANFE Simplificado Tipo 2 no fluxo de NF-e em substituição à NFC-e.",
+      "depois": "A possibilidade ficou limitada a operações abaixo de R$ 200 mil. A regra passou a valer na publicação, com convalidação de procedimentos enquadrados desde 10/12/2026.",
+      "providencias": "Conferir se o fluxo é usado e testar a impressão e a expedição na fronteira do limite. A transportadora deve conferir o documento auxiliar recebido do emitente.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.417/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18312-decreto-no-49-417-de-23-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        }
+      ],
+      "observacoes": "Aplica-se à hipótese específica de NF-e em lugar de NFC-e.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pb-decreto-49417-2026-nfe-cancelamento-substituicao-contingencia",
+      "titulo": "PB — NF-e em contingência: cancelamento por substituição ganha regra de 168 horas",
+      "resumo": "A partir de maio, a Paraíba disciplina o cancelamento por substituição de NF-e com DANFE Tipo 2, quando outra NF-e de contingência cobre a mesma operação.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-05-05",
+      "uf": [
+        "PB"
+      ],
+      "tema": [
+        "NF-e",
+        "Contingência",
+        "Eventos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual com efeitos futuros",
+      "norma": "Decreto PB nº 49.417/2026, art. 1º, II, e arts. 2º e 4º; RICMS/PB, arts. 166-K2 e 166-N1; Ajuste SINIEF 41/2026",
+      "antes": "O regulamento não trazia essa disciplina estadual específica do cancelamento no fluxo do Tipo 2.",
+      "depois": "O evento deve referenciar a NF-e de contingência que acobertou a operação. O prazo é de até 168 horas da autorização, observadas as possibilidades de redução ou recepção excepcional.",
+      "providencias": "Testar cancelamento com referência à nota substituta e sincronizar expedição e transporte antes de 05/05/2027.",
+      "fontes": [
+        {
+          "titulo": "SEFAZ-PB — Decreto nº 49.417/2026",
+          "url": "https://www.sefaz.pb.gov.br/legislacao/35-decretos-estaduais/59-icms/397-icms-2026/18312-decreto-no-49-417-de-23-de-dezembro-de-2026"
+        },
+        {
+          "titulo": "Diário Oficial da Paraíba — edição de 24/12/2026",
+          "url": "https://donavera.pb.gov.br/diario/download/2026-12-24/"
+        }
+      ],
+      "observacoes": "Aplicabilidade condicionada à emissão de NF-e com DANFE Tipo 2 e ao cenário de contingência previsto.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-nt-nfe-2026-011-v101-cbs-devolucao-marco",
+      "titulo": "Nacional — NF-e: devolução admite referência anterior a março no evento de crédito de CBS",
+      "resumo": "A NT 2026.011 v1.01 ajusta a regra 2P21-70 do evento 211122 ao período de transição. O corte de emissão da nota referenciada muda de janeiro para março de 2027.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-01-18",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "CBS",
+        "Devoluções",
+        "Eventos fiscais"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Nota técnica com revisão de validação",
+      "norma": "NT NF-e/NFC-e 2026.011 v1.01, evento 211122 e RV 2P21-70 (rejeição 1361); LC 214/2025, art. 379",
+      "antes": "A comparação da NF-e/NFC-e referenciada usava janeiro de 2027 como corte.",
+      "depois": "A regra verifica ano-mês anterior a 03/2027. O histórico da revisão indica efeito técnico imediato. Para o evento novo, o cronograma mantém homologação em 11/01 e produção em 18/01/2027.",
+      "providencias": "Testar devoluções de março em diante com notas de janeiro e fevereiro, conferir referência por item e apurar o crédito segundo o PIS/Cofins efetivamente incidente.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional da NF-e — arquivo da NT 2026.011 v1.01",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8%2F%2FE5DW4zYk%3D"
+        },
+        {
+          "titulo": "SVRS — catálogo de notas técnicas com versão e descrição",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos"
+        }
+      ],
+      "observacoes": "A disponibilidade do evento em produção não se confunde com a data a partir da qual a devolução pode gerar o crédito. O portal oficial pode restringir a abertura automatizada do PDF.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-nt-nfe-2026-011-v101-cancelamento-vinculacao-pagamento",
+      "titulo": "Nacional — NF-e: cancelamento de evento passa a aceitar a vinculação de pagamento",
+      "resumo": "A versão 1.01 da NT 2026.011 adicionou o evento 110300 de vinculação de pagamento à lista de eventos canceláveis pelo 110001.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "Eventos fiscais",
+        "Split payment"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Nota técnica com revisão de validação",
+      "norma": "NT NF-e/NFC-e 2026.011 v1.01, evento 110001, RV P23-10, e NT 2026.006",
+      "antes": "Na v1.00, a lista da regra P23-10 do evento 110001 não indicava o 110300.",
+      "depois": "A v1.01 passa a admitir o 110300 na lista. O histórico indica aplicação imediata da revisão em teste e produção.",
+      "providencias": "Conferir a aplicação da regra na versão do emissor e testar a recuperação de vinculação incorreta quando o fluxo for utilizado.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional da NF-e — arquivo da NT 2026.011 v1.01",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8%2F%2FE5DW4zYk%3D"
+        },
+        {
+          "titulo": "SVRS — catálogo de notas técnicas com versão e descrição",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos"
+        }
+      ],
+      "observacoes": "A alteração trata de validação de um evento fiscal. O uso do fluxo deve ser verificado conforme o cronograma e o enquadramento.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-nt-nfe-2026-012-valor-final-produto",
+      "titulo": "Nacional — NF-e e NFC-e: leiaute inclui valor final do produto com IBS, CBS e IS",
+      "resumo": "A NT 2026.012 v1.00 cria campos de valor final do produto e valores líquidos e finais de desconto, frete, seguro e outras despesas.",
+      "publicacao": "2026-12-24",
+      "vigencia": "2027-03-15",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "Reforma Tributária",
+        "Formação de preço"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística"
+      ],
+      "tipo": "Nota técnica com implantação escalonada",
+      "norma": "NT NF-e/NFC-e 2026.012 v1.00 — Valor Final do Produto",
+      "antes": "O leiaute anterior continha os valores brutos e líquidos previstos nas regras em uso, sem o novo conjunto de campos de valores finais.",
+      "depois": "O XML passa a admitir valores finais de produto e acessórios, com IBS, CBS e IS quando cabíveis. Homologação dos campos em 25/01/2027, produção em 15/03/2027 e validações de obrigatoriedade em 05/04/2027.",
+      "providencias": "Testar emissão, descontos, frete, devoluções e recebimento de XML. Conferir os totais antes da entrada em produção e os cenários de obrigatoriedade antes de abril.",
+      "fontes": [
+        {
+          "titulo": "Portal Nacional da NF-e — arquivo da NT 2026.012 v1.00",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=90Ia5C7KrH0%3D"
+        },
+        {
+          "titulo": "SVRS — catálogo de notas técnicas com versão e descrição",
+          "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos"
+        }
+      ],
+      "observacoes": "Data de 24/12 é a divulgação no catálogo oficial SVRS. A disponibilização em produção e a obrigatoriedade têm marcos distintos.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-it-2026-005-cbs-tabela-redutor-compras-governamentais",
       "titulo": "Nacional — compras públicas: tabela de 39,7% orienta o destaque da CBS nos documentos fiscais",
       "resumo": "O Informe Técnico 2026.005 v1.00 publica a tabela de redutor da CBS para as compras governamentais abrangidas, com uso documental a partir de 01/01/2027. O percentual de 39,7% incide sobre a alíquota aplicável à operação, observadas as exceções legais.",
