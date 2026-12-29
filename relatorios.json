@@ -19,6 +19,26 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-29-pe-isencoes-medicamentos",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-29",
+      "titulo": "29/12/2026 — Isenções de ICMS de medicamentos e condicionantes federais em Pernambuco",
+      "resumo": "Pernambuco atualizou as condições federais para as isenções de ICMS de medicamentos oncológicos, de medicamentos listados e de operações destinadas à administração pública, e prorrogou regra aplicável aos efeitos da LC 224/2025.",
+      "conteudo": "**PE — medicamentos oncológicos: isenção passa a exigir conferência da condição federal em 31/12/2026**\n\nO art. 43 do Anexo 7 do RICMS/PE passa a remeter ao art. 3º-C. Para aplicar a isenção do Convênio ICMS 162/1994 em 2027, é preciso verificar a condicionante federal da operação em 31/12/2026. Cruzar princípio ativo, apresentação, classificação e operação com a lista e as condições do convênio. Guardar a evidência da regra federal em 31/12 e revisar a regra fiscal de emissão para os casos validados antes de 01/01. Relevância — Oncoexo ALTO, Med Fest BAIXO e LE Logística BAIXO. [Decreto nº 61.945/2026](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61945_2026.htm)\n\n**PE — medicamentos e compras públicas: isenções dos Convênios 140/2001 e 87/2002 passam a observar condição federal de 31/12**\n\nOs arts. 58 e 61 do Anexo 7 passam a observar o art. 3º-D. Para a isenção do Convênio ICMS 87/2002, continua necessária a destinação a órgão ou entidade pública abrangida. Revalidar por produto e destinatário as saídas que já usam esses benefícios. Documentar o fundamento federal e rever a parametrização apenas nos cenários abrangidos. Relevância — Oncoexo ALTO, Med Fest BAIXO e LE Logística BAIXO. [Decreto nº 61.945/2026](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61945_2026.htm)\n\n**PE — benefícios de ICMS: regra para efeitos da LC 224/2025 é prorrogada até 2028**\n\nPernambuco amplia de 31/12/2026 para 31/12/2028 o prazo da regra que considera atendida a condicionante federal de benefício de ICMS quando a falta de atendimento decorre exclusivamente do art. 4º da LC 224/2025. Identificar os benefícios efetivamente alcançados, documentar a causa do descumprimento da condicionante e verificar sua interação com os arts. 3º-C e 3º-D. Relevância — Oncoexo MÉDIO, Med Fest BAIXO e LE Logística BAIXO. [Decreto nº 61.945/2026](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61945_2026.htm)",
+      "origem": "Execução do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Triagem das 27 UFs e fontes nacionais, com consultas de 28 e 29/12/2026 e retomada de janelas incompletas. Parte dos diários oficiais permaneceu sem consulta integral.",
+      "uf": [
+        "PE"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "relatorio-fiscal-farmaceutico-2026-12-29",
       "radar": "Relatório Fiscal Farmacêutico",
       "data": "2026-12-29",
