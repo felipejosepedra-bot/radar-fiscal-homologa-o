@@ -39,7 +39,8 @@
       ],
       "observacoes": "Publicação em 24/12 e efeitos em 01/01/2027. A mudança de CEST identifica a mercadoria. O tratamento de PIS/Cofins e a incidência de ST exigem verificação própria.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -86,7 +87,8 @@
       ],
       "observacoes": "Os percentuais são os da tabela do decreto. A operação, a base legal e as regras específicas do segmento determinam sua aplicação.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -129,7 +131,8 @@
       ],
       "observacoes": "Relevância condicionada a produto e operação elegíveis. Os itens 31 e 273 integram o Anexo 105 vinculado ao inciso XXVIII.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -176,7 +179,8 @@
       ],
       "observacoes": "Efeito operacional condicionado a hipóteses previstas nos convênios e à validação da operação.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -220,7 +224,8 @@
       ],
       "observacoes": "Aplica-se à hipótese específica de NF-e em lugar de NFC-e.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -264,7 +269,8 @@
       ],
       "observacoes": "Aplicabilidade condicionada à emissão de NF-e com DANFE Tipo 2 e ao cenário de contingência previsto.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -309,7 +315,8 @@
       ],
       "observacoes": "A disponibilidade do evento em produção não se confunde com a data a partir da qual a devolução pode gerar o crédito. O portal oficial pode restringir a abertura automatizada do PDF.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Relatório Farmacêutico"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
