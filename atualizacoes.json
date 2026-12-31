@@ -1,6 +1,499 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-faq-rfb-rtc-20261230-medicamentos-monofasicos-cbs",
+      "titulo": "Nacional — medicamentos monofásicos: compras de revendedores podem compor o crédito de estoque da CBS",
+      "resumo": "A Receita esclareceu que produtos monofásicos abrangidos pela lei podem gerar crédito na abertura da CBS mesmo se comprados de um atacadista ou distribuidor com alíquota zero na revenda.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "CBS",
+        "Estoque",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Orientação administrativa da Receita Federal",
+      "norma": "FAQ RTC, questão 2. LC nº 214/2025, art. 381, caput, II, alíneas a a e, e § 1º, II.",
+      "antes": "A lei exclui desonerações próprias do produto. Havia dúvida sobre a compra em etapa posterior à concentração da incidência.",
+      "depois": "A RFB distingue o zero da revenda monofásica (CST 04) da alíquota zero própria do produto (CST 06). A compra a jusante pode integrar o crédito se o produto e o contribuinte preencherem os requisitos.",
+      "providencias": "No ERP fiscal, cruzar os itens em estoque com NCM, tratamento de PIS/Cofins, fornecedor e documento de entrada. Revisar separadamente CST 04, CST 06 e créditos já apropriados para evitar duplicidade. Até 31/08/2027 para apurar e apropriar os créditos abrangidos.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf#page=1"
+        },
+        {
+          "titulo": "Receita Federal — índice oficial de notícias da Reforma Tributária",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-tributaria"
+        }
+      ],
+      "observacoes": "Orientação publicada em 31/12, versão de 30/12. Aplicação por produto, operação e regime de apuração. O desconto da CBS na revenda não comprova, isoladamente, elegibilidade.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-faq-rfb-rtc-20261230-abertura-cbs-corte-e-apropriacao",
+      "titulo": "Nacional — estoque da CBS: Receita fixa posição de 28/02 e apropriação até 31/08",
+      "resumo": "A posição de fechamento de 28/02/2027 corresponde ao estoque de abertura da CBS em 01/03. O crédito presumido elegível deve ser apurado e apropriado até 31/08/2027.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Estoque",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Orientação administrativa da Receita Federal",
+      "norma": "FAQ RTC, questão 1. LC nº 214/2025, art. 381. Decreto nº 12.955/2026, arts. 605 a 611.",
+      "antes": "O corte inicialmente seguia a abertura da cobrança prevista para 01/01/2027.",
+      "depois": "A orientação vincula o inventário à abertura de 01/03/2027, apuração e apropriação até 31/08, com uso em 12 parcelas mensais iguais desde o período seguinte à apropriação.",
+      "providencias": "Congelar o inventário elegível em 28/02, conciliar contas de estoque com o ERP e parametrizar o parcelamento. Manter os inventários ordinários e estaduais nos próprios prazos.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf#page=1"
+        },
+        {
+          "titulo": "Receita Federal — índice oficial de notícias da Reforma Tributária",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-tributaria"
+        }
+      ],
+      "observacoes": "A elegibilidade depende do regime de PIS/Cofins anterior, do enquadramento na CBS e da natureza do bem.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-faq-rfb-rtc-20261230-bens-em-transito-e-terceiros",
+      "titulo": "Nacional — estoque da CBS: bens próprios em trânsito ou com terceiros podem entrar no inventário",
+      "resumo": "A Receita admite bens próprios fora do estabelecimento na posição de 28/02, com aquisição efetiva, documentação idônea, reconhecimento contábil e demais requisitos do crédito.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "Estoque",
+        "Logística",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "Geral"
+      ],
+      "tipo": "Orientação administrativa da Receita Federal",
+      "norma": "FAQ RTC, questão 3. LC nº 214/2025, art. 381. Decreto nº 12.955/2026, art. 606, §§ 1º e 2º.",
+      "antes": "A regra considerava bens possuídos pelo contribuinte e exigia documentação. Havia dúvida sobre a falta de presença física no estabelecimento.",
+      "depois": "A posição pode incluir mercadorias de propriedade do contribuinte adquiridas até 28/02 e em trânsito ou sob guarda de terceiros. Itens de terceiros ficam fora do inventário próprio.",
+      "providencias": "Conciliar ordens de compra, comprovação de aquisição, NF-e, mercadorias em trânsito e posições dos depositários. Conferir tratamento de PIS/Cofins e evitar inclusão dupla ou de carga de cliente.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf#page=1"
+        },
+        {
+          "titulo": "Receita Federal — índice oficial de notícias da Reforma Tributária",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-tributaria"
+        }
+      ],
+      "observacoes": "Efeito no inventário de bens próprios elegíveis. O simples transporte ou depósito de mercadoria de cliente não gera o crédito para o operador.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-rfb-cgibs-30-2026-saldo-testes-ibs-cbs",
+      "titulo": "Nacional — IBS e CBS: saldo a recuperar dos testes se encerra em 28/02",
+      "resumo": "O Ato Conjunto nº 30/2026 impede transportar o saldo a recuperar da apuração de teste para a apuração de março, inclusive a parcela formada por créditos presumidos. O saldo do teste não é ressarcível.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "IBS",
+        "CBS",
+        "Apuração",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Ato conjunto de regulamentação da transição",
+      "norma": "Ato Conjunto RFB/CGIBS nº 30/2026, arts. 7º a 9º. Decreto nº 12.955/2026, arts. 44 e 465. Resolução CGIBS nº 6/2026, arts. 44 e 466.",
+      "antes": "Os regulamentos tomavam 31/12/2026 e 01/01/2027 como marcos entre as duas apurações.",
+      "depois": "O novo corte é o saldo simulado de 28/02/2027. Ele não transita para os fatos geradores de 01/03 em diante nem gera ressarcimento.",
+      "providencias": "Conciliar janeiro e fevereiro em apuração de teste. Revisar a abertura de março para impedir saldos simulados na apuração efetiva. Identificar separadamente créditos antigos de PIS/Cofins e créditos de abertura válidos.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — íntegra do Ato Conjunto RFB/CGIBS nº 30/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf#page=1"
+        },
+        {
+          "titulo": "DOU — Ato Conjunto RFB/CGIBS nº 30/2026, edição 245-E, página 6",
+          "url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+        }
+      ],
+      "observacoes": "Publicado em 30/12 no DOU e divulgado pelo CGIBS em 31/12. Alcance condicionado aos efeitos da homologação nas ADIs 8.053 e 8.071 e à aplicação da apuração do art. 44.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-antt-resolucao-6097-2026-piso-frete",
+      "titulo": "Nacional — frete rodoviário: ANTT atualiza os coeficientes do piso mínimo",
+      "resumo": "A Resolução ANTT nº 6.097/2026 substitui a tabela do Anexo II da Resolução nº 5.867/2020. O ato determina vigência após três dias úteis da publicação no DOU.",
+      "publicacao": "2026-12-31",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Transporte",
+        "Piso mínimo de frete",
+        "CIOT",
+        "ANTT"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Alteração de tabela de coeficientes",
+      "norma": "Resolução ANTT nº 6.097/2026, arts. 1º e 2º. Anexo II da Resolução ANTT nº 5.867/2020.",
+      "antes": "Os cálculos seguiam os coeficientes do Anexo II na redação até então aplicável.",
+      "depois": "O novo anexo substitui as tabelas de coeficientes, selecionados conforme a forma de contratação, carga e configuração veicular.",
+      "providencias": "Conferir a tabela nas operações sujeitas ao piso, revisar a cotação no sistema de transporte e validar a contratação e o CIOT, quando exigido. Aplicar a nova tabela após a vigência.",
+      "fontes": [
+        {
+          "titulo": "ANTTLegis — Resolução ANTT nº 6.097/2026 e tabelas do Anexo II",
+          "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9230&cod_modulo=623&numeroAto=00006097&orgao=DG%2FANTT%2FMT&seqAto=000&tipo=RES&valorAno=2026"
+        },
+        {
+          "titulo": "ANTT — tabela anterior de piso mínimo de frete",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atualiza-coeficientes-do-piso-minimo-do-frete-e-divulga-novo-preco-de-referencia-do-diesel"
+        }
+      ],
+      "observacoes": "DOU de 31/12/2026, Seção 1. A data civil exata de início deve seguir a contagem aplicável dos três dias úteis. A resolução altera coeficientes do piso, sem criar regra de ICMS ou campo de CT-e.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-faq-rfb-rtc-20261230-cbs-receita-lucro-presumido",
+      "titulo": "Nacional — lucro presumido: Receita confirma exclusão da CBS da base de IRPJ e CSLL",
+      "resumo": "A Receita orienta que a CBS não integra a receita bruta para calcular IRPJ e CSLL no lucro presumido. A conciliação deve distinguir o tributo da receita própria.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "CBS",
+        "IRPJ",
+        "CSLL",
+        "Lucro presumido"
+      ],
+      "impacto": [
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Orientação administrativa da Receita Federal",
+      "norma": "FAQ RTC, questão 9. Decreto-Lei nº 1.598/1977, art. 12, § 4º.",
+      "antes": "A regra geral do Decreto-Lei já excluía da receita bruta os tributos não cumulativos cobrados destacadamente do comprador ou contratante.",
+      "depois": "A RFB confirmou a aplicação da exclusão à CBS para calcular IRPJ e CSLL no lucro presumido.",
+      "providencias": "Revisar a contabilização e testar da primeira competência com cobrança a conciliação entre documentos, receita e base presumida. Ajustar as regras contábeis e fiscais onde necessário.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf#page=1"
+        },
+        {
+          "titulo": "Receita Federal — índice oficial de notícias da Reforma Tributária",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-tributaria"
+        }
+      ],
+      "observacoes": "Orientação específica para a CBS e para o lucro presumido. A data indica o início atualmente previsto da cobrança.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "federal-in-rfb-2359-2026-ir-csll-retencoes-marco",
+      "titulo": "Nacional — retenções de IR e CSLL: nova instrução entra em vigor em 01/03",
+      "resumo": "A IN RFB nº 2.359/2026 adiou para 01/03/2027 a entrada em vigor da IN RFB nº 2.356/2026, que disciplina hipóteses específicas de retenção sobre pagamentos por bens e serviços.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "IRRF",
+        "CSLL",
+        "Retenções",
+        "Compras públicas",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de vigência",
+      "norma": "IN RFB nº 2.359/2026, arts. 1º e 2º. IN RFB nº 2.356/2026, art. 147.",
+      "antes": "A nova instrução de retenções tinha início previsto para 01/01/2027.",
+      "depois": "O art. 147 passou a fixar 01/03/2027. O ato modificador vale desde a publicação de 30/12.",
+      "providencias": "Manter a configuração aplicável durante janeiro e fevereiro e testar o corte de março no contas a pagar e receber. Conferir as hipóteses conforme pagador, tipo de operação e data de pagamento.",
+      "fontes": [
+        {
+          "titulo": "DOU — IN RFB nº 2.359/2026",
+          "url": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409"
+        },
+        {
+          "titulo": "DOU — IN RFB nº 2.356/2026, redação original",
+          "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.356-de-15-de-dezembro-de-2026-751070394"
+        }
+      ],
+      "observacoes": "A IN alcança pagamentos privados por serviços especificados e hipóteses de pagamentos por bens ou serviços por entes e entidades públicas. A retenção aplicável varia conforme o pagador.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "pa-decreto-legislativo-68-2026-ratificacao-medicamentos",
+      "titulo": "PA — ICMS de medicamentos: Assembleia ratifica convênios sobre isenções e condições federais",
+      "resumo": "O Decreto Legislativo nº 68/2026 ratifica os convênios sobre condicionantes federais, prorrogação de benefícios e listas de medicamentos. A aplicação a cada operação depende da disciplina do RICMS do Pará.",
+      "publicacao": "2026-12-16",
+      "vigencia": "2026-12-16",
+      "uf": [
+        "PA"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Isenção",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação legislativa estadual",
+      "norma": "Decreto Legislativo PA nº 68/2026, arts. 1º, I a IV, e 2º. Convênios ICMS 132, 133, 135 e 136/2026. Lei PA nº 5.530/1989, art. 4º.",
+      "antes": "Os convênios haviam sido celebrados no CONFAZ. A aplicação do benefício depende da disciplina estadual e do atendimento aos requisitos por operação.",
+      "depois": "A Assembleia ratificou os quatro convênios sobre condicionantes, prorrogação e listas. A ratificação vigora desde a publicação. A produção de efeitos por dispositivo deve ser cruzada com a legislação do Pará e o próprio convênio.",
+      "providencias": "Para operação com medicamento elegível no Pará, conferir o dispositivo estadual de concessão, o item, o destinatário e a prova da condicionante federal em 31/12, quando exigida. Ajustar a parametrização após validação item a item.",
+      "fontes": [
+        {
+          "titulo": "DOE/PA nº 36.878, página 92 — Decreto Legislativo nº 68/2026",
+          "url": "https://www.ioepa.com.br/arquivos/2026/2026.12.16.DOE.pdf#page=92"
+        },
+        {
+          "titulo": "SEFAZ-MT — texto do Convênio ICMS 132/2026",
+          "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/07fa81bed2760c6b84256710004d3940/7f01e6fa3e306d2203258eb3004c5127?OpenDocument="
+        },
+        {
+          "titulo": "SEFAZ-MT — texto do Convênio ICMS 133/2026",
+          "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/173e6c0d2202fdcb03258b1700659f1e/2092c8ceccad11b403258eb30050f592"
+        }
+      ],
+      "observacoes": "Publicação de 16/12 recuperada na execução de 31/12. A ratificação por si só não confirma alteração de cada dispositivo do RICMS. O art. 1º, V, trata de hipótese distinta, sem vínculo empresarial identificado.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-faq-rfb-rtc-20261230-efd-contribuicoes-retificacao",
+      "titulo": "Nacional — EFD-Contribuições: retificações de períodos anteriores continuam após fevereiro",
+      "resumo": "A Receita esclareceu que a mudança de leiaute de março não bloqueia retificações anteriores nem a escrituração regular de créditos extemporâneos de PIS/Cofins dentro dos prazos legais.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "EFD-Contribuições",
+        "PIS/Cofins",
+        "CBS",
+        "Créditos"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Orientação administrativa da Receita Federal",
+      "norma": "FAQ RTC, questão 4. LC nº 214/2025, art. 378. Decreto nº 12.955/2026, art. 602. IN RFB nº 1.252/2012, art. 11. NT EFD-Contribuições nº 13/2026.",
+      "antes": "A lei resguardava créditos de PIS/Cofins registrados regularmente. Permanecia a dúvida sobre a recepção de escriturações anteriores após a mudança de leiaute.",
+      "depois": "Retificações dos períodos até fevereiro seguem sujeitas ao prazo de cinco anos, a partir do primeiro dia do exercício seguinte ao da escrituração substituída, às restrições de retificação e aos prazos de uso do crédito. O leiaute da NT 13 aplica-se aos períodos a partir de março.",
+      "providencias": "Preservar os arquivos e versões anteriores do gerador. Mapear créditos passíveis de retificação por competência, documentar sua origem e conferir a forma de aproveitamento conforme art. 378.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf#page=1"
+        },
+        {
+          "titulo": "Receita Federal — índice oficial de notícias da Reforma Tributária",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-tributaria"
+        }
+      ],
+      "observacoes": "A FAQ orienta consultas sobre créditos regularmente constituídos e retificação. A questão 5 sobre retenções traz divergência de datas e exige confirmação própria.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-rfb-cgibs-30-2026-cnpj-pessoa-fisica",
+      "titulo": "Nacional — IBS e CBS: CNPJ de pessoa física contribuinte ou responsável começa em março",
+      "resumo": "O Ato Conjunto nº 30 transfere para 01/03/2027 o marco de inscrição no CNPJ de pessoa física que seja contribuinte ou responsável tributário do IBS ou da CBS.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2027-03-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "IBS",
+        "CBS",
+        "Cadastro",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Prorrogação de marco cadastral",
+      "norma": "Ato Conjunto RFB/CGIBS nº 30/2026, arts. 5º, 6º, 8º e 9º. Decreto nº 12.955/2026, art. 105, § 4º-A, I. Resolução CGIBS nº 6/2026, art. 617, IV.",
+      "antes": "A regulamentação previa efeitos a partir de 01/01/2027 para a obrigação cadastral abrangida.",
+      "depois": "O marco passa a 01/03/2027 para as pessoas físicas enquadradas. O art. 5º preserva os marcos estabelecidos em normas específicas de obrigações acessórias.",
+      "providencias": "Identificar contrapartes potencialmente enquadradas, revisar regras cadastrais com antecedência e seguir os cronogramas de leiaute, emissão e validação de cada documento fiscal.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — íntegra do Ato Conjunto RFB/CGIBS nº 30/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf#page=1"
+        },
+        {
+          "titulo": "DOU — Ato Conjunto RFB/CGIBS nº 30/2026, edição 245-E, página 6",
+          "url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+        }
+      ],
+      "observacoes": "A obrigação é da pessoa física enquadrada. O efeito empresarial é indireto e condicionado ao vínculo efetivo.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "federal-comunicado-rfb-cgibs-20261230-split-payment-fase-b2b",
+      "titulo": "Nacional — split payment: primeira etapa será opcional entre empresas",
+      "resumo": "Receita e CGIBS anunciaram implantação gradual entre empresas a partir de 2027, com conclusão da primeira etapa prevista para 2028. Vendas a consumidores finais pessoas físicas ficam fora da primeira etapa.",
+      "publicacao": "2026-12-30",
+      "vigencia": "",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Split payment",
+        "IBS",
+        "CBS",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Comunicado oficial de implantação",
+      "norma": "Comunicado Conjunto RFB/CGIBS de 30/12/2026. LC nº 214/2025, arts. 31 a 35 e 47.",
+      "antes": "A legislação já previa o mecanismo e os prestadores de pagamento realizavam testes de integração.",
+      "depois": "A primeira etapa foi anunciada como opcional e restrita a operações B2B. A capacidade de oferta pelas principais instituições é esperada para o segundo semestre de 2027. O início da cobrança de IBS e CBS segue o calendário vigente.",
+      "providencias": "Mapear operações B2B e integrações de cobrança e conciliação. Aguardar datas operacionais dos prestadores e definição das regras aplicáveis antes de ativar o mecanismo.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Comunicado Conjunto RFB/CGIBS de 30/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+        }
+      ],
+      "observacoes": "Cronograma indicativo, sem data exata de ativação ou obrigatoriedade anunciada para a primeira etapa.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-rfb-cgibs-29-2026-redutor-ibs-compras-publicas",
       "titulo": "Nacional — compras públicas: redutor de 39,7% alcança o IBS estadual e municipal",
       "resumo": "O Ato Conjunto RFB/CGIBS nº 29/2026 explicita a aplicação do redutor de 39,7% aos componentes estadual e municipal do IBS, além da CBS, nas contratações públicas abrangidas. O ato disciplina a cumulação com reduções de regimes diferenciados e específicos e o arredondamento.",
