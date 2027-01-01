@@ -1,6 +1,268 @@
 {
   "atualizacoes": [
     {
+      "id": "ba-decreto-25052-2026-medicamentos-cest-mva",
+      "titulo": "BA — ICMS-ST de medicamentos: novos CEST por tipo e MVA interna de 41,38%",
+      "resumo": "O Decreto nº 25.052/2026 reorganiza os CEST por tipo de medicamento e fixa MVA original de 41,38% nas linhas farmacêuticas reescritas. Os efeitos começaram em 01/01/2027.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS-ST",
+        "Medicamentos",
+        "CEST",
+        "MVA"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Alteração de tabela estadual",
+      "norma": "Decreto BA nº 25.052/2026, arts. 2º, II, 3º, 10, IV, e 11, II, b. RICMS/BA, Decreto nº 13.780/2012, Anexo 1, itens 9.1 e seguintes. Convênio ICMS 166/2026.",
+      "antes": "A tabela de medicamentos subdividia os CEST pela lista de PIS/Cofins e aplicava margens por linha. A sistemática de enquadramento precisava cruzar tipo e lista.",
+      "depois": "Nos itens 9.1.0 a 9.4.0, para NCM 3003 e 3004 e descrição correspondente, o CEST segue o tipo de medicamento. A MVA original é 41,38%, e as ajustadas são 70,72%, 65,39% e 56,50% nas alíquotas interestaduais de 4%, 7% e 12%.",
+      "providencias": "Atualizar no ERP as regras das operações sujeitas à ST na Bahia, por NCM e descrição. Testar CEST, MVA e cálculo nas quatro classes. Manter controle separado do tratamento federal de PIS/Cofins.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 25.052/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1380731"
+        },
+        {
+          "titulo": "Cópia consultada do DOE/BA de 30/12/2026, página 1",
+          "url": "https://www.escavador.com/diarios/38064467/DOEBA/P/2026-12-30"
+        },
+        {
+          "titulo": "Transcrição consultada da íntegra do Decreto nº 25.052/2026",
+          "url": "https://www.legisweb.com.br/legislacao/?id=507188"
+        }
+      ],
+      "observacoes": "Publicado no DOE/BA de 30/12. O endereço oficial foi identificado, mas sua abertura não retornou o documento na pesquisa. Conferência pela reprodução da edição e pela íntegra transcrita. Para outros itens, verificar as linhas do Anexo 1.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ba-decreto-25052-2026-beneficios-condicionantes-federais",
+      "titulo": "BA — isenções de ICMS: benefícios vinculados a tributos federais passam a usar a posição de 31/12",
+      "resumo": "O novo art. 268-B do RICMS/BA considera atendidas as condicionantes federais de benefícios abrangidos quando a operação já preenchia a condição em 31/12/2026.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "BA"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Isenção",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização de condicionante de benefício fiscal",
+      "norma": "Decreto BA nº 25.052/2026, arts. 1º e 11, II, a. RICMS/BA, arts. 268-A e 268-B. Convênios ICMS 132/2026 e 133/2026.",
+      "antes": "A regra anterior do art. 268-A tratava das condicionantes afetadas pela LC nº 224/2025. O regulamento ainda não continha o art. 268-B.",
+      "depois": "Com o art. 268-B, os benefícios abrangidos admitem a prova da suspensão, desoneração ou redução federal aplicável em 31/12/2026. O art. 268-A tem hipótese própria e o decreto estende seu prazo até 31/12/2028.",
+      "providencias": "Antes de aplicar isenção em venda de medicamento na Bahia, cruzar Convênio, dispositivo estadual, item, destinatário e condição federal. Guardar a evidência de 31/12 e revisar a regra no ERP por operação.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial da Bahia — publicação específica do Decreto nº 25.052/2026",
+          "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1380731"
+        },
+        {
+          "titulo": "Cópia consultada do DOE/BA de 30/12/2026, página 1",
+          "url": "https://www.escavador.com/diarios/38064467/DOEBA/P/2026-12-30"
+        },
+        {
+          "titulo": "Transcrição consultada da íntegra do Decreto nº 25.052/2026",
+          "url": "https://www.legisweb.com.br/legislacao/?id=507188"
+        }
+      ],
+      "observacoes": "Aplicação condicionada ao convênio e à operação. O endereço oficial foi identificado, mas sua abertura não retornou o documento na pesquisa. Conferência pela reprodução da edição e pela íntegra transcrita.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "se-decreto-1645-2026-isencoes-medicamentos-condicionantes",
+      "titulo": "SE — medicamentos: isenções passam a observar a condição federal de 31/12",
+      "resumo": "Sergipe introduziu, nas isenções abrangidas, a comprovação da situação do PIS/Pasep, da Cofins e do IPI em 31/12/2026. O decreto também atualiza os prazos de benefícios na Tabela II do Anexo I.",
+      "publicacao": "2026-12-29",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "SE"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Isenção",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Internalização estadual e prorrogação",
+      "norma": "Decreto SE nº 1.645/2026, arts. 1º e 3º. Decreto nº 21.400/2002, Anexo I, Tabela II, itens 21 e 34. Convênio ICMS 133/2026.",
+      "antes": "Os itens tinham suas próprias datas e condicionantes federais. As notas agora acrescidas não integravam a redação anterior.",
+      "depois": "As novas notas dos itens 21 e 34 passam a usar a situação comprovada em 31/12/2026, inclusive a hipótese do § 1º do art. 6º do regulamento. A Nota 2 do item 21 registra 31/12/2027, com ressalvas por inciso.",
+      "providencias": "Antes de emitir NF-e com isenção, verificar o item, a destinação, o prazo específico e a prova da condição federal. Revisar o ERP por produto e operação.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial de Sergipe — íntegra do Decreto nº 1.645/2026",
+          "url": "https://iose.se.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/359163#page=3"
+        }
+      ],
+      "observacoes": "Recuperado na execução de 01/01/2027. A vigência formal começou na publicação. Efeitos desde 01/01/2027. A repercussão depende das operações efetivas no estado.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "ms-decreto-16825-2026-prorroga-isencoes-medicamentos",
+      "titulo": "MS — medicamentos: isenções dos arts. 32-A e 32-B seguem até dezembro de 2027",
+      "resumo": "Mato Grosso do Sul prorrogou até 31/12/2027 as isenções de medicamentos relacionadas aos Convênios 87/2002 e 140/2001, observados os produtos e requisitos previstos.",
+      "publicacao": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "uf": [
+        "MS"
+      ],
+      "tema": [
+        "ICMS",
+        "Medicamentos",
+        "Isenção",
+        "Compras públicas"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Prorrogação de benefício fiscal",
+      "norma": "Decreto MS nº 16.825/2026, art. 1º, I, m e n, e art. 12. RICMS/MS, Anexo I, arts. 32-A e 32-B. Convênios 87/2002 e 140/2001.",
+      "antes": "As hipóteses de isenção dos arts. 32-A e 32-B tinham prazo que se encerrava em dezembro de 2026.",
+      "depois": "As hipóteses abrangidas passam a vigorar até 31/12/2027. Permanecem aplicáveis as listas, a destinação e demais condições de cada dispositivo.",
+      "providencias": "Conferir o enquadramento por apresentação, NCM, destinatário e operação. Prorrogar no ERP apenas os tratamentos confirmados e guardar as evidências de elegibilidade.",
+      "fontes": [
+        {
+          "titulo": "Legislação do MS — Decreto nº 16.825/2026, DOE nº 12.374, páginas 8 a 15",
+          "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/2cab8d75940ca72e04256d1a004acf14/ed275515829fbdac04258edd00441daa?OpenDocument="
+        }
+      ],
+      "observacoes": "Diário Oficial de 30/12/2026. A prorrogação do art. 1º vigora desde a publicação e evita a interrupção na virada. A aplicação empresarial depende de operações abrangidas em Mato Grosso do Sul.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "federal-siscomex-importacao-121-2026-ibs-cbs-bimestre",
+      "titulo": "Nacional — importação: declaração calcula CBS de 2027 e recolhimento fica para março",
+      "resumo": "O Siscomex confirmou que em janeiro e fevereiro o sistema calcula a CBS com as alíquotas de 2027 na declaração, sem exigir recolhimento de IBS e CBS no bimestre.",
+      "publicacao": "2026-12-31",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Importação",
+        "IBS",
+        "CBS",
+        "Reforma Tributária"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Comunicado operacional aduaneiro",
+      "norma": "Comunicado Siscomex de Importação nº 121/2026. Acordo homologado nas ADIs 8.053 e 8.071.",
+      "antes": "O calendário original previa a cobrança do novo regime em janeiro. Após o acordo, restava esclarecer o cálculo na declaração e o tratamento dos tributos anteriores.",
+      "depois": "De 01/01 a 28/02, o cálculo declaratório da CBS usa as alíquotas de 2027. O recolhimento de IBS e CBS fica dispensado no intervalo, permanecendo o cálculo e a cobrança do PIS/Pasep-Importação, da Cofins-Importação e do IPI conforme a legislação.",
+      "providencias": "Quando houver importação própria, conciliar a declaração com o desembolso e o custo no ERP. Preservar o fluxo dos tributos vigentes e testar o corte para março.",
+      "fontes": [
+        {
+          "titulo": "Siscomex — Comunicado de Importação nº 121/2026",
+          "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-121"
+        }
+      ],
+      "observacoes": "Orientação específica de importação. Para a transportadora, eventual reflexo é indireto quando presta apenas o frete. Não se presume operação de importação própria.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
+      "id": "se-lei-10084-2026-aliquota-modal-205",
+      "titulo": "SE — ICMS: alíquota interna geral passa de 19% a 20,5% em abril",
+      "resumo": "A Lei nº 10.084/2026 eleva a alíquota interna geral de Sergipe de 19% para 20,5% a partir de 01/04/2027. A aplicação depende da regra específica da mercadoria ou prestação.",
+      "publicacao": "2026-12-29",
+      "vigencia": "2027-04-01",
+      "uf": [
+        "SE"
+      ],
+      "tema": [
+        "ICMS",
+        "Alíquota",
+        "DIFAL",
+        "Transporte"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Alteração de alíquota interna com efeitos futuros",
+      "norma": "Lei SE nº 10.084/2026, arts. 1º e 2º. Lei nº 3.796/1996, art. 18, I, j.",
+      "antes": "Nas operações e prestações sujeitas à alíquota geral, o percentual de referência era 19%.",
+      "depois": "A alíquota geral é de 20,5% a partir de 01/04/2027. As operações com alíquotas específicas, benefícios ou tratamentos próprios seguem o enquadramento correspondente.",
+      "providencias": "Testar no ERP as operações abrangidas, o DIFAL para destino SE e as prestações tributadas pela alíquota interna geral. Confirmar por item eventual exceção e apurar separadamente o adicional estadual aplicável.",
+      "fontes": [
+        {
+          "titulo": "Diário Oficial de Sergipe — publicação específica da Lei nº 10.084/2026",
+          "url": "https://iose.se.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/359072"
+        },
+        {
+          "titulo": "Reprodução consultada da Lei nº 10.084/2026 na edição de 29/12/2026",
+          "url": "https://atlaspublico.com.br/regulacao/doe-se/lei-n-10-084-de-29-de-dezembro-de-2026-565b0f8fbe9eced2"
+        },
+        {
+          "titulo": "Assembleia Legislativa de Sergipe — alíquota anterior, nova alíquota e alcance do projeto aprovado",
+          "url": "https://al.se.leg.br/aprovado-projeto-que-atualiza-aliquota-geral-do-icms-em-sergipe/"
+        }
+      ],
+      "observacoes": "A lei foi publicada em 29/12/2026. O endereço oficial foi identificado, mas não abriu na pesquisa. A íntegra reproduzida confirma a data, o percentual e o alcance do art. 2º. Avaliar a exposição por operação em Sergipe.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "federal-faq-rfb-rtc-20261230-medicamentos-monofasicos-cbs",
       "titulo": "Nacional — medicamentos monofásicos: compras de revendedores podem compor o crédito de estoque da CBS",
       "resumo": "A Receita esclareceu que produtos monofásicos abrangidos pela lei podem gerar crédito na abertura da CBS mesmo se comprados de um atacadista ou distribuidor com alíquota zero na revenda.",
