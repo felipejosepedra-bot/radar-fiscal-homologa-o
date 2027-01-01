@@ -36,7 +36,8 @@
       ],
       "observacoes": "Orientação publicada em 31/12, versão de 30/12. Aplicação por produto, operação e regime de apuração. O desconto da CBS na revenda não comprova, isoladamente, elegibilidade.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -80,7 +81,8 @@
       ],
       "observacoes": "A elegibilidade depende do regime de PIS/Cofins anterior, do enquadramento na CBS e da natureza do bem.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -642,7 +644,8 @@
       ],
       "observacoes": "A vigência formal começou em 29/12/2026. A prorrogação ou suspensão começa em 01/01/2027. A prorrogação depende da continuidade dos efeitos da homologação. A proteção é condicionada aos requisitos do programa. A cobrança e os marcos de leiaute, emissão e validação têm cronogramas próprios.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "MÉDIO",
@@ -728,7 +731,8 @@
       ],
       "observacoes": "Decreto vigente desde 29/12/2026. O marco de 01/01/2027 é da fruição condicionada. Aplicabilidade por produto e operação. O decreto preserva a referência à lista do convênio.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
@@ -771,7 +775,8 @@
       ],
       "observacoes": "Decreto vigente desde 29/12/2026. A condição de 31/12 se aplica a partir de 01/01/2027, observados os prazos e requisitos próprios de cada convênio.",
       "radares": [
-        "Fiscal Estadual"
+        "Fiscal Estadual",
+        "Reforma Tributária"
       ],
       "relevancia": {
         "Oncoexo": "ALTO",
